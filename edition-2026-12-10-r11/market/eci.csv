@@ -1,0 +1,23 @@
+﻿period,industry,series,index,year_over_year_pct,source
+2024-Q01,Healthcare and social assistance,CIU2026200000000I,166.1,,https://api.bls.gov/publicAPI/v2/timeseries/data/CIU2026200000000I
+2024-Q01,"Professional, scientific and technical services",CIU2025400000000I,166.1,,https://api.bls.gov/publicAPI/v2/timeseries/data/CIU2025400000000I
+2024-Q02,Healthcare and social assistance,CIU2026200000000I,167.6,,https://api.bls.gov/publicAPI/v2/timeseries/data/CIU2026200000000I
+2024-Q02,"Professional, scientific and technical services",CIU2025400000000I,167.6,,https://api.bls.gov/publicAPI/v2/timeseries/data/CIU2025400000000I
+2024-Q03,"Professional, scientific and technical services",CIU2025400000000I,167.9,,https://api.bls.gov/publicAPI/v2/timeseries/data/CIU2025400000000I
+2024-Q04,"Professional, scientific and technical services",CIU2025400000000I,169.0,,https://api.bls.gov/publicAPI/v2/timeseries/data/CIU2025400000000I
+2024-Q03,Healthcare and social assistance,CIU2026200000000I,169.7,,https://api.bls.gov/publicAPI/v2/timeseries/data/CIU2026200000000I
+2024-Q04,Healthcare and social assistance,CIU2026200000000I,171.1,,https://api.bls.gov/publicAPI/v2/timeseries/data/CIU2026200000000I
+2025-Q01,"Professional, scientific and technical services",CIU2025400000000I,171.5,3.25,https://api.bls.gov/publicAPI/v2/timeseries/data/CIU2025400000000I
+2025-Q02,"Professional, scientific and technical services",CIU2025400000000I,173.144,3.31,https://api.bls.gov/publicAPI/v2/timeseries/data/CIU2025400000000I
+2025-Q01,Healthcare and social assistance,CIU2026200000000I,173.3,4.33,https://api.bls.gov/publicAPI/v2/timeseries/data/CIU2026200000000I
+2025-Q03,"Professional, scientific and technical services",CIU2025400000000I,174.02,3.65,https://api.bls.gov/publicAPI/v2/timeseries/data/CIU2025400000000I
+2025-Q04,"Professional, scientific and technical services",CIU2025400000000I,174.614,3.32,https://api.bls.gov/publicAPI/v2/timeseries/data/CIU2025400000000I
+2025-Q02,Healthcare and social assistance,CIU2026200000000I,175.111,4.48,https://api.bls.gov/publicAPI/v2/timeseries/data/CIU2026200000000I
+2026-Q01,"Professional, scientific and technical services",CIU2025400000000I,176.156,2.71,https://api.bls.gov/publicAPI/v2/timeseries/data/CIU2025400000000I
+2025-Q03,Healthcare and social assistance,CIU2026200000000I,176.76,4.16,https://api.bls.gov/publicAPI/v2/timeseries/data/CIU2026200000000I
+2026-Q02,"Professional, scientific and technical services",CIU2025400000000I,177.683,2.62,https://api.bls.gov/publicAPI/v2/timeseries/data/CIU2025400000000I
+2025-Q04,Healthcare and social assistance,CIU2026200000000I,178.246,4.18,https://api.bls.gov/publicAPI/v2/timeseries/data/CIU2026200000000I
+2026-Q03,"Professional, scientific and technical services",CIU2025400000000I,179.043,2.89,https://api.bls.gov/publicAPI/v2/timeseries/data/CIU2025400000000I
+2026-Q01,Healthcare and social assistance,CIU2026200000000I,180.159,3.96,https://api.bls.gov/publicAPI/v2/timeseries/data/CIU2026200000000I
+2026-Q02,Healthcare and social assistance,CIU2026200000000I,181.447,3.62,https://api.bls.gov/publicAPI/v2/timeseries/data/CIU2026200000000I
+2026-Q03,Healthcare and social assistance,CIU2026200000000I,183.32,3.71,https://api.bls.gov/publicAPI/v2/timeseries/data/CIU2026200000000I

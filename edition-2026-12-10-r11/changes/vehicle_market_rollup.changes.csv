@@ -1,0 +1,14 @@
+change,vehicle,recipient,recipient_uei,field,previous,current
+changed,ICSP,ARROW ARC LLC,K6BVRM8LQ4Q8,reported_order_obligations,64687272.99,65669496.89
+changed,ICSP,ASPIRE-LUKE JV LLC,KN59E2ANK8Z8,reported_order_obligations,33494622.39,32179829.13
+changed,ICSP,"BLUE WATER THINKING,LLC",NKCBT3KN6EF3,reported_order_obligations,19587868.84,21917973.58
+changed,ICSP,PROMETHEUS FEDERAL SERVICES LLC,G6Y7CGJ7JLU6,order_count,41,39
+changed,ICSP,PROMETHEUS FEDERAL SERVICES LLC,G6Y7CGJ7JLU6,orders_with_amount,41,39
+changed,ICSP,PROMETHEUS FEDERAL SERVICES LLC,G6Y7CGJ7JLU6,reported_order_obligations,61983115.64,60299342.86
+changed,ICSP,"TITAN-AUXO, LLC",NKRTU726LYL7,order_count,90,89
+changed,ICSP,"TITAN-AUXO, LLC",NKRTU726LYL7,orders_with_amount,90,89
+changed,ICSP,"TITAN-AUXO, LLC",NKRTU726LYL7,reported_order_obligations,129833101.21,129486529.41
+added,ICSP,WELLPATH MEDICAL LLC,FT1SJ698WEY5,,,"{""order_count"": ""20"", ""orders_with_amount"": ""20"", ""recipient"": ""WELLPATH MEDICAL LLC"", ""recipient_uei"": ""FT1SJ698WEY5"", ""reported_order_obligations"": ""40618823.43"", ""vehicle"": ""ICSP""}"
+changed,IHT 2.0,AGILE4VETS LLC,GFDKYZ6HZJF1,order_count,15,14
+changed,IHT 2.0,AGILE4VETS LLC,GFDKYZ6HZJF1,orders_with_amount,15,14
+changed,IHT 2.0,AGILE4VETS LLC,GFDKYZ6HZJF1,reported_order_obligations,33692401.76,30098636.56

@@ -1,0 +1,7 @@
+change,vehicle,recipient,recipient_uei,field,previous,current
+changed,IHT (original),TITAN ALPHA LLC,EGLRC9AH8XA7,order_count,65,22
+changed,IHT (original),TITAN ALPHA LLC,EGLRC9AH8XA7,orders_with_amount,65,22
+changed,IHT (original),TITAN ALPHA LLC,EGLRC9AH8XA7,reported_order_obligations,285114433.26,76051719.26
+changed,IHT (original),"TRILOGY FEDERAL, LLC",QY6ZENEB34D9,order_count,46,1
+changed,IHT (original),"TRILOGY FEDERAL, LLC",QY6ZENEB34D9,orders_with_amount,46,1
+changed,IHT (original),"TRILOGY FEDERAL, LLC",QY6ZENEB34D9,reported_order_obligations,239339715.53,5361897.72

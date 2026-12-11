@@ -1,0 +1,675 @@
+{
+  "schema_version": "meridian.award-actions.v1",
+  "edition_id": "award-actions:46520906677:1",
+  "retrieved_at": "2026-11-30T21:53:26.472277+00:00",
+  "commit": "bd09c618a722e6907ff0431d65bf929132c56958",
+  "export_sha256": {
+    "award-actions.json": "1863368b11862636ea3ed7dcb7a559feb82570549efe2b34f78cb1e4e5d27da2"
+  },
+  "counts": {
+    "reconciled": 837
+  },
+  "coverage": {
+    "scope": "ICSP and IHT 2.0; configured parent inventory and observed transaction windows",
+    "upstream": {
+      "vehicles": {
+        "run_url": "https://github.com/5m7w8sh2vg-sys/va-opportunity-crawler/actions/runs/46519642840",
+        "coverage": {
+          "as_of": "2026-11-30",
+          "award_profiles": 543,
+          "baseline": false,
+          "bwt_action_changes": 0,
+          "checked_at": "2026-11-30T21:44:36.833432+00:00",
+          "commit": "441c94b80518471e38db4c96db2664463e3158f7",
+          "config": {
+            "market_agency": "Department of Veterans Affairs",
+            "market_naics": [
+              "561320",
+              "6211",
+              "6212",
+              "6213",
+              "6214",
+              "6215",
+              "6216",
+              "6219",
+              "6221",
+              "6222",
+              "6223",
+              "541511",
+              "541512",
+              "541519",
+              "541611"
+            ],
+            "recent_action_days": 90,
+            "recent_reported_update_days": 30,
+            "recipient_ueis": [
+              "NKCBT3KN6EF3"
+            ],
+            "vehicles": [
+              {
+                "agency_id": "3600",
+                "evidence": "https://govtribe.com/award/federal-vehicle/integrated-critical-staffing-program-icsp",
+                "name": "ICSP",
+                "parent_piids": [
+                  "36C10X24D0003",
+                  "36C10X24D0004",
+                  "36C10X24D0005",
+                  "36C10X24D0006",
+                  "36C10X24D0007",
+                  "36C10X24D0008",
+                  "36C10X24D0009",
+                  "36C10X24D0010"
+                ]
+              },
+              {
+                "agency_id": "3600",
+                "evidence": "https://govtribe.com/file/government-file/36c10x24r0026-public-announcement-dot-docx",
+                "name": "IHT 2.0",
+                "parent_piids": [
+                  "36C10X25D0017",
+                  "36C10X25D0018",
+                  "36C10X25D0019",
+                  "36C10X25D0020",
+                  "36C10X25D0021",
+                  "36C10X25D0022",
+                  "36C10X25D0023",
+                  "36C10X25D0024",
+                  "36C10X25D0025"
+                ]
+              },
+              {
+                "agency_id": "3600",
+                "evidence": "https://govtribe.com/file/government-file/36c10x20d0006-001-dot-docx",
+                "name": "IHT (original)",
+                "parent_piids": [
+                  "36C10X20D0002",
+                  "36C10X20D0003",
+                  "36C10X20D0004",
+                  "36C10X20D0005",
+                  "36C10X20D0006",
+                  "36C10X20D0007"
+                ]
+              }
+            ]
+          },
+          "date_filters": [
+            {
+              "date_type": "action_date",
+              "end_date": "2026-11-30",
+              "start_date": "2026-09-02"
+            },
+            {
+              "date_type": "last_modified_date",
+              "end_date": "2026-11-30",
+              "start_date": "2026-11-01"
+            }
+          ],
+          "errors": [],
+          "export_sha256": {
+            "bwt_action_changes.csv": "4790d913c9166ec5413a45efdb7e3c0ec57789254079442c0fc068ecb8d00d9b",
+            "market_action_changes.csv": "4790d913c9166ec5413a45efdb7e3c0ec57789254079442c0fc068ecb8d00d9b",
+            "source_snapshot.json": "d128997136e39fe5056ff6c0baa7090c92899ce791c3b33d22989c053f3ff43e",
+            "vehicle_action_changes.csv": "4790d913c9166ec5413a45efdb7e3c0ec57789254079442c0fc068ecb8d00d9b",
+            "vehicle_award_changes.csv": "b7b123ac0724b5171d832c1f202aa4b9379f7eea9bef3d86f646a93e68f385d3",
+            "vehicle_awards.csv": "52ef4e73456b5dbe95fba693ef9619c552a2df3c045b2ab0bb71e8ab00d8ed0d",
+            "vehicle_market_rollup.csv": "8be08965ffcf25f00dd94cfd2bf175908218358eb789bb0133e0b5524ac05fe5"
+          },
+          "market_action_changes": 0,
+          "market_queries_completed": [
+            "UEI NKCBT3KN6EF3",
+            "VA market"
+          ],
+          "note": "USAspending reflects reported data. New observations and revisions can be late reports or corrections. An observed change to a transaction is distinct from a new contract modification.",
+          "parent_awards_configured": 23,
+          "parents_checked": 23,
+          "run_id": "46519642840",
+          "schema_version": 2,
+          "source": "https://api.usaspending.gov/api/v2/",
+          "status": "complete",
+          "vehicle_action_changes": 0,
+          "vehicle_transactions": 2122,
+          "vehicles": {
+            "CONT_IDV_36C10X20D0002_3600": {
+              "child_orders": 45,
+              "parent_piid": "36C10X20D0002",
+              "vehicle": "IHT (original)"
+            },
+            "CONT_IDV_36C10X20D0003_3600": {
+              "child_orders": 15,
+              "parent_piid": "36C10X20D0003",
+              "vehicle": "IHT (original)"
+            },
+            "CONT_IDV_36C10X20D0004_3600": {
+              "child_orders": 26,
+              "parent_piid": "36C10X20D0004",
+              "vehicle": "IHT (original)"
+            },
+            "CONT_IDV_36C10X20D0005_3600": {
+              "child_orders": 8,
+              "parent_piid": "36C10X20D0005",
+              "vehicle": "IHT (original)"
+            },
+            "CONT_IDV_36C10X20D0006_3600": {
+              "child_orders": 65,
+              "parent_piid": "36C10X20D0006",
+              "vehicle": "IHT (original)"
+            },
+            "CONT_IDV_36C10X20D0007_3600": {
+              "child_orders": 46,
+              "parent_piid": "36C10X20D0007",
+              "vehicle": "IHT (original)"
+            },
+            "CONT_IDV_36C10X24D0003_3600": {
+              "child_orders": 34,
+              "parent_piid": "36C10X24D0003",
+              "vehicle": "ICSP"
+            },
+            "CONT_IDV_36C10X24D0004_3600": {
+              "child_orders": 13,
+              "parent_piid": "36C10X24D0004",
+              "vehicle": "ICSP"
+            },
+            "CONT_IDV_36C10X24D0005_3600": {
+              "child_orders": 19,
+              "parent_piid": "36C10X24D0005",
+              "vehicle": "ICSP"
+            },
+            "CONT_IDV_36C10X24D0006_3600": {
+              "child_orders": 13,
+              "parent_piid": "36C10X24D0006",
+              "vehicle": "ICSP"
+            },
+            "CONT_IDV_36C10X24D0007_3600": {
+              "child_orders": 41,
+              "parent_piid": "36C10X24D0007",
+              "vehicle": "ICSP"
+            },
+            "CONT_IDV_36C10X24D0008_3600": {
+              "child_orders": 90,
+              "parent_piid": "36C10X24D0008",
+              "vehicle": "ICSP"
+            },
+            "CONT_IDV_36C10X24D0009_3600": {
+              "child_orders": 23,
+              "parent_piid": "36C10X24D0009",
+              "vehicle": "ICSP"
+            },
+            "CONT_IDV_36C10X24D0010_3600": {
+              "child_orders": 19,
+              "parent_piid": "36C10X24D0010",
+              "vehicle": "ICSP"
+            },
+            "CONT_IDV_36C10X25D0017_3600": {
+              "child_orders": 15,
+              "parent_piid": "36C10X25D0017",
+              "vehicle": "IHT 2.0"
+            },
+            "CONT_IDV_36C10X25D0018_3600": {
+              "child_orders": 6,
+              "parent_piid": "36C10X25D0018",
+              "vehicle": "IHT 2.0"
+            },
+            "CONT_IDV_36C10X25D0019_3600": {
+              "child_orders": 7,
+              "parent_piid": "36C10X25D0019",
+              "vehicle": "IHT 2.0"
+            },
+            "CONT_IDV_36C10X25D0020_3600": {
+              "child_orders": 13,
+              "parent_piid": "36C10X25D0020",
+              "vehicle": "IHT 2.0"
+            },
+            "CONT_IDV_36C10X25D0021_3600": {
+              "child_orders": 3,
+              "parent_piid": "36C10X25D0021",
+              "vehicle": "IHT 2.0"
+            },
+            "CONT_IDV_36C10X25D0022_3600": {
+              "child_orders": 3,
+              "parent_piid": "36C10X25D0022",
+              "vehicle": "IHT 2.0"
+            },
+            "CONT_IDV_36C10X25D0023_3600": {
+              "child_orders": 6,
+              "parent_piid": "36C10X25D0023",
+              "vehicle": "IHT 2.0"
+            },
+            "CONT_IDV_36C10X25D0024_3600": {
+              "child_orders": 8,
+              "parent_piid": "36C10X25D0024",
+              "vehicle": "IHT 2.0"
+            },
+            "CONT_IDV_36C10X25D0025_3600": {
+              "child_orders": 2,
+              "parent_piid": "36C10X25D0025",
+              "vehicle": "IHT 2.0"
+            }
+          }
+        }
+      },
+      "transactions": {
+        "run_url": "https://github.com/5m7w8sh2vg-sys/va-opportunity-crawler/actions/runs/46288613394",
+        "coverage": [
+          {
+            "window": "recent_delivery_orders",
+            "from": "2026-11-15",
+            "through": "2026-11-28",
+            "transactions": 19306,
+            "source_file": "PrimeTransactionsAndSubawards_2026-11-29_H17M12S23441014.zip"
+          },
+          {
+            "window": "delayed_reporting_window",
+            "from": "2026-08-17",
+            "through": "2026-08-30",
+            "transactions": 36456,
+            "source_file": "PrimeTransactionsAndSubawards_2026-11-29_H17M14S31096209.zip"
+          }
+        ]
+      },
+      "pilot": {
+        "run_url": "https://github.com/5m7w8sh2vg-sys/va-opportunity-crawler/actions/runs/46288613433",
+        "coverage": {
+          "schema_version": 1,
+          "status": "complete",
+          "published_at": "2026-11-29T17:16:04.363837+00:00",
+          "run_id": "46288613433",
+          "source": "https://api.usaspending.gov/api/v2/download/transactions/",
+          "scope": "Prime contract actions awarded by VA nationwide. Includes A/B/C/D. IDV parents are tracked separately.",
+          "partitions": [
+            {
+              "partition": "A-action_date",
+              "award_type": "BPA Call",
+              "request": {
+                "filters": {
+                  "award_type_codes": [
+                    "A"
+                  ],
+                  "agencies": [
+                    {
+                      "type": "awarding",
+                      "tier": "toptier",
+                      "name": "Department of Veterans Affairs"
+                    }
+                  ],
+                  "time_period": [
+                    {
+                      "start_date": "2026-11-15",
+                      "end_date": "2026-11-28",
+                      "date_type": "action_date"
+                    }
+                  ]
+                },
+                "file_format": "csv",
+                "limit": 500000
+              },
+              "raw_file": "raw/A-action_date.zip",
+              "sha256": "0d328e73dc4556dd39780fec97df9abac209fab84d868b71f20cf3ea9f0df29e",
+              "usaspending_download": "PrimeTransactionsAndSubawards_2026-11-29_H17M12S23747840.zip",
+              "usaspending_total_rows": 194,
+              "status": "complete",
+              "prime_rows": 193
+            },
+            {
+              "partition": "A-last_modified_date",
+              "award_type": "BPA Call",
+              "request": {
+                "filters": {
+                  "award_type_codes": [
+                    "A"
+                  ],
+                  "agencies": [
+                    {
+                      "type": "awarding",
+                      "tier": "toptier",
+                      "name": "Department of Veterans Affairs"
+                    }
+                  ],
+                  "time_period": [
+                    {
+                      "start_date": "2026-10-30",
+                      "end_date": "2026-11-28",
+                      "date_type": "last_modified_date"
+                    }
+                  ]
+                },
+                "file_format": "csv",
+                "limit": 500000
+              },
+              "raw_file": "raw/A-last_modified_date.zip",
+              "sha256": "91e3e87ac6cdbfb512d1ca215097ddc5223f78be9c73d184588eff086d5d1ca3",
+              "usaspending_download": "PrimeTransactionsAndSubawards_2026-11-29_H17M12S23581746.zip",
+              "usaspending_total_rows": 1228,
+              "status": "complete",
+              "prime_rows": 1225
+            },
+            {
+              "partition": "B-action_date",
+              "award_type": "Purchase Order",
+              "request": {
+                "filters": {
+                  "award_type_codes": [
+                    "B"
+                  ],
+                  "agencies": [
+                    {
+                      "type": "awarding",
+                      "tier": "toptier",
+                      "name": "Department of Veterans Affairs"
+                    }
+                  ],
+                  "time_period": [
+                    {
+                      "start_date": "2026-11-15",
+                      "end_date": "2026-11-28",
+                      "date_type": "action_date"
+                    }
+                  ]
+                },
+                "file_format": "csv",
+                "limit": 500000
+              },
+              "raw_file": "raw/B-action_date.zip",
+              "sha256": "f82172c6e6fe102b0a106d930661100122741065185ae6e80dc49114c3bb35b8",
+              "usaspending_download": "PrimeTransactionsAndSubawards_2026-11-29_H17M12S23748385.zip",
+              "usaspending_total_rows": 760,
+              "status": "complete",
+              "prime_rows": 760
+            },
+            {
+              "partition": "B-last_modified_date",
+              "award_type": "Purchase Order",
+              "request": {
+                "filters": {
+                  "award_type_codes": [
+                    "B"
+                  ],
+                  "agencies": [
+                    {
+                      "type": "awarding",
+                      "tier": "toptier",
+                      "name": "Department of Veterans Affairs"
+                    }
+                  ],
+                  "time_period": [
+                    {
+                      "start_date": "2026-10-30",
+                      "end_date": "2026-11-28",
+                      "date_type": "last_modified_date"
+                    }
+                  ]
+                },
+                "file_format": "csv",
+                "limit": 500000
+              },
+              "raw_file": "raw/B-last_modified_date.zip",
+              "sha256": "dd10cc4b6586af820f060fae71f370e5be90d3a514c3e1c09b5341501714517e",
+              "usaspending_download": "PrimeTransactionsAndSubawards_2026-11-29_H17M12S41506156.zip",
+              "usaspending_total_rows": 2335,
+              "status": "complete",
+              "prime_rows": 2332
+            },
+            {
+              "partition": "C-action_date",
+              "award_type": "Delivery Order",
+              "request": {
+                "filters": {
+                  "award_type_codes": [
+                    "C"
+                  ],
+                  "agencies": [
+                    {
+                      "type": "awarding",
+                      "tier": "toptier",
+                      "name": "Department of Veterans Affairs"
+                    }
+                  ],
+                  "time_period": [
+                    {
+                      "start_date": "2026-11-15",
+                      "end_date": "2026-11-28",
+                      "date_type": "action_date"
+                    }
+                  ]
+                },
+                "file_format": "csv",
+                "limit": 500000
+              },
+              "raw_file": "raw/C-action_date.zip",
+              "sha256": "e1678eff47e3b73fc1a2e2c14ccbf818af9d57f5f004def3d78a9f0e4a8f5e53",
+              "usaspending_download": "PrimeTransactionsAndSubawards_2026-11-29_H17M12S41506142.zip",
+              "usaspending_total_rows": 964,
+              "status": "complete",
+              "prime_rows": 964
+            },
+            {
+              "partition": "C-last_modified_date",
+              "award_type": "Delivery Order",
+              "request": {
+                "filters": {
+                  "award_type_codes": [
+                    "C"
+                  ],
+                  "agencies": [
+                    {
+                      "type": "awarding",
+                      "tier": "toptier",
+                      "name": "Department of Veterans Affairs"
+                    }
+                  ],
+                  "time_period": [
+                    {
+                      "start_date": "2026-10-30",
+                      "end_date": "2026-11-28",
+                      "date_type": "last_modified_date"
+                    }
+                  ]
+                },
+                "file_format": "csv",
+                "limit": 500000
+              },
+              "raw_file": "raw/C-last_modified_date.zip",
+              "sha256": "986459c6ebb0bf9d50b6c9e6b09862130ed9da407cee27785be4e5dd5d2a6adc",
+              "usaspending_download": "PrimeTransactionsAndSubawards_2026-11-29_H17M12S51775876.zip",
+              "usaspending_total_rows": 5745,
+              "status": "complete",
+              "prime_rows": 4537
+            },
+            {
+              "partition": "D-action_date",
+              "award_type": "Definitive Contract",
+              "request": {
+                "filters": {
+                  "award_type_codes": [
+                    "D"
+                  ],
+                  "agencies": [
+                    {
+                      "type": "awarding",
+                      "tier": "toptier",
+                      "name": "Department of Veterans Affairs"
+                    }
+                  ],
+                  "time_period": [
+                    {
+                      "start_date": "2026-11-15",
+                      "end_date": "2026-11-28",
+                      "date_type": "action_date"
+                    }
+                  ]
+                },
+                "file_format": "csv",
+                "limit": 500000
+              },
+              "raw_file": "raw/D-action_date.zip",
+              "sha256": "1525f5874c0ae4e8887045328df69e6e87afd667a0ad2c0186d395d4d94b5dab",
+              "usaspending_download": "PrimeTransactionsAndSubawards_2026-11-29_H17M13S06221601.zip",
+              "usaspending_total_rows": 229,
+              "status": "complete",
+              "prime_rows": 229
+            },
+            {
+              "partition": "D-last_modified_date",
+              "award_type": "Definitive Contract",
+              "request": {
+                "filters": {
+                  "award_type_codes": [
+                    "D"
+                  ],
+                  "agencies": [
+                    {
+                      "type": "awarding",
+                      "tier": "toptier",
+                      "name": "Department of Veterans Affairs"
+                    }
+                  ],
+                  "time_period": [
+                    {
+                      "start_date": "2026-10-30",
+                      "end_date": "2026-11-28",
+                      "date_type": "last_modified_date"
+                    }
+                  ]
+                },
+                "file_format": "csv",
+                "limit": 500000
+              },
+              "raw_file": "raw/D-last_modified_date.zip",
+              "sha256": "361195c75c0dd82fad5ba1bcd35c3bcc56a12e9d0bd299b18a7234fc5dd2e404",
+              "usaspending_download": "PrimeTransactionsAndSubawards_2026-11-29_H17M13S09769187.zip",
+              "usaspending_total_rows": 943,
+              "status": "complete",
+              "prime_rows": 932
+            }
+          ],
+          "partitions_by_status": {
+            "complete": 8
+          },
+          "raw_prime_rows": 11172,
+          "unique_exported_transactions": 9026,
+          "exported_transactions_by_award_type": {
+            "B": 2332,
+            "D": 932,
+            "C": 4537,
+            "A": 1225
+          },
+          "observed_in_both_date_bases": 2146,
+          "older_actions_seen_by_modified_date": 6880,
+          "unresolved_transaction_conflicts": 0,
+          "export_sha256": {
+            "va-prime-transactions.csv": "66bd17187af788a0118a87fe5f324dc82551a37df5d468bba8c01d646f931d5d"
+          }
+        },
+        "selection": {
+          "selected": {
+            "conclusion": "success",
+            "createdAt": "2026-11-29T17:15:50Z",
+            "databaseId": 46288613433,
+            "event": "push",
+            "headBranch": "main",
+            "status": "completed",
+            "url": "https://github.com/5m7w8sh2vg-sys/va-opportunity-crawler/actions/runs/46288613433"
+          },
+          "csv_sha256": "66bd17187af788a0118a87fe5f324dc82551a37df5d468bba8c01d646f931d5d",
+          "newer_runs": [
+            {
+              "conclusion": "failure",
+              "createdAt": "2026-11-30T15:29:21Z",
+              "databaseId": 46450889516,
+              "event": "schedule",
+              "headBranch": "main",
+              "status": "completed",
+              "url": "https://github.com/5m7w8sh2vg-sys/va-opportunity-crawler/actions/runs/46450889516",
+              "selection_reason": "failure"
+            }
+          ]
+        }
+      },
+      "market": {
+        "run_url": "https://github.com/5m7w8sh2vg-sys/va-opportunity-crawler/actions/runs/46288613394",
+        "coverage": {
+          "checked": "2026-11-29T17:15:57.451373+00:00",
+          "parents": {
+            "75N98119D00087": {
+              "orders_listed": 5,
+              "source": "https://govtribe.com/award/federal-contract-award/delivery-order-75n98119d00087-70sbur21f00000194"
+            },
+            "75N98120D00227": {
+              "orders_listed": 4,
+              "source": "https://nitaac.nih.gov/gwacs/cio-sp3-small-business/contract-holder/excella-inc"
+            },
+            "HHSN316201200061W": {
+              "orders_listed": 15,
+              "source": "https://govtribe.com/award/federal-idv-award/government-wide-acquisition-contract-gwac-hhsn316201200061w"
+            },
+            "HHSN316201200173W": {
+              "orders_listed": 9,
+              "source": "https://nitaac.nih.gov/gwacs/cio-sp3-small-business/contract-holder/soft-tech-consulting-inc"
+            },
+            "HHSN316201200096W": {
+              "orders_listed": 7,
+              "source": "https://nitaac.nih.gov/gwacs/cio-sp3-small-business/contract-holder/soft-tech-consulting-inc"
+            },
+            "HHSN316201200193W": {
+              "orders_listed": 14,
+              "source": "https://nitaac.nih.gov/gwacs/cio-sp3-small-business/contract-holder/dv-united-llc"
+            },
+            "HHSN316201200060W": {
+              "orders_listed": 6,
+              "source": "https://nitaac.nih.gov/gwacs/cio-sp3-small-business/contract-holder/dv-united-llc"
+            },
+            "75N98118D00040": {
+              "orders_listed": 7,
+              "source": "https://www.usaspending.gov/award/CONT_AWD_75N95025F00001_7529_75N98118D00040_7529"
+            },
+            "75N98120D00115": {
+              "orders_listed": 1,
+              "source": "https://nitaac.nih.gov/gwacs/cio-sp3-small-business/contract-holder/zermount-inc"
+            }
+          },
+          "errors": [],
+          "workforce": "Reviewed November 27 2026 edition used. Live retrieval unavailable: HTTP Error 403: Forbidden",
+          "order_profiles": 68,
+          "occupations": 20,
+          "status": "complete within listed parents"
+        }
+      }
+    },
+    "vehicles": {
+      "ICSP": {
+        "award_profiles": 260,
+        "parent_profiles": 8,
+        "order_profiles": 252,
+        "observed_actions": 718,
+        "observations_by_source": {
+          "vehicle": 718,
+          "pilot": 25,
+          "transactions": 31
+        },
+        "source_status": "complete",
+        "source_checked_at": "2026-11-30T21:44:36.833432+00:00",
+        "errors": [],
+        "action_reporting_date": "CSV only; not published by saved vehicle transaction projection",
+        "action_end_dates": "CSV transaction rows only; award snapshots kept separately"
+      },
+      "IHT 2.0": {
+        "award_profiles": 72,
+        "parent_profiles": 9,
+        "order_profiles": 63,
+        "observed_actions": 119,
+        "observations_by_source": {
+          "vehicle": 119,
+          "pilot": 4,
+          "transactions": 7
+        },
+        "source_status": "complete",
+        "source_checked_at": "2026-11-30T21:44:36.833432+00:00",
+        "errors": [],
+        "action_reporting_date": "CSV only; not published by saved vehicle transaction projection",
+        "action_end_dates": "CSV transaction rows only; award snapshots kept separately"
+      }
+    }
+  },
+  "previous_edition_id": "award-actions:46514231563:1",
+  "dependency_2a_sha256": "852a81879611d28d83bc14e7f094ca93dd42320143acba4c898857cac5a0044f",
+  "baseline": false
+}
