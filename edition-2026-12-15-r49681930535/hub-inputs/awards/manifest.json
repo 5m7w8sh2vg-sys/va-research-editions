@@ -1,0 +1,1074 @@
+{
+  "schema_version": 1,
+  "built_at": "2026-12-14T21:36:35.366713+00:00",
+  "run_id": "49397427256",
+  "commit": "bff8424c69311767c8867ea6e839ebb3dd8e300a",
+  "sam_archive_editions": [
+    {
+      "file": "FY2027_archived_opportunities.csv",
+      "url": "https://sam.gov/api/prod/fileextractservices/v1/api/download/Contract%20Opportunities/Archived%20Data/FY2027_archived_opportunities.csv",
+      "checked_at": "2026-12-14T21:33:57.541202+00:00",
+      "sha256": "3c7d928a5855cc2f1826cb6b629500d84d62c984565e1ea3be58233a415c07c9",
+      "last_modified": "Sun, 13 Dec 2026 15:38:54 GMT",
+      "status": "complete",
+      "scanned": 33989,
+      "candidate_rows": 0
+    },
+    {
+      "file": "FY2026_archived_opportunities.csv",
+      "url": "https://sam.gov/api/prod/fileextractservices/v1/api/download/Contract%20Opportunities/Archived%20Data/FY2026_archived_opportunities.csv",
+      "checked_at": "2026-12-14T21:34:00.524351+00:00",
+      "sha256": "dcb8d97cdd28517b63e6ab7b945a18fdc22efe73da7ae1c6990af349565f4e95",
+      "last_modified": "Sun, 13 Dec 2026 15:38:44 GMT",
+      "status": "complete",
+      "scanned": 377849,
+      "candidate_rows": 2
+    },
+    {
+      "file": "FY2025_archived_opportunities.csv",
+      "url": "https://sam.gov/api/prod/fileextractservices/v1/api/download/Contract%20Opportunities/Archived%20Data/FY2025_archived_opportunities.csv",
+      "checked_at": "2026-12-14T21:34:32.372554+00:00",
+      "sha256": "14d26db2d2d29012162028861f91c8138be9b76b04c25c60f751835f8bad9d00",
+      "last_modified": "Sun, 13 Dec 2026 15:37:44 GMT",
+      "status": "complete",
+      "scanned": 401193,
+      "candidate_rows": 1
+    }
+  ],
+  "sources": {
+    "wages": "https://flag.dol.gov/sites/default/files/wages/OFLC_Wages_2026-27.zip",
+    "vintage": "2026-2027 Wage Files",
+    "sam": "https://sam.gov/api/prod/fileextractservices/v1/api/download/Contract%20Opportunities/datagov/ContractOpportunitiesFullCSV.csv",
+    "onet": "https://www.onetcenter.org/dl_files/database/db_30_3_text.zip",
+    "postal": "https://download.geonames.org/export/zip/US.zip",
+    "census_counties": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_counties_national.zip",
+    "census_county_year": 2026
+  },
+  "upstream": {
+    "vehicles": {
+      "run_url": "https://github.com/5m7w8sh2vg-sys/va-opportunity-crawler/actions/runs/49213691700",
+      "coverage": {
+        "as_of": "2026-12-13",
+        "award_profiles": 331,
+        "baseline": false,
+        "bwt_action_changes": 0,
+        "checked_at": "2026-12-14T04:39:25.256484+00:00",
+        "commit": "24c93dd8e8baf44b30a0922f8175917b8be824bf",
+        "config": {
+          "market_agency": "Department of Veterans Affairs",
+          "market_naics": [
+            "561320",
+            "6211",
+            "6212",
+            "6213",
+            "6214",
+            "6215",
+            "6216",
+            "6219",
+            "6221",
+            "6222",
+            "6223",
+            "541511",
+            "541512",
+            "541519",
+            "541611"
+          ],
+          "recent_action_days": 90,
+          "recent_reported_update_days": 30,
+          "recipient_ueis": [
+            "NKCBT3KN6EF3"
+          ],
+          "vehicles": [
+            {
+              "agency_id": "3600",
+              "evidence": "https://govtribe.com/award/federal-vehicle/integrated-critical-staffing-program-icsp",
+              "name": "ICSP",
+              "parent_piids": [
+                "36C10X24D0003",
+                "36C10X24D0004",
+                "36C10X24D0005",
+                "36C10X24D0006",
+                "36C10X24D0007",
+                "36C10X24D0008",
+                "36C10X24D0009",
+                "36C10X24D0010"
+              ]
+            },
+            {
+              "agency_id": "3600",
+              "evidence": "https://govtribe.com/file/government-file/36c10x24r0026-public-announcement-dot-docx",
+              "name": "IHT 2.0",
+              "parent_piids": [
+                "36C10X25D0017",
+                "36C10X25D0018",
+                "36C10X25D0019",
+                "36C10X25D0020",
+                "36C10X25D0021",
+                "36C10X25D0022",
+                "36C10X25D0023",
+                "36C10X25D0024",
+                "36C10X25D0025"
+              ]
+            },
+            {
+              "agency_id": "3600",
+              "evidence": "https://govtribe.com/file/government-file/36c10x20d0006-001-dot-docx",
+              "name": "IHT (original)",
+              "parent_piids": [
+                "36C10X20D0002",
+                "36C10X20D0003",
+                "36C10X20D0004",
+                "36C10X20D0005",
+                "36C10X20D0006",
+                "36C10X20D0007"
+              ]
+            }
+          ]
+        },
+        "date_filters": [
+          {
+            "date_type": "action_date",
+            "end_date": "2026-12-13",
+            "start_date": "2026-09-15"
+          },
+          {
+            "date_type": "last_modified_date",
+            "end_date": "2026-12-13",
+            "start_date": "2026-11-14"
+          }
+        ],
+        "errors": [
+          "CONT_AWD_36C25925N0104_3600_36C10X24D0010_3600: page 1: transactions/ returned HTTP 403.",
+          "CONT_AWD_36C25926N0472_3600_36C10X24D0010_3600: awards/CONT_AWD_36C25926N0472_3600_36C10X24D0010_3600/ returned HTTP 403.",
+          "CONT_AWD_36C25926N0480_3600_36C10X24D0010_3600: awards/CONT_AWD_36C25926N0480_3600_36C10X24D0010_3600/ returned HTTP 403.",
+          "CONT_AWD_36C26026F0419_3600_36C10X24D0010_3600: awards/CONT_AWD_36C26026F0419_3600_36C10X24D0010_3600/ returned HTTP 403.",
+          "CONT_AWD_36C26026N0289_3600_36C10X24D0010_3600: page 1: transactions/ returned HTTP 403.",
+          "CONT_AWD_36C26226F0041_3600_36C10X24D0010_3600: awards/CONT_AWD_36C26226F0041_3600_36C10X24D0010_3600/ returned HTTP 403.",
+          "CONT_AWD_36C26325N0520_3600_36C10X24D0010_3600: awards/CONT_AWD_36C26325N0520_3600_36C10X24D0010_3600/ returned HTTP 403.",
+          "CONT_AWD_36C26327N0189_3600_36C10X24D0010_3600: awards/CONT_AWD_36C26327N0189_3600_36C10X24D0010_3600/ returned HTTP 403.",
+          "CONT_IDV_36C10X25D0017_3600: page 1: transactions/ returned HTTP 403.",
+          "CONT_AWD_36C10G26N0087_3600_36C10X25D0017_3600: awards/CONT_AWD_36C10G26N0087_3600_36C10X25D0017_3600/ returned HTTP 403.",
+          "CONT_AWD_36C10X26N0026_3600_36C10X25D0017_3600: awards/CONT_AWD_36C10X26N0026_3600_36C10X25D0017_3600/ returned HTTP 403.",
+          "CONT_AWD_36C10X26N0060_3600_36C10X25D0017_3600: awards/CONT_AWD_36C10X26N0060_3600_36C10X25D0017_3600/ returned HTTP 403.",
+          "CONT_AWD_36C10X26N0169_3600_36C10X25D0017_3600: awards/CONT_AWD_36C10X26N0169_3600_36C10X25D0017_3600/ returned HTTP 403.",
+          "CONT_AWD_36C10X26N0178_3600_36C10X25D0017_3600: page 1: transactions/ returned HTTP 403.",
+          "CONT_AWD_36C10X26N0192_3600_36C10X25D0017_3600: page 1: transactions/ returned HTTP 403.",
+          "CONT_AWD_36C10X26N0204_3600_36C10X25D0017_3600: awards/CONT_AWD_36C10X26N0204_3600_36C10X25D0017_3600/ returned HTTP 403.",
+          "CONT_AWD_36C10X26N0209_3600_36C10X25D0017_3600: page 1: transactions/ returned HTTP 403.",
+          "CONT_AWD_36C10X26N0212_3600_36C10X25D0017_3600: awards/CONT_AWD_36C10X26N0212_3600_36C10X25D0017_3600/ returned HTTP 403.",
+          "CONT_IDV_36C10X25D0018_3600: awards/CONT_IDV_36C10X25D0018_3600/ returned HTTP 403.",
+          "CONT_AWD_36C10X25N0224_3600_36C10X25D0018_3600: awards/CONT_AWD_36C10X25N0224_3600_36C10X25D0018_3600/ returned HTTP 403.",
+          "CONT_AWD_36C10X26N0180_3600_36C10X25D0018_3600: awards/CONT_AWD_36C10X26N0180_3600_36C10X25D0018_3600/ returned HTTP 403.",
+          "CONT_AWD_36C10X26N0202_3600_36C10X25D0018_3600: page 1: transactions/ returned HTTP 403.",
+          "CONT_IDV_36C10X25D0019_3600: awards/CONT_IDV_36C10X25D0019_3600/ returned HTTP 403.",
+          "CONT_AWD_36C10G26N0067_3600_36C10X25D0019_3600: page 1: transactions/ returned HTTP 403.",
+          "CONT_AWD_36C10X25N0225_3600_36C10X25D0019_3600: awards/CONT_AWD_36C10X25N0225_3600_36C10X25D0019_3600/ returned HTTP 403.",
+          "CONT_AWD_36C10X26N0129_3600_36C10X25D0019_3600: awards/CONT_AWD_36C10X26N0129_3600_36C10X25D0019_3600/ returned HTTP 403.",
+          "CONT_AWD_36C10X26N0175_3600_36C10X25D0019_3600: page 1: transactions/ returned HTTP 403.",
+          "CONT_AWD_36C10X26N0210_3600_36C10X25D0019_3600: awards/CONT_AWD_36C10X26N0210_3600_36C10X25D0019_3600/ returned HTTP 403.",
+          "CONT_IDV_36C10X25D0020_3600: awards/CONT_IDV_36C10X25D0020_3600/ returned HTTP 403.",
+          "CONT_AWD_36C10G26N0036_3600_36C10X25D0020_3600: awards/CONT_AWD_36C10G26N0036_3600_36C10X25D0020_3600/ returned HTTP 403.",
+          "CONT_AWD_36C10G26N0055_3600_36C10X25D0020_3600: awards/CONT_AWD_36C10G26N0055_3600_36C10X25D0020_3600/ returned HTTP 403.",
+          "CONT_AWD_36C10G26N0057_3600_36C10X25D0020_3600: awards/CONT_AWD_36C10G26N0057_3600_36C10X25D0020_3600/ returned HTTP 403.",
+          "CONT_AWD_36C10X25N0226_3600_36C10X25D0020_3600: awards/CONT_AWD_36C10X25N0226_3600_36C10X25D0020_3600/ returned HTTP 403.",
+          "CONT_AWD_36C10X26N0135_3600_36C10X25D0020_3600: awards/CONT_AWD_36C10X26N0135_3600_36C10X25D0020_3600/ returned HTTP 403.",
+          "CONT_AWD_36C10X26N0158_3600_36C10X25D0020_3600: page 1: transactions/ returned HTTP 403.",
+          "CONT_AWD_36C10X26N0187_3600_36C10X25D0020_3600: awards/CONT_AWD_36C10X26N0187_3600_36C10X25D0020_3600/ returned HTTP 403.",
+          "CONT_IDV_36C10X25D0021_3600: awards/CONT_IDV_36C10X25D0021_3600/ returned HTTP 403.",
+          "CONT_AWD_36C10G26N0101_3600_36C10X25D0021_3600: awards/CONT_AWD_36C10G26N0101_3600_36C10X25D0021_3600/ returned HTTP 403.",
+          "CONT_AWD_36C10X25N0227_3600_36C10X25D0021_3600: awards/CONT_AWD_36C10X25N0227_3600_36C10X25D0021_3600/ returned HTTP 403.",
+          "CONT_AWD_36C10X26N0093_3600_36C10X25D0021_3600: awards/CONT_AWD_36C10X26N0093_3600_36C10X25D0021_3600/ returned HTTP 403.",
+          "CONT_AWD_36C10X25N0228_3600_36C10X25D0022_3600: awards/CONT_AWD_36C10X25N0228_3600_36C10X25D0022_3600/ returned HTTP 403.",
+          "CONT_AWD_36C10X26N0063_3600_36C10X25D0022_3600: awards/CONT_AWD_36C10X26N0063_3600_36C10X25D0022_3600/ returned HTTP 403.",
+          "CONT_IDV_36C10X25D0023_3600: awards/CONT_IDV_36C10X25D0023_3600/ returned HTTP 403.",
+          "CONT_AWD_36C10X26N0103_3600_36C10X25D0023_3600: awards/CONT_AWD_36C10X26N0103_3600_36C10X25D0023_3600/ returned HTTP 403.",
+          "CONT_IDV_36C10X25D0024_3600: page 1: transactions/ returned HTTP 403.",
+          "CONT_AWD_36C10G26N0061_3600_36C10X25D0024_3600: awards/CONT_AWD_36C10G26N0061_3600_36C10X25D0024_3600/ returned HTTP 403.",
+          "CONT_AWD_36C10G26N0077_3600_36C10X25D0024_3600: awards/CONT_AWD_36C10G26N0077_3600_36C10X25D0024_3600/ returned HTTP 403.",
+          "CONT_AWD_36C10X25N0230_3600_36C10X25D0024_3600: page 1: transactions/ returned HTTP 403.",
+          "CONT_AWD_36C10X26N0052_3600_36C10X25D0024_3600: page 1: transactions/ returned HTTP 403.",
+          "CONT_AWD_36C10X26N0076_3600_36C10X25D0024_3600: awards/CONT_AWD_36C10X26N0076_3600_36C10X25D0024_3600/ returned HTTP 403.",
+          "CONT_IDV_36C10X20D0002_3600: awards/CONT_IDV_36C10X20D0002_3600/ returned HTTP 403.",
+          "CONT_AWD_36C10G21N0076_3600_36C10X20D0002_3600: awards/CONT_AWD_36C10G21N0076_3600_36C10X20D0002_3600/ returned HTTP 403.",
+          "CONT_AWD_36C10G25F0013_3600_36C10X20D0002_3600: page 1: transactions/ returned HTTP 403.",
+          "CONT_AWD_36C10X20N0113_3600_36C10X20D0002_3600: awards/CONT_AWD_36C10X20N0113_3600_36C10X20D0002_3600/ returned HTTP 403.",
+          "CONT_AWD_36C10X20N0126_3600_36C10X20D0002_3600: page 1: transactions/ returned HTTP 403.",
+          "CONT_AWD_36C10X20N0133_3600_36C10X20D0002_3600: page 1: transactions/ returned HTTP 403.",
+          "CONT_AWD_36C10X20N0135_3600_36C10X20D0002_3600: page 1: transactions/ returned HTTP 403.",
+          "CONT_AWD_36C10X20N0146_3600_36C10X20D0002_3600: page 1: transactions/ returned HTTP 403.",
+          "CONT_AWD_36C10X21F0068_3600_36C10X20D0002_3600: awards/CONT_AWD_36C10X21F0068_3600_36C10X20D0002_3600/ returned HTTP 403.",
+          "CONT_AWD_36C10X21N0022_3600_36C10X20D0002_3600: awards/CONT_AWD_36C10X21N0022_3600_36C10X20D0002_3600/ returned HTTP 403.",
+          "CONT_AWD_36C10X21N0025_3600_36C10X20D0002_3600: awards/CONT_AWD_36C10X21N0025_3600_36C10X20D0002_3600/ returned HTTP 403.",
+          "CONT_AWD_36C10X21N0040_3600_36C10X20D0002_3600: awards/CONT_AWD_36C10X21N0040_3600_36C10X20D0002_3600/ returned HTTP 403.",
+          "CONT_AWD_36C10X21N0060_3600_36C10X20D0002_3600: awards/CONT_AWD_36C10X21N0060_3600_36C10X20D0002_3600/ returned HTTP 403.",
+          "CONT_AWD_36C10X21N0116_3600_36C10X20D0002_3600: page 1: transactions/ returned HTTP 403.",
+          "CONT_AWD_36C10X21N0137_3600_36C10X20D0002_3600: awards/CONT_AWD_36C10X21N0137_3600_36C10X20D0002_3600/ returned HTTP 403.",
+          "CONT_AWD_36C10X21N0145_3600_36C10X20D0002_3600: awards/CONT_AWD_36C10X21N0145_3600_36C10X20D0002_3600/ returned HTTP 403.",
+          "CONT_AWD_36C10X21N0155_3600_36C10X20D0002_3600: page 1: transactions/ returned HTTP 403.",
+          "CONT_AWD_36C10X21N0171_3600_36C10X20D0002_3600: page 1: transactions/ returned HTTP 403.",
+          "CONT_AWD_36C10X21N0175_3600_36C10X20D0002_3600: page 1: transactions/ returned HTTP 403.",
+          "CONT_AWD_36C10X22N0067_3600_36C10X20D0002_3600: page 1: transactions/ returned HTTP 403.",
+          "CONT_AWD_36C10X22N0162_3600_36C10X20D0002_3600: page 1: transactions/ returned HTTP 403.",
+          "CONT_AWD_36C10X22N0165_3600_36C10X20D0002_3600: awards/CONT_AWD_36C10X22N0165_3600_36C10X20D0002_3600/ returned HTTP 403.",
+          "CONT_AWD_36C10X22N0199_3600_36C10X20D0002_3600: awards/CONT_AWD_36C10X22N0199_3600_36C10X20D0002_3600/ returned HTTP 403.",
+          "CONT_AWD_36C10X23N0005_3600_36C10X20D0002_3600: awards/CONT_AWD_36C10X23N0005_3600_36C10X20D0002_3600/ returned HTTP 403.",
+          "CONT_AWD_36C10X23N0040_3600_36C10X20D0002_3600: awards/CONT_AWD_36C10X23N0040_3600_36C10X20D0002_3600/ returned HTTP 403.",
+          "CONT_AWD_36C10X23N0057_3600_36C10X20D0002_3600: page 1: transactions/ returned HTTP 403.",
+          "CONT_AWD_36C10X23N0064_3600_36C10X20D0002_3600: awards/CONT_AWD_36C10X23N0064_3600_36C10X20D0002_3600/ returned HTTP 403.",
+          "CONT_AWD_36C10X23N0096_3600_36C10X20D0002_3600: awards/CONT_AWD_36C10X23N0096_3600_36C10X20D0002_3600/ returned HTTP 403.",
+          "CONT_AWD_36C10X24N0137_3600_36C10X20D0002_3600: awards/CONT_AWD_36C10X24N0137_3600_36C10X20D0002_3600/ returned HTTP 403.",
+          "CONT_AWD_36C10X24N0215_3600_36C10X20D0002_3600: awards/CONT_AWD_36C10X24N0215_3600_36C10X20D0002_3600/ returned HTTP 403.",
+          "CONT_AWD_36C10X24N0218_3600_36C10X20D0002_3600: awards/CONT_AWD_36C10X24N0218_3600_36C10X20D0002_3600/ returned HTTP 403.",
+          "CONT_AWD_36C10X24N0229_3600_36C10X20D0002_3600: awards/CONT_AWD_36C10X24N0229_3600_36C10X20D0002_3600/ returned HTTP 403.",
+          "CONT_AWD_36C10X25N0220_3600_36C10X20D0002_3600: awards/CONT_AWD_36C10X25N0220_3600_36C10X20D0002_3600/ returned HTTP 403.",
+          "CONT_AWD_36C10X25N0222_3600_36C10X20D0002_3600: awards/CONT_AWD_36C10X25N0222_3600_36C10X20D0002_3600/ returned HTTP 403.",
+          "CONT_AWD_36C10X25N0261_3600_36C10X20D0002_3600: page 1: transactions/ returned HTTP 403.",
+          "CONT_IDV_36C10X20D0003_3600: awards/CONT_IDV_36C10X20D0003_3600/ returned HTTP 403.",
+          "CONT_AWD_15B20822F00000110_1540_36C10X20D0003_3600: awards/CONT_AWD_15B20822F00000110_1540_36C10X20D0003_3600/ returned HTTP 403.",
+          "CONT_AWD_36C10X20N0082_3600_36C10X20D0003_3600: page 1: transactions/ returned HTTP 403.",
+          "CONT_AWD_36C10X20N0136_3600_36C10X20D0003_3600: awards/CONT_AWD_36C10X20N0136_3600_36C10X20D0003_3600/ returned HTTP 403.",
+          "CONT_AWD_36C10X21N0064_3600_36C10X20D0003_3600: awards/CONT_AWD_36C10X21N0064_3600_36C10X20D0003_3600/ returned HTTP 403.",
+          "CONT_AWD_36C10X21N0138_3600_36C10X20D0003_3600: awards/CONT_AWD_36C10X21N0138_3600_36C10X20D0003_3600/ returned HTTP 403.",
+          "CONT_AWD_36C10X21N0151_3600_36C10X20D0003_3600: page 1: transactions/ returned HTTP 403.",
+          "CONT_AWD_36C10X21N0156_3600_36C10X20D0003_3600: awards/CONT_AWD_36C10X21N0156_3600_36C10X20D0003_3600/ returned HTTP 403.",
+          "CONT_AWD_36C10X22N0060_3600_36C10X20D0003_3600: awards/CONT_AWD_36C10X22N0060_3600_36C10X20D0003_3600/ returned HTTP 403.",
+          "CONT_AWD_36C10X22N0098_3600_36C10X20D0003_3600: awards/CONT_AWD_36C10X22N0098_3600_36C10X20D0003_3600/ returned HTTP 403.",
+          "CONT_AWD_36C10X22N0117_3600_36C10X20D0003_3600: awards/CONT_AWD_36C10X22N0117_3600_36C10X20D0003_3600/ returned HTTP 403.",
+          "CONT_AWD_36C10X22N0208_3600_36C10X20D0003_3600: awards/CONT_AWD_36C10X22N0208_3600_36C10X20D0003_3600/ returned HTTP 403.",
+          "CONT_AWD_36C10X23N0088_3600_36C10X20D0003_3600: awards/CONT_AWD_36C10X23N0088_3600_36C10X20D0003_3600/ returned HTTP 403.",
+          "CONT_AWD_36C10X24N0006_3600_36C10X20D0003_3600: awards/CONT_AWD_36C10X24N0006_3600_36C10X20D0003_3600/ returned HTTP 403.",
+          "CONT_AWD_36C10X24N0093_3600_36C10X20D0003_3600: awards/CONT_AWD_36C10X24N0093_3600_36C10X20D0003_3600/ returned HTTP 403.",
+          "CONT_AWD_36C10X25N0274_3600_36C10X20D0003_3600: awards/CONT_AWD_36C10X25N0274_3600_36C10X20D0003_3600/ returned HTTP 403.",
+          "CONT_IDV_36C10X20D0004_3600: awards/CONT_IDV_36C10X20D0004_3600/ returned HTTP 403.",
+          "CONT_AWD_36C10X20N0083_3600_36C10X20D0004_3600: page 1: transactions/ returned HTTP 403.",
+          "CONT_AWD_36C10X20N0129_3600_36C10X20D0004_3600: awards/CONT_AWD_36C10X20N0129_3600_36C10X20D0004_3600/ returned HTTP 403.",
+          "CONT_AWD_36C10X20N0148_3600_36C10X20D0004_3600: awards/CONT_AWD_36C10X20N0148_3600_36C10X20D0004_3600/ returned HTTP 403.",
+          "CONT_AWD_36C10X21N0065_3600_36C10X20D0004_3600: awards/CONT_AWD_36C10X21N0065_3600_36C10X20D0004_3600/ returned HTTP 403.",
+          "CONT_AWD_36C10X21N0068_3600_36C10X20D0004_3600: awards/CONT_AWD_36C10X21N0068_3600_36C10X20D0004_3600/ returned HTTP 403.",
+          "CONT_AWD_36C10X21N0132_3600_36C10X20D0004_3600: awards/CONT_AWD_36C10X21N0132_3600_36C10X20D0004_3600/ returned HTTP 403.",
+          "CONT_AWD_36C10X21N0134_3600_36C10X20D0004_3600: awards/CONT_AWD_36C10X21N0134_3600_36C10X20D0004_3600/ returned HTTP 403.",
+          "CONT_AWD_36C10X21N0139_3600_36C10X20D0004_3600: awards/CONT_AWD_36C10X21N0139_3600_36C10X20D0004_3600/ returned HTTP 403.",
+          "CONT_AWD_36C10X21N0153_3600_36C10X20D0004_3600: awards/CONT_AWD_36C10X21N0153_3600_36C10X20D0004_3600/ returned HTTP 403.",
+          "CONT_AWD_36C10X21N0157_3600_36C10X20D0004_3600: awards/CONT_AWD_36C10X21N0157_3600_36C10X20D0004_3600/ returned HTTP 403.",
+          "CONT_AWD_36C10X22N0097_3600_36C10X20D0004_3600: awards/CONT_AWD_36C10X22N0097_3600_36C10X20D0004_3600/ returned HTTP 403.",
+          "CONT_AWD_36C10X22N0116_3600_36C10X20D0004_3600: awards/CONT_AWD_36C10X22N0116_3600_36C10X20D0004_3600/ returned HTTP 403.",
+          "CONT_AWD_36C10X22N0128_3600_36C10X20D0004_3600: awards/CONT_AWD_36C10X22N0128_3600_36C10X20D0004_3600/ returned HTTP 403.",
+          "CONT_AWD_36C10X22N0154_3600_36C10X20D0004_3600: awards/CONT_AWD_36C10X22N0154_3600_36C10X20D0004_3600/ returned HTTP 403.",
+          "CONT_AWD_36C10X22N0187_3600_36C10X20D0004_3600: awards/CONT_AWD_36C10X22N0187_3600_36C10X20D0004_3600/ returned HTTP 403.",
+          "CONT_AWD_36C10X22N0202_3600_36C10X20D0004_3600: page 1: transactions/ returned HTTP 403.",
+          "CONT_AWD_36C10X23F0090_3600_36C10X20D0004_3600: awards/CONT_AWD_36C10X23F0090_3600_36C10X20D0004_3600/ returned HTTP 403.",
+          "CONT_AWD_36C10X23N0045_3600_36C10X20D0004_3600: awards/CONT_AWD_36C10X23N0045_3600_36C10X20D0004_3600/ returned HTTP 403.",
+          "CONT_AWD_36C10X23N0047_3600_36C10X20D0004_3600: page 1: transactions/ returned HTTP 403.",
+          "CONT_AWD_36C10X23N0076_3600_36C10X20D0004_3600: awards/CONT_AWD_36C10X23N0076_3600_36C10X20D0004_3600/ returned HTTP 403.",
+          "CONT_AWD_36C10X23N0141_3600_36C10X20D0004_3600: page 1: transactions/ returned HTTP 403.",
+          "CONT_AWD_36C10X24N0062_3600_36C10X20D0004_3600: page 1: transactions/ returned HTTP 403.",
+          "CONT_AWD_36C10X25N0269_3600_36C10X20D0004_3600: awards/CONT_AWD_36C10X25N0269_3600_36C10X20D0004_3600/ returned HTTP 403.",
+          "CONT_AWD_36C10X25N0273_3600_36C10X20D0004_3600: awards/CONT_AWD_36C10X25N0273_3600_36C10X20D0004_3600/ returned HTTP 403.",
+          "CONT_IDV_36C10X20D0005_3600: awards/CONT_IDV_36C10X20D0005_3600/ returned HTTP 403.",
+          "CONT_AWD_36C10X20F0115_3600_36C10X20D0005_3600: awards/CONT_AWD_36C10X20F0115_3600_36C10X20D0005_3600/ returned HTTP 403.",
+          "CONT_AWD_36C10X22N0094_3600_36C10X20D0005_3600: awards/CONT_AWD_36C10X22N0094_3600_36C10X20D0005_3600/ returned HTTP 403.",
+          "CONT_AWD_36C10X22N0179_3600_36C10X20D0005_3600: page 1: transactions/ returned HTTP 403.",
+          "CONT_AWD_36C10X20N0087_3600_36C10X20D0006_3600: page 1: transactions/ returned HTTP 403.",
+          "CONT_AWD_36C10X20N0128_3600_36C10X20D0006_3600: awards/CONT_AWD_36C10X20N0128_3600_36C10X20D0006_3600/ returned HTTP 403.",
+          "CONT_AWD_36C10X20N0137_3600_36C10X20D0006_3600: page 1: transactions/ returned HTTP 403.",
+          "CONT_AWD_36C10X20N0140_3600_36C10X20D0006_3600: awards/CONT_AWD_36C10X20N0140_3600_36C10X20D0006_3600/ returned HTTP 403.",
+          "CONT_AWD_36C10X20N0141_3600_36C10X20D0006_3600: awards/CONT_AWD_36C10X20N0141_3600_36C10X20D0006_3600/ returned HTTP 403.",
+          "CONT_AWD_36C10X20N0152_3600_36C10X20D0006_3600: awards/CONT_AWD_36C10X20N0152_3600_36C10X20D0006_3600/ returned HTTP 403.",
+          "CONT_AWD_36C10X21N0033_3600_36C10X20D0006_3600: awards/CONT_AWD_36C10X21N0033_3600_36C10X20D0006_3600/ returned HTTP 403.",
+          "CONT_AWD_36C10X21N0069_3600_36C10X20D0006_3600: awards/CONT_AWD_36C10X21N0069_3600_36C10X20D0006_3600/ returned HTTP 403.",
+          "CONT_AWD_36C10X21N0164_3600_36C10X20D0006_3600: page 1: transactions/ returned HTTP 403.",
+          "CONT_AWD_36C10X21N0176_3600_36C10X20D0006_3600: awards/CONT_AWD_36C10X21N0176_3600_36C10X20D0006_3600/ returned HTTP 403.",
+          "CONT_AWD_36C10X22N0041_3600_36C10X20D0006_3600: page 1: transactions/ returned HTTP 403.",
+          "CONT_AWD_36C10X22N0059_3600_36C10X20D0006_3600: awards/CONT_AWD_36C10X22N0059_3600_36C10X20D0006_3600/ returned HTTP 403.",
+          "CONT_AWD_36C10X22N0137_3600_36C10X20D0006_3600: awards/CONT_AWD_36C10X22N0137_3600_36C10X20D0006_3600/ returned HTTP 403.",
+          "CONT_AWD_36C10X22N0144_3600_36C10X20D0006_3600: awards/CONT_AWD_36C10X22N0144_3600_36C10X20D0006_3600/ returned HTTP 403.",
+          "CONT_AWD_36C10X22N0164_3600_36C10X20D0006_3600: awards/CONT_AWD_36C10X22N0164_3600_36C10X20D0006_3600/ returned HTTP 403.",
+          "CONT_AWD_36C10X22N0173_3600_36C10X20D0006_3600: page 1: transactions/ returned HTTP 403.",
+          "CONT_AWD_36C10X22N0190_3600_36C10X20D0006_3600: awards/CONT_AWD_36C10X22N0190_3600_36C10X20D0006_3600/ returned HTTP 403.",
+          "CONT_AWD_36C10X22N0191_3600_36C10X20D0006_3600: page 1: transactions/ returned HTTP 403.",
+          "CONT_AWD_36C10X22N0192_3600_36C10X20D0006_3600: page 1: transactions/ returned HTTP 403.",
+          "CONT_AWD_36C10X22N0195_3600_36C10X20D0006_3600: awards/CONT_AWD_36C10X22N0195_3600_36C10X20D0006_3600/ returned HTTP 403.",
+          "CONT_AWD_36C10X22N0200_3600_36C10X20D0006_3600: awards/CONT_AWD_36C10X22N0200_3600_36C10X20D0006_3600/ returned HTTP 403.",
+          "CONT_AWD_36C10X22N0215_3600_36C10X20D0006_3600: awards/CONT_AWD_36C10X22N0215_3600_36C10X20D0006_3600/ returned HTTP 403.",
+          "CONT_AWD_36C10X22N0223_3600_36C10X20D0006_3600: awards/CONT_AWD_36C10X22N0223_3600_36C10X20D0006_3600/ returned HTTP 403.",
+          "CONT_AWD_36C10X23N0030_3600_36C10X20D0006_3600: awards/CONT_AWD_36C10X23N0030_3600_36C10X20D0006_3600/ returned HTTP 403.",
+          "CONT_AWD_36C10X23N0033_3600_36C10X20D0006_3600: awards/CONT_AWD_36C10X23N0033_3600_36C10X20D0006_3600/ returned HTTP 403.",
+          "CONT_AWD_36C10X23N0094_3600_36C10X20D0006_3600: awards/CONT_AWD_36C10X23N0094_3600_36C10X20D0006_3600/ returned HTTP 403.",
+          "CONT_AWD_36C10X23N0125_3600_36C10X20D0006_3600: awards/CONT_AWD_36C10X23N0125_3600_36C10X20D0006_3600/ returned HTTP 403.",
+          "CONT_AWD_36C10X23N0156_3600_36C10X20D0006_3600: page 1: transactions/ returned HTTP 403.",
+          "CONT_AWD_36C10X23N0167_3600_36C10X20D0006_3600: awards/CONT_AWD_36C10X23N0167_3600_36C10X20D0006_3600/ returned HTTP 403.",
+          "CONT_AWD_36C10X23N0170_3600_36C10X20D0006_3600: awards/CONT_AWD_36C10X23N0170_3600_36C10X20D0006_3600/ returned HTTP 403.",
+          "CONT_AWD_36C10X24N0002_3600_36C10X20D0006_3600: page 1: transactions/ returned HTTP 403.",
+          "CONT_AWD_36C10X24N0023_3600_36C10X20D0006_3600: page 1: transactions/ returned HTTP 403.",
+          "CONT_AWD_36C10X24N0026_3600_36C10X20D0006_3600: awards/CONT_AWD_36C10X24N0026_3600_36C10X20D0006_3600/ returned HTTP 403.",
+          "CONT_AWD_36C10X24N0068_3600_36C10X20D0006_3600: awards/CONT_AWD_36C10X24N0068_3600_36C10X20D0006_3600/ returned HTTP 403.",
+          "CONT_AWD_36C10X24N0090_3600_36C10X20D0006_3600: awards/CONT_AWD_36C10X24N0090_3600_36C10X20D0006_3600/ returned HTTP 403.",
+          "CONT_AWD_36C10X24N0102_3600_36C10X20D0006_3600: awards/CONT_AWD_36C10X24N0102_3600_36C10X20D0006_3600/ returned HTTP 403.",
+          "CONT_AWD_36C10X24N0162_3600_36C10X20D0006_3600: page 1: transactions/ returned HTTP 403.",
+          "CONT_AWD_36C10X24N0167_3600_36C10X20D0006_3600: awards/CONT_AWD_36C10X24N0167_3600_36C10X20D0006_3600/ returned HTTP 403.",
+          "CONT_AWD_36C10X24N0213_3600_36C10X20D0006_3600: page 1: transactions/ returned HTTP 403.",
+          "CONT_AWD_36C10X24N0223_3600_36C10X20D0006_3600: page 1: transactions/ returned HTTP 403.",
+          "CONT_AWD_36C10X24N0234_3600_36C10X20D0006_3600: awards/CONT_AWD_36C10X24N0234_3600_36C10X20D0006_3600/ returned HTTP 403.",
+          "CONT_AWD_36C10X25N0255_3600_36C10X20D0006_3600: awards/CONT_AWD_36C10X25N0255_3600_36C10X20D0006_3600/ returned HTTP 403.",
+          "CONT_AWD_36C10X25N0272_3600_36C10X20D0006_3600: awards/CONT_AWD_36C10X25N0272_3600_36C10X20D0006_3600/ returned HTTP 403.",
+          "CONT_IDV_36C10X20D0007_3600: page 1: transactions/ returned HTTP 403.",
+          "CONT_AWD_36C10G23N0067_3600_36C10X20D0007_3600: awards/CONT_AWD_36C10G23N0067_3600_36C10X20D0007_3600/ returned HTTP 403.",
+          "CONT_AWD_36C10G24N0135_3600_36C10X20D0007_3600: awards/CONT_AWD_36C10G24N0135_3600_36C10X20D0007_3600/ returned HTTP 403.",
+          "CONT_AWD_36C10G25N0073_3600_36C10X20D0007_3600: page 1: transactions/ returned HTTP 403.",
+          "CONT_AWD_36C10X20F0051_3600_36C10X20D0007_3600: awards/CONT_AWD_36C10X20F0051_3600_36C10X20D0007_3600/ returned HTTP 403.",
+          "CONT_AWD_36C10X20N0086_3600_36C10X20D0007_3600: awards/CONT_AWD_36C10X20N0086_3600_36C10X20D0007_3600/ returned HTTP 403.",
+          "CONT_AWD_36C10X20N0116_3600_36C10X20D0007_3600: awards/CONT_AWD_36C10X20N0116_3600_36C10X20D0007_3600/ returned HTTP 403.",
+          "CONT_AWD_36C10X20N0144_3600_36C10X20D0007_3600: awards/CONT_AWD_36C10X20N0144_3600_36C10X20D0007_3600/ returned HTTP 403.",
+          "CONT_AWD_36C10X20N0155_3600_36C10X20D0007_3600: awards/CONT_AWD_36C10X20N0155_3600_36C10X20D0007_3600/ returned HTTP 403.",
+          "CONT_AWD_36C10X20N0156_3600_36C10X20D0007_3600: awards/CONT_AWD_36C10X20N0156_3600_36C10X20D0007_3600/ returned HTTP 403.",
+          "CONT_AWD_36C10X21F0073_3600_36C10X20D0007_3600: awards/CONT_AWD_36C10X21F0073_3600_36C10X20D0007_3600/ returned HTTP 403.",
+          "CONT_AWD_36C10X21N0026_3600_36C10X20D0007_3600: awards/CONT_AWD_36C10X21N0026_3600_36C10X20D0007_3600/ returned HTTP 403.",
+          "CONT_AWD_36C10X21N0079_3600_36C10X20D0007_3600: awards/CONT_AWD_36C10X21N0079_3600_36C10X20D0007_3600/ returned HTTP 403.",
+          "CONT_AWD_36C10X21N0115_3600_36C10X20D0007_3600: awards/CONT_AWD_36C10X21N0115_3600_36C10X20D0007_3600/ returned HTTP 403.",
+          "CONT_AWD_36C10X21N0143_3600_36C10X20D0007_3600: awards/CONT_AWD_36C10X21N0143_3600_36C10X20D0007_3600/ returned HTTP 403.",
+          "CONT_AWD_36C10X21N0146_3600_36C10X20D0007_3600: awards/CONT_AWD_36C10X21N0146_3600_36C10X20D0007_3600/ returned HTTP 403.",
+          "CONT_AWD_36C10X21N0159_3600_36C10X20D0007_3600: awards/CONT_AWD_36C10X21N0159_3600_36C10X20D0007_3600/ returned HTTP 403.",
+          "CONT_AWD_36C10X21N0160_3600_36C10X20D0007_3600: awards/CONT_AWD_36C10X21N0160_3600_36C10X20D0007_3600/ returned HTTP 403.",
+          "CONT_AWD_36C10X21N0180_3600_36C10X20D0007_3600: awards/CONT_AWD_36C10X21N0180_3600_36C10X20D0007_3600/ returned HTTP 403.",
+          "CONT_AWD_36C10X21N0182_3600_36C10X20D0007_3600: awards/CONT_AWD_36C10X21N0182_3600_36C10X20D0007_3600/ returned HTTP 403.",
+          "CONT_AWD_36C10X22N0038_3600_36C10X20D0007_3600: awards/CONT_AWD_36C10X22N0038_3600_36C10X20D0007_3600/ returned HTTP 403.",
+          "CONT_AWD_36C10X22N0080_3600_36C10X20D0007_3600: awards/CONT_AWD_36C10X22N0080_3600_36C10X20D0007_3600/ returned HTTP 403.",
+          "CONT_AWD_36C10X22N0086_3600_36C10X20D0007_3600: awards/CONT_AWD_36C10X22N0086_3600_36C10X20D0007_3600/ returned HTTP 403.",
+          "CONT_AWD_36C10X22N0136_3600_36C10X20D0007_3600: awards/CONT_AWD_36C10X22N0136_3600_36C10X20D0007_3600/ returned HTTP 403.",
+          "CONT_AWD_36C10X22N0138_3600_36C10X20D0007_3600: awards/CONT_AWD_36C10X22N0138_3600_36C10X20D0007_3600/ returned HTTP 403.",
+          "CONT_AWD_36C10X22N0151_3600_36C10X20D0007_3600: awards/CONT_AWD_36C10X22N0151_3600_36C10X20D0007_3600/ returned HTTP 403.",
+          "CONT_AWD_36C10X22N0152_3600_36C10X20D0007_3600: awards/CONT_AWD_36C10X22N0152_3600_36C10X20D0007_3600/ returned HTTP 403.",
+          "CONT_AWD_36C10X22N0175_3600_36C10X20D0007_3600: awards/CONT_AWD_36C10X22N0175_3600_36C10X20D0007_3600/ returned HTTP 403.",
+          "CONT_AWD_36C10X22N0186_3600_36C10X20D0007_3600: awards/CONT_AWD_36C10X22N0186_3600_36C10X20D0007_3600/ returned HTTP 403.",
+          "CONT_AWD_36C10X22N0194_3600_36C10X20D0007_3600: awards/CONT_AWD_36C10X22N0194_3600_36C10X20D0007_3600/ returned HTTP 403.",
+          "CONT_AWD_36C10X22N0196_3600_36C10X20D0007_3600: awards/CONT_AWD_36C10X22N0196_3600_36C10X20D0007_3600/ returned HTTP 403.",
+          "CONT_AWD_36C10X23N0017_3600_36C10X20D0007_3600: awards/CONT_AWD_36C10X23N0017_3600_36C10X20D0007_3600/ returned HTTP 403.",
+          "CONT_AWD_36C10X23N0049_3600_36C10X20D0007_3600: awards/CONT_AWD_36C10X23N0049_3600_36C10X20D0007_3600/ returned HTTP 403.",
+          "CONT_AWD_36C10X23N0050_3600_36C10X20D0007_3600: awards/CONT_AWD_36C10X23N0050_3600_36C10X20D0007_3600/ returned HTTP 403.",
+          "CONT_AWD_36C10X23N0061_3600_36C10X20D0007_3600: awards/CONT_AWD_36C10X23N0061_3600_36C10X20D0007_3600/ returned HTTP 403.",
+          "CONT_AWD_36C10X23N0070_3600_36C10X20D0007_3600: awards/CONT_AWD_36C10X23N0070_3600_36C10X20D0007_3600/ returned HTTP 403.",
+          "CONT_AWD_36C10X23N0140_3600_36C10X20D0007_3600: awards/CONT_AWD_36C10X23N0140_3600_36C10X20D0007_3600/ returned HTTP 403.",
+          "CONT_AWD_36C10X23N0142_3600_36C10X20D0007_3600: awards/CONT_AWD_36C10X23N0142_3600_36C10X20D0007_3600/ returned HTTP 403.",
+          "CONT_AWD_36C10X23N0158_3600_36C10X20D0007_3600: awards/CONT_AWD_36C10X23N0158_3600_36C10X20D0007_3600/ returned HTTP 403.",
+          "CONT_AWD_36C10X23N0162_3600_36C10X20D0007_3600: awards/CONT_AWD_36C10X23N0162_3600_36C10X20D0007_3600/ returned HTTP 403.",
+          "CONT_AWD_36C10X24N0101_3600_36C10X20D0007_3600: awards/CONT_AWD_36C10X24N0101_3600_36C10X20D0007_3600/ returned HTTP 403.",
+          "CONT_AWD_36C10X24N0192_3600_36C10X20D0007_3600: awards/CONT_AWD_36C10X24N0192_3600_36C10X20D0007_3600/ returned HTTP 403.",
+          "CONT_AWD_36C10X24N0206_3600_36C10X20D0007_3600: awards/CONT_AWD_36C10X24N0206_3600_36C10X20D0007_3600/ returned HTTP 403.",
+          "CONT_AWD_36C10X24N0228_3600_36C10X20D0007_3600: awards/CONT_AWD_36C10X24N0228_3600_36C10X20D0007_3600/ returned HTTP 403.",
+          "CONT_AWD_36C10X25N0194_3600_36C10X20D0007_3600: awards/CONT_AWD_36C10X25N0194_3600_36C10X20D0007_3600/ returned HTTP 403.",
+          "CONT_AWD_36C10X25N0268_3600_36C10X20D0007_3600: awards/CONT_AWD_36C10X25N0268_3600_36C10X20D0007_3600/ returned HTTP 403."
+        ],
+        "export_sha256": {
+          "bwt_action_changes.csv": "4790d913c9166ec5413a45efdb7e3c0ec57789254079442c0fc068ecb8d00d9b",
+          "market_action_changes.csv": "f418215f5a2d8683110d43fe2f5a6f87878231b15eaf6446c266b50e56ab145f",
+          "source_snapshot.json": "29047ed0ef08d78f78dfc79ca75b4f27be3778f6d961b025f8514ce68327a960",
+          "vehicle_action_changes.csv": "6f341a436084cce751e0a32cdd261805818fd7566a9dfca2cfc43c63d6d9318b",
+          "vehicle_award_changes.csv": "89cbd5c1a58257014a4a041779ba60cfd264c87ef9769b516435ab8793117f6f",
+          "vehicle_awards.csv": "c7a5080f16fd2345d109008596e3b7f3db1e8a8727b1835a35e766b4a28202b2",
+          "vehicle_market_rollup.csv": "d744049391c9be71f7dc56cd200d5457e12c0e80494b477068f7bb106b0e43cc"
+        },
+        "market_action_changes": 69,
+        "market_queries_completed": [
+          "UEI NKCBT3KN6EF3",
+          "VA market"
+        ],
+        "note": "USAspending reflects reported data. New observations and revisions can be late reports or corrections. An observed change to a transaction is distinct from a new contract modification.",
+        "parent_awards_configured": 23,
+        "parents_checked": 23,
+        "run_id": "49213691700",
+        "schema_version": 2,
+        "source": "https://api.usaspending.gov/api/v2/",
+        "status": "partial",
+        "vehicle_action_changes": 3,
+        "vehicle_transactions": 1085,
+        "vehicles": {
+          "CONT_IDV_36C10X20D0002_3600": {
+            "child_orders": 45,
+            "parent_piid": "36C10X20D0002",
+            "vehicle": "IHT (original)"
+          },
+          "CONT_IDV_36C10X20D0003_3600": {
+            "child_orders": 15,
+            "parent_piid": "36C10X20D0003",
+            "vehicle": "IHT (original)"
+          },
+          "CONT_IDV_36C10X20D0004_3600": {
+            "child_orders": 26,
+            "parent_piid": "36C10X20D0004",
+            "vehicle": "IHT (original)"
+          },
+          "CONT_IDV_36C10X20D0005_3600": {
+            "child_orders": 8,
+            "parent_piid": "36C10X20D0005",
+            "vehicle": "IHT (original)"
+          },
+          "CONT_IDV_36C10X20D0006_3600": {
+            "child_orders": 65,
+            "parent_piid": "36C10X20D0006",
+            "vehicle": "IHT (original)"
+          },
+          "CONT_IDV_36C10X20D0007_3600": {
+            "child_orders": 46,
+            "parent_piid": "36C10X20D0007",
+            "vehicle": "IHT (original)"
+          },
+          "CONT_IDV_36C10X24D0003_3600": {
+            "child_orders": 35,
+            "parent_piid": "36C10X24D0003",
+            "vehicle": "ICSP"
+          },
+          "CONT_IDV_36C10X24D0004_3600": {
+            "child_orders": 13,
+            "parent_piid": "36C10X24D0004",
+            "vehicle": "ICSP"
+          },
+          "CONT_IDV_36C10X24D0005_3600": {
+            "child_orders": 19,
+            "parent_piid": "36C10X24D0005",
+            "vehicle": "ICSP"
+          },
+          "CONT_IDV_36C10X24D0006_3600": {
+            "child_orders": 15,
+            "parent_piid": "36C10X24D0006",
+            "vehicle": "ICSP"
+          },
+          "CONT_IDV_36C10X24D0007_3600": {
+            "child_orders": 42,
+            "parent_piid": "36C10X24D0007",
+            "vehicle": "ICSP"
+          },
+          "CONT_IDV_36C10X24D0008_3600": {
+            "child_orders": 92,
+            "parent_piid": "36C10X24D0008",
+            "vehicle": "ICSP"
+          },
+          "CONT_IDV_36C10X24D0009_3600": {
+            "child_orders": 23,
+            "parent_piid": "36C10X24D0009",
+            "vehicle": "ICSP"
+          },
+          "CONT_IDV_36C10X24D0010_3600": {
+            "child_orders": 20,
+            "parent_piid": "36C10X24D0010",
+            "vehicle": "ICSP"
+          },
+          "CONT_IDV_36C10X25D0017_3600": {
+            "child_orders": 15,
+            "parent_piid": "36C10X25D0017",
+            "vehicle": "IHT 2.0"
+          },
+          "CONT_IDV_36C10X25D0018_3600": {
+            "child_orders": 6,
+            "parent_piid": "36C10X25D0018",
+            "vehicle": "IHT 2.0"
+          },
+          "CONT_IDV_36C10X25D0019_3600": {
+            "child_orders": 7,
+            "parent_piid": "36C10X25D0019",
+            "vehicle": "IHT 2.0"
+          },
+          "CONT_IDV_36C10X25D0020_3600": {
+            "child_orders": 13,
+            "parent_piid": "36C10X25D0020",
+            "vehicle": "IHT 2.0"
+          },
+          "CONT_IDV_36C10X25D0021_3600": {
+            "child_orders": 3,
+            "parent_piid": "36C10X25D0021",
+            "vehicle": "IHT 2.0"
+          },
+          "CONT_IDV_36C10X25D0022_3600": {
+            "child_orders": 3,
+            "parent_piid": "36C10X25D0022",
+            "vehicle": "IHT 2.0"
+          },
+          "CONT_IDV_36C10X25D0023_3600": {
+            "child_orders": 6,
+            "parent_piid": "36C10X25D0023",
+            "vehicle": "IHT 2.0"
+          },
+          "CONT_IDV_36C10X25D0024_3600": {
+            "child_orders": 8,
+            "parent_piid": "36C10X25D0024",
+            "vehicle": "IHT 2.0"
+          },
+          "CONT_IDV_36C10X25D0025_3600": {
+            "child_orders": 2,
+            "parent_piid": "36C10X25D0025",
+            "vehicle": "IHT 2.0"
+          }
+        }
+      }
+    },
+    "transactions": {
+      "run_url": "https://github.com/5m7w8sh2vg-sys/va-opportunity-crawler/actions/runs/49333696719",
+      "coverage": [
+        {
+          "window": "recent_delivery_orders",
+          "from": "2026-11-30",
+          "through": "2026-12-13",
+          "transactions": 24528,
+          "source_file": "PrimeTransactionsAndSubawards_2026-12-14_H16M21S48017118.zip"
+        },
+        {
+          "window": "delayed_reporting_window",
+          "from": "2026-09-01",
+          "through": "2026-09-14",
+          "transactions": 53824,
+          "source_file": "PrimeTransactionsAndSubawards_2026-12-14_H16M27S12260395.zip"
+        }
+      ]
+    },
+    "pilot": {
+      "run_url": "https://github.com/5m7w8sh2vg-sys/va-opportunity-crawler/actions/runs/47664983609",
+      "coverage": {
+        "schema_version": 1,
+        "status": "complete",
+        "published_at": "2026-12-06T15:09:58.621274+00:00",
+        "run_id": "47664983609",
+        "source": "https://api.usaspending.gov/api/v2/download/transactions/",
+        "scope": "Prime contract actions awarded by VA nationwide. Includes A/B/C/D. IDV parents are tracked separately.",
+        "partitions": [
+          {
+            "partition": "A-action_date",
+            "award_type": "BPA Call",
+            "request": {
+              "filters": {
+                "award_type_codes": [
+                  "A"
+                ],
+                "agencies": [
+                  {
+                    "type": "awarding",
+                    "tier": "toptier",
+                    "name": "Department of Veterans Affairs"
+                  }
+                ],
+                "time_period": [
+                  {
+                    "start_date": "2026-11-22",
+                    "end_date": "2026-12-05",
+                    "date_type": "action_date"
+                  }
+                ]
+              },
+              "file_format": "csv",
+              "limit": 500000
+            },
+            "raw_file": "raw/A-action_date.zip",
+            "sha256": "97abdd71dc9d6dead5e18d5bcaab3dfee72e7211d2e135ecc0544a43c44b71de",
+            "usaspending_download": "PrimeTransactionsAndSubawards_2026-12-06_H15M07S47012685.zip",
+            "usaspending_total_rows": 167,
+            "status": "complete",
+            "prime_rows": 166
+          },
+          {
+            "partition": "A-last_modified_date",
+            "award_type": "BPA Call",
+            "request": {
+              "filters": {
+                "award_type_codes": [
+                  "A"
+                ],
+                "agencies": [
+                  {
+                    "type": "awarding",
+                    "tier": "toptier",
+                    "name": "Department of Veterans Affairs"
+                  }
+                ],
+                "time_period": [
+                  {
+                    "start_date": "2026-11-06",
+                    "end_date": "2026-12-05",
+                    "date_type": "last_modified_date"
+                  }
+                ]
+              },
+              "file_format": "csv",
+              "limit": 500000
+            },
+            "raw_file": "raw/A-last_modified_date.zip",
+            "sha256": "cbf3782c8883da8d08c225740395d7f49721e075d8c2282eafe9efda2111cf7b",
+            "usaspending_download": "PrimeTransactionsAndSubawards_2026-12-06_H15M07S47183006.zip",
+            "usaspending_total_rows": 1648,
+            "status": "complete",
+            "prime_rows": 1645
+          },
+          {
+            "partition": "B-action_date",
+            "award_type": "Purchase Order",
+            "request": {
+              "filters": {
+                "award_type_codes": [
+                  "B"
+                ],
+                "agencies": [
+                  {
+                    "type": "awarding",
+                    "tier": "toptier",
+                    "name": "Department of Veterans Affairs"
+                  }
+                ],
+                "time_period": [
+                  {
+                    "start_date": "2026-11-22",
+                    "end_date": "2026-12-05",
+                    "date_type": "action_date"
+                  }
+                ]
+              },
+              "file_format": "csv",
+              "limit": 500000
+            },
+            "raw_file": "raw/B-action_date.zip",
+            "sha256": "50d6be4f51ee92c7b9dc8142d1f2c0691a9a7aedf12dd74287bbd4bd5851c25a",
+            "usaspending_download": "PrimeTransactionsAndSubawards_2026-12-06_H15M07S47183133.zip",
+            "usaspending_total_rows": 598,
+            "status": "complete",
+            "prime_rows": 598
+          },
+          {
+            "partition": "B-last_modified_date",
+            "award_type": "Purchase Order",
+            "request": {
+              "filters": {
+                "award_type_codes": [
+                  "B"
+                ],
+                "agencies": [
+                  {
+                    "type": "awarding",
+                    "tier": "toptier",
+                    "name": "Department of Veterans Affairs"
+                  }
+                ],
+                "time_period": [
+                  {
+                    "start_date": "2026-11-06",
+                    "end_date": "2026-12-05",
+                    "date_type": "last_modified_date"
+                  }
+                ]
+              },
+              "file_format": "csv",
+              "limit": 500000
+            },
+            "raw_file": "raw/B-last_modified_date.zip",
+            "sha256": "304e79e56fb9610a2ca6401afec0f49d52d7f16f411c2f86efe546d4aee747ed",
+            "usaspending_download": "PrimeTransactionsAndSubawards_2026-12-06_H15M08S10810525.zip",
+            "usaspending_total_rows": 2063,
+            "status": "complete",
+            "prime_rows": 2062
+          },
+          {
+            "partition": "C-action_date",
+            "award_type": "Delivery Order",
+            "request": {
+              "filters": {
+                "award_type_codes": [
+                  "C"
+                ],
+                "agencies": [
+                  {
+                    "type": "awarding",
+                    "tier": "toptier",
+                    "name": "Department of Veterans Affairs"
+                  }
+                ],
+                "time_period": [
+                  {
+                    "start_date": "2026-11-22",
+                    "end_date": "2026-12-05",
+                    "date_type": "action_date"
+                  }
+                ]
+              },
+              "file_format": "csv",
+              "limit": 500000
+            },
+            "raw_file": "raw/C-action_date.zip",
+            "sha256": "5d83f2b02e976b238cbd0d5ae5df231efe9327d04fdc1f480d572c1290ae1b7f",
+            "usaspending_download": "PrimeTransactionsAndSubawards_2026-12-06_H15M08S14251252.zip",
+            "usaspending_total_rows": 788,
+            "status": "complete",
+            "prime_rows": 786
+          },
+          {
+            "partition": "C-last_modified_date",
+            "award_type": "Delivery Order",
+            "request": {
+              "filters": {
+                "award_type_codes": [
+                  "C"
+                ],
+                "agencies": [
+                  {
+                    "type": "awarding",
+                    "tier": "toptier",
+                    "name": "Department of Veterans Affairs"
+                  }
+                ],
+                "time_period": [
+                  {
+                    "start_date": "2026-11-06",
+                    "end_date": "2026-12-05",
+                    "date_type": "last_modified_date"
+                  }
+                ]
+              },
+              "file_format": "csv",
+              "limit": 500000
+            },
+            "raw_file": "raw/C-last_modified_date.zip",
+            "sha256": "be9710b8ba2ef7ceb29e92a71dc81a896c44bb6d5b526db00b797cae1a709839",
+            "usaspending_download": "PrimeTransactionsAndSubawards_2026-12-06_H15M08S21370751.zip",
+            "usaspending_total_rows": 4468,
+            "status": "complete",
+            "prime_rows": 3534
+          },
+          {
+            "partition": "D-action_date",
+            "award_type": "Definitive Contract",
+            "request": {
+              "filters": {
+                "award_type_codes": [
+                  "D"
+                ],
+                "agencies": [
+                  {
+                    "type": "awarding",
+                    "tier": "toptier",
+                    "name": "Department of Veterans Affairs"
+                  }
+                ],
+                "time_period": [
+                  {
+                    "start_date": "2026-11-22",
+                    "end_date": "2026-12-05",
+                    "date_type": "action_date"
+                  }
+                ]
+              },
+              "file_format": "csv",
+              "limit": 500000
+            },
+            "raw_file": "raw/D-action_date.zip",
+            "sha256": "9fd7bc54d30f0259912d73ba4d84818c60390bd0176470ad7cc8ef0204ae23e8",
+            "usaspending_download": "PrimeTransactionsAndSubawards_2026-12-06_H15M08S39954606.zip",
+            "usaspending_total_rows": 197,
+            "status": "complete",
+            "prime_rows": 196
+          },
+          {
+            "partition": "D-last_modified_date",
+            "award_type": "Definitive Contract",
+            "request": {
+              "filters": {
+                "award_type_codes": [
+                  "D"
+                ],
+                "agencies": [
+                  {
+                    "type": "awarding",
+                    "tier": "toptier",
+                    "name": "Department of Veterans Affairs"
+                  }
+                ],
+                "time_period": [
+                  {
+                    "start_date": "2026-11-06",
+                    "end_date": "2026-12-05",
+                    "date_type": "last_modified_date"
+                  }
+                ]
+              },
+              "file_format": "csv",
+              "limit": 500000
+            },
+            "raw_file": "raw/D-last_modified_date.zip",
+            "sha256": "785ab595a57544b2445e4d180d6bce81542ae672974b4d5fa8e1137a3e9cf65c",
+            "usaspending_download": "PrimeTransactionsAndSubawards_2026-12-06_H15M08S43213749.zip",
+            "usaspending_total_rows": 805,
+            "status": "complete",
+            "prime_rows": 789
+          }
+        ],
+        "partitions_by_status": {
+          "complete": 8
+        },
+        "raw_prime_rows": 9776,
+        "unique_exported_transactions": 8030,
+        "exported_transactions_by_award_type": {
+          "B": 2062,
+          "D": 789,
+          "C": 3534,
+          "A": 1645
+        },
+        "observed_in_both_date_bases": 1746,
+        "older_actions_seen_by_modified_date": 6284,
+        "unresolved_transaction_conflicts": 0,
+        "export_sha256": {
+          "va-prime-transactions.csv": "0926e975f46c69ffcce0a8980f0c22def9ba930f228c6ef3545465fdf4d1373a"
+        }
+      },
+      "selection": {
+        "selected": {
+          "conclusion": "success",
+          "createdAt": "2026-12-06T15:07:39Z",
+          "databaseId": 47664983609,
+          "event": "schedule",
+          "headBranch": "main",
+          "status": "completed",
+          "url": "https://github.com/5m7w8sh2vg-sys/va-opportunity-crawler/actions/runs/47664983609"
+        },
+        "csv_sha256": "0926e975f46c69ffcce0a8980f0c22def9ba930f228c6ef3545465fdf4d1373a",
+        "newer_runs": [
+          {
+            "conclusion": "failure",
+            "createdAt": "2026-12-14T05:09:01Z",
+            "databaseId": 49217223973,
+            "event": "schedule",
+            "headBranch": "main",
+            "status": "completed",
+            "url": "https://github.com/5m7w8sh2vg-sys/va-opportunity-crawler/actions/runs/49217223973",
+            "selection_reason": "failure"
+          },
+          {
+            "conclusion": "failure",
+            "createdAt": "2026-12-13T05:39:46Z",
+            "databaseId": 49072723165,
+            "event": "schedule",
+            "headBranch": "main",
+            "status": "completed",
+            "url": "https://github.com/5m7w8sh2vg-sys/va-opportunity-crawler/actions/runs/49072723165",
+            "selection_reason": "failure"
+          },
+          {
+            "conclusion": "failure",
+            "createdAt": "2026-12-11T15:53:26Z",
+            "databaseId": 48818684590,
+            "event": "schedule",
+            "headBranch": "main",
+            "status": "completed",
+            "url": "https://github.com/5m7w8sh2vg-sys/va-opportunity-crawler/actions/runs/48818684590",
+            "selection_reason": "failure"
+          },
+          {
+            "conclusion": "failure",
+            "createdAt": "2026-12-10T16:02:08Z",
+            "databaseId": 48587599360,
+            "event": "schedule",
+            "headBranch": "main",
+            "status": "completed",
+            "url": "https://github.com/5m7w8sh2vg-sys/va-opportunity-crawler/actions/runs/48587599360",
+            "selection_reason": "failure"
+          },
+          {
+            "conclusion": "failure",
+            "createdAt": "2026-12-09T16:00:29Z",
+            "databaseId": 48343492216,
+            "event": "schedule",
+            "headBranch": "main",
+            "status": "completed",
+            "url": "https://github.com/5m7w8sh2vg-sys/va-opportunity-crawler/actions/runs/48343492216",
+            "selection_reason": "failure"
+          },
+          {
+            "conclusion": "failure",
+            "createdAt": "2026-12-08T15:26:21Z",
+            "databaseId": 48093550092,
+            "event": "schedule",
+            "headBranch": "main",
+            "status": "completed",
+            "url": "https://github.com/5m7w8sh2vg-sys/va-opportunity-crawler/actions/runs/48093550092",
+            "selection_reason": "failure"
+          },
+          {
+            "conclusion": "failure",
+            "createdAt": "2026-12-07T15:31:31Z",
+            "databaseId": 47855118626,
+            "event": "schedule",
+            "headBranch": "main",
+            "status": "completed",
+            "url": "https://github.com/5m7w8sh2vg-sys/va-opportunity-crawler/actions/runs/47855118626",
+            "selection_reason": "failure"
+          }
+        ]
+      }
+    },
+    "market": {
+      "run_url": "https://github.com/5m7w8sh2vg-sys/va-opportunity-crawler/actions/runs/49333696719",
+      "coverage": {
+        "checked": "2026-12-14T16:21:47.516431+00:00",
+        "parents": {
+          "75N98119D00087": {
+            "orders_listed": 5,
+            "source": "https://govtribe.com/award/federal-contract-award/delivery-order-75n98119d00087-70sbur21f00000194"
+          },
+          "75N98120D00227": {
+            "orders_listed": 4,
+            "source": "https://nitaac.nih.gov/gwacs/cio-sp3-small-business/contract-holder/excella-inc"
+          },
+          "HHSN316201200061W": {
+            "orders_listed": 15,
+            "source": "https://govtribe.com/award/federal-idv-award/government-wide-acquisition-contract-gwac-hhsn316201200061w"
+          },
+          "HHSN316201200173W": {
+            "orders_listed": 9,
+            "source": "https://nitaac.nih.gov/gwacs/cio-sp3-small-business/contract-holder/soft-tech-consulting-inc"
+          },
+          "HHSN316201200096W": {
+            "orders_listed": 7,
+            "source": "https://nitaac.nih.gov/gwacs/cio-sp3-small-business/contract-holder/soft-tech-consulting-inc"
+          },
+          "HHSN316201200193W": {
+            "orders_listed": 14,
+            "source": "https://nitaac.nih.gov/gwacs/cio-sp3-small-business/contract-holder/dv-united-llc"
+          },
+          "HHSN316201200060W": {
+            "orders_listed": 6,
+            "source": "https://nitaac.nih.gov/gwacs/cio-sp3-small-business/contract-holder/dv-united-llc"
+          },
+          "75N98118D00040": {
+            "orders_listed": 7,
+            "source": "https://www.usaspending.gov/award/CONT_AWD_75N95025F00001_7529_75N98118D00040_7529"
+          },
+          "75N98120D00115": {
+            "orders_listed": 1,
+            "source": "https://nitaac.nih.gov/gwacs/cio-sp3-small-business/contract-holder/zermount-inc"
+          }
+        },
+        "errors": [],
+        "workforce": "Reviewed November 27 2026 edition used. Live retrieval unavailable: HTTP Error 403: Forbidden",
+        "order_profiles": 68,
+        "occupations": 20,
+        "status": "complete within listed parents"
+      }
+    }
+  },
+  "row_counts": {
+    "Edition": 17,
+    "Opportunities": 73736,
+    "Awards": 82188,
+    "Modifications": 86541,
+    "Transaction review": 848,
+    "Notice award links": 23659,
+    "Shared solicitations": 8529,
+    "Occupation and location": 160265,
+    "Vehicle notice coverage": 279,
+    "Forecasts": 174,
+    "National workforce": 20,
+    "Local market references": 4,
+    "Wage trends": 22
+  },
+  "notice_award_matching": {
+    "rows_by_status": {
+      "See shared solicitation group": 6849,
+      "No candidate in loaded awards": 5157,
+      "Solicitation candidate": 139,
+      "PIID corroborated": 107,
+      "Competing solicitation candidates": 10904,
+      "Conflicting candidate": 503
+    },
+    "notices_examined": 73736,
+    "awards_examined": 82188,
+    "notices_with_pair": 466,
+    "awards_with_pair": 2803,
+    "awards_without_pair": 79385,
+    "shared_solicitation_groups": 1,
+    "shared_group_members": 8529,
+    "grouped_notices": 6932,
+    "grouped_awards": 1597,
+    "awards_without_solicitation": 68150,
+    "scope": "SAM public extract and USAspending award rows loaded in this workbook edition"
+  },
+  "transaction_keys_by_source": {
+    "VA pilot": 7590,
+    "Bulk + VA pilot": 440,
+    "Bulk": 77912
+  },
+  "worksite_geography": {
+    "record_counts_by_method": {
+      "Notice": {
+        "City and state estimate": 3932,
+        "Unresolved": 47662,
+        "ZIP estimate": 20722,
+        "Records with a unique wage area": 24164,
+        "Outside US wage geography": 1420
+      },
+      "Award": {
+        "Published county FIPS": 78717,
+        "Records with a unique wage area": 79050,
+        "Outside US wage geography": 2678,
+        "Historical county reconciliation": 175,
+        "Unresolved": 323,
+        "Territorial worksite": 231,
+        "Conflicting published worksite": 47,
+        "Reported county name": 6
+      },
+      "Forecast": {
+        "Unresolved": 174
+      }
+    },
+    "county_crosswalk_counts": {
+      "Unique wage area": 3222
+    }
+  },
+  "input_sha256": {
+    "us-postal.zip": "702840a6e6a687770b703bb7b9266e761f2c6ffcfcc84974cddf3ca3618f0946",
+    "onet.zip": "7758ec966fd91895b3d290b83c9f1f1d46730d37fdda4faac67104d1c0d2a780",
+    "sources.json": "3352064ca9228b5e19ab7be55061ca4163602f2f4f0df1d5420ac273e5a075af",
+    "wages.zip": "edc01f64e2f805efe577337935e5c664adbd93d3135750aff8015fefe805f08f",
+    "sam.csv": "3b75cdcde5d8381fee2a6bc049233e1d9e8141ae62841586a89279bf88370fae",
+    "census-counties.zip": "6a99ca00efbc0be5112e225d4102704c51d5ce3b16e3afd6e4159460595fd12a",
+    "transactions/delayed_reporting_window.zip": "1b026a826affdb162fd43baf94df8bfa8aec7fb4948fda82dfe20df395548680",
+    "transactions/source.url": "555b9fc68160488db30aaf0134a47266f6e0f34a97f9a36851988c5a99c37f4a",
+    "transactions/coverage.json": "749f7f2fbc2ca72133980718349ba95d675cc33d9de71da1d6af0878bdc321bc",
+    "transactions/recent_delivery_orders.zip": "b186ad5500f9248c5d65c306d6b928ae7633722f4dfe9d716c0113b692ea714e",
+    "vehicles/source_snapshot.json": "29047ed0ef08d78f78dfc79ca75b4f27be3778f6d961b025f8514ce68327a960",
+    "vehicles/vehicle_action_changes.csv": "6f341a436084cce751e0a32cdd261805818fd7566a9dfca2cfc43c63d6d9318b",
+    "vehicles/source.url": "fdab18577491e0b1a0e54ce73b13432ed68c7515fc73897167db06972a3ac8ad",
+    "vehicles/bwt_action_changes.csv": "4790d913c9166ec5413a45efdb7e3c0ec57789254079442c0fc068ecb8d00d9b",
+    "vehicles/vehicle_award_changes.csv": "89cbd5c1a58257014a4a041779ba60cfd264c87ef9769b516435ab8793117f6f",
+    "vehicles/vehicle_awards.csv": "c7a5080f16fd2345d109008596e3b7f3db1e8a8727b1835a35e766b4a28202b2",
+    "vehicles/market_action_changes.csv": "f418215f5a2d8683110d43fe2f5a6f87878231b15eaf6446c266b50e56ab145f",
+    "vehicles/vehicle_market_rollup.csv": "d744049391c9be71f7dc56cd200d5457e12c0e80494b477068f7bb106b0e43cc",
+    "vehicles/manifest.json": "c10382434d4186e3e89a60470d7ac8fcebb8e5e04f2ba12d5fd9ca49226673f2",
+    "market/source.url": "555b9fc68160488db30aaf0134a47266f6e0f34a97f9a36851988c5a99c37f4a",
+    "market/national_workforce.csv": "1ad3bf71f448f9f56b67f0b975e9c3e25982f256748bcbaad8634718219eae4a",
+    "market/coverage.json": "7937e5359b6f17a0d9a3a0fbc6a101673a7be715cafc896ccb698f5b362538eb",
+    "market/public_orders.csv": "937b6312c7dc5c156b29834e074f17bbfaaa725dc2cdea31a003e495c7272390",
+    "pilot/va-prime-transactions.csv": "0926e975f46c69ffcce0a8980f0c22def9ba930f228c6ef3545465fdf4d1373a",
+    "pilot/source.url": "a2157c9d4aaaeac37b10a3d9ed19fba114ccf1f149abbe31271ca18a1adfc78f",
+    "pilot/coverage.json": "254a52d6e3ed5fb87de8646d9f1b32e2c64c6ba289ff24cdbe77d362a98dbcb2",
+    "pilot/selection.json": "c09bb32724b5ee0324d9908963c3c7465f9d53079636c793608fd04ccd6d5703"
+  },
+  "repository_inputs_sha256": {
+    "reports/enterprise/government-forecast.csv": "8449c1371208707a07f108af15444b85fbf79d84de166f88079b339f5d03c7dc",
+    "reports/enterprise/eci.csv": "4aa8c72975bab7e8304fa57e55997c61c7641be6449f1bb8f7d31bce8fc49c3f",
+    "reports/staffing-market.csv": "50fe86c85530824837496de5821352450b594979456950165f975d28d2ebd12f"
+  },
+  "export_sha256": {
+    "award-actions-ui-rehearsal.json": "c61963711975add1c7384c711a235d5dd299d8544eae0b18d16bce58b847a3f0",
+    "DOL_2026-2027_Wage_Files.zip": "edc01f64e2f805efe577337935e5c664adbd93d3135750aff8015fefe805f08f",
+    "Public_BD_2026-12-14.xlsx": "0beb2297c3b50f7bda53b114cc537092c07fd8fbca900a4d52fff3a74ce8937a",
+    "worksite-review.csv": "d16f4bbcebafea33cd2aa34b0111049347943582fb52c44fc21be000d1113309",
+    "county-wage-crosswalk.csv": "b2b5066e792b8d17cdccaab7a2358c058f23ea75c47e0074540d7bd76a3c13a4",
+    "notice-award-links.csv": "7671abdde91740f36c1c75cb3d527aaf0979e90264220ab967344033c9af068b",
+    "sam-archive-coverage.json": "0bc79678b230f76aa91ad89d80260fd66b2f00483a1ad799ed3d12486b7e1ddc",
+    "shared-solicitations.csv": "b312cd92bbe4ff7d8cf5adc6c500852efea3149dc4fb4a03cda19753407785bc",
+    "award-relationships.json": "04f46d69072fa99154b27ee7ffddf9a1e58410b60de1f7470396023ab0373f5c",
+    "award-actions.json": "04945d3f5be026f21f029effd28c89d346580dc72e457fb9fef5916690cb308e",
+    "award-actions-manifest.json": "0a216dce445ee04a3bc971c670fd82d80e09a0d8326218dea13dcd8ec3565c16",
+    "award-actions-verification.json": "013d85556e5bac9ae266eb326c73d0c7c897b52dfefcc3a56bca574afdee070d",
+    "Meridian_2B_Hub_Integration.zip": "f1e1cf7c59b13e7b80727793dd92a2f246a058838d5b24c9885c022a009bc89e",
+    "Meridian_2B_CLAUDE_HANDOFF.txt": "b3641b50d3f5fad7981211f85f256dea4ef49b4ef6627c17e38f68ec970baa44"
+  },
+  "award_relationships": {
+    "unresolved": 25,
+    "source-reported": 254,
+    "corroborated": 3,
+    "conflicting": 1
+  }
+}
