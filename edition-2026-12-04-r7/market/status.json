@@ -1,0 +1,82 @@
+{
+  "ceilings": {
+    "changed": true,
+    "checked": "2026-12-01T16:13:46+00:00",
+    "digest": "7a875983024c898623eb1ad17d880b5ffc7c5a864d896c978f4a83547a417a8a",
+    "rows": 200,
+    "status": "Current",
+    "verified": "2026-12-01T16:13:46+00:00"
+  },
+  "county-health": {
+    "changed": false,
+    "checked": "2026-12-01T16:14:35+00:00",
+    "digest": "cd68c93a3c97c69768871a97d2ff3bdd03c54040c11e30a7f97661e1049b0065",
+    "reason": "HTTP 502",
+    "rows": 3850,
+    "status": "Check incomplete",
+    "verified": "2026-11-27T17:00:58+00:00"
+  },
+  "ecec": {
+    "changed": false,
+    "checked": "2026-12-01T16:13:33+00:00",
+    "digest": "5aaa267bafa2f401fc505f8696d2d47250c0371f0636836e006b6d414b2f768a",
+    "reason": "HTTP 403",
+    "rows": 3,
+    "status": "Check incomplete",
+    "verified": "2026-11-27T16:59:44+00:00"
+  },
+  "eci": {
+    "changed": false,
+    "checked": "2026-12-01T16:13:32+00:00",
+    "digest": "4aa8c72975bab7e8304fa57e55997c61c7641be6449f1bb8f7d31bce8fc49c3f",
+    "rows": 22,
+    "status": "Current",
+    "verified": "2026-12-01T16:13:32+00:00"
+  },
+  "government-forecast": {
+    "changed": false,
+    "checked": "2026-12-01T16:13:58+00:00",
+    "digest": "15036c4ed2598853eebd7c5629f6173544b5efd1d8df5109f4ef538544fb3db3",
+    "rows": 173,
+    "status": "Current",
+    "verified": "2026-12-01T16:13:58+00:00"
+  },
+  "historical-vintages": {
+    "changed": false,
+    "checked": "2026-12-01T16:16:11+00:00",
+    "digest": "f95268e865ece581f85256f1c31468fc564c772c73152bc5cfd82dbf565b5915",
+    "reason": "TimeoutError",
+    "rows": 22,
+    "status": "Check incomplete",
+    "verified": "2026-11-27T17:01:00+00:00"
+  },
+  "qcew": {
+    "changed": false,
+    "checked": "2026-12-01T16:13:33+00:00",
+    "digest": "522a6c05c8ef6781b1f7605691865704df2d970edd01cf5257f41720311d0b9d",
+    "rows": 6,
+    "status": "Current",
+    "verified": "2026-12-01T16:13:33+00:00"
+  },
+  "va-forecast": {
+    "checked": "2026-12-01T16:13:47+00:00",
+    "reason": "VA public forecast form returned a server error",
+    "status": "Check incomplete"
+  },
+  "wage-determination": {
+    "changed": false,
+    "checked": "2026-12-01T16:16:09+00:00",
+    "digest": "541e7d96260f72f80e3afcf0baf801450c3d79482e72b2469fff30624095af0c",
+    "rows": 1038,
+    "status": "Current",
+    "verified": "2026-12-01T16:16:09+00:00"
+  },
+  "workforce": {
+    "changed": false,
+    "checked": "2026-12-01T16:13:34+00:00",
+    "digest": "d5bf85b7673095ff9dcd697c57d3a0cd8281d6921d2a2b3c04d28a9af1d33efe",
+    "rows": 27,
+    "status": "Current",
+    "verified": "2026-12-01T16:13:34+00:00"
+  }
+}
