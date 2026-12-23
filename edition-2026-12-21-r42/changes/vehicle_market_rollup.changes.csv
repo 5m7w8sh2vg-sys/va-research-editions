@@ -1,0 +1,14 @@
+change,vehicle,recipient,recipient_uei,field,previous,current
+added,BETPSS2,AGILERANK LLC,Y5PTNH8M5GA1,,,"{""order_count"": ""1"", ""orders_with_amount"": ""1"", ""recipient"": ""AGILERANK LLC"", ""recipient_uei"": ""Y5PTNH8M5GA1"", ""reported_order_obligations"": ""902720.00"", ""vehicle"": ""BETPSS2""}"
+changed,ICSP,"BLUE WATER THINKING,LLC",NKCBT3KN6EF3,order_count,19,22
+changed,ICSP,"BLUE WATER THINKING,LLC",NKCBT3KN6EF3,orders_with_amount,19,22
+changed,ICSP,"BLUE WATER THINKING,LLC",NKCBT3KN6EF3,reported_order_obligations,21917973.58,25170503.74
+added,ICSP,PRIME PHYSICIANS TRI PROVIDERS LLC,FT1SJ698WEY5,,,"{""order_count"": ""1"", ""orders_with_amount"": ""1"", ""recipient"": ""PRIME PHYSICIANS TRI PROVIDERS LLC"", ""recipient_uei"": ""FT1SJ698WEY5"", ""reported_order_obligations"": ""4624415.88"", ""vehicle"": ""ICSP""}"
+changed,ICSP,PROMETHEUS FEDERAL SERVICES LLC,G6Y7CGJ7JLU6,reported_order_obligations,62179783.16,63893845.16
+changed,ICSP,"TITAN-AUXO, LLC",NKRTU726LYL7,reported_order_obligations,133046051.16,134890255.64
+changed,ICSP,WELLPATH MEDICAL LLC,FT1SJ698WEY5,order_count,20,19
+changed,ICSP,WELLPATH MEDICAL LLC,FT1SJ698WEY5,orders_with_amount,20,19
+changed,ICSP,WELLPATH MEDICAL LLC,FT1SJ698WEY5,reported_order_obligations,40618823.43,35994407.55
+changed,IHT 2.0,PROMETHEUS FEDERAL SERVICES LLC,G6Y7CGJ7JLU6,reported_order_obligations,37253192.99,38971048.37
+changed,T4NG,CLEAR VANTAGE POINT SOLUTIONS LLC,FEYKN1UHDSR3,reported_order_obligations,226669866.68,228254063.36
+changed,T4NG,VETERANS EZ INFO INC.,HH52KZGMV2Y6,reported_order_obligations,673527410.86,677923177.33
