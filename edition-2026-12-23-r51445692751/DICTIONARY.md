@@ -1,0 +1,1353 @@
+# Research edition data dictionary
+
+Monetary values are nominal USD. Identifiers and geographic codes retain leading zeros. Empty values mean unavailable. Each section identifies its source in edition.json.
+
+Change tables retain every comparison row. When previous or current would exceed 1,000 characters, the value is represented as sha256:<64 lowercase hexadecimal characters>;bytes=<UTF-8 byte length>, calculated over the exact original CSV field text before quoting. The full current and previous values remain in their respective edition data files. Literal carriage returns and newlines in shorter values are represented as \r and \n so each change record occupies one physical line.
+
+Baseline change tables compare the underlying SAM notice projection without crawler edition_id, observed_at or evidence at any depth. The raw baselines.ndjson and its evidence are unchanged. Fields like posted_date, last_seen, designation, returned_this_run and solicitation_number remain comparable. Replaying r47 to r48 reduced changed-field rows from 9,011 to 838 (71 added rows unchanged); the comparison file fell from 3,570,918 to 356,620 bytes. These are measured benchmark counts, not a fixed count for subsequent editions.
+
+Requirements delivery includes deduplicated previously read lines for notices whose response deadline has not passed; unknown deadlines are not treated as closed. Each retained proposal links to its version_id and the document's original observed_at. The upstream coverage and source status continue to describe the current retrieval/parsing observation, not retained lines. SUMMARY.md reports carried document/line counts and added feed bytes.
+
+## SUMMARY.md
+
+Source: edition.
+UTF-8 Markdown document.
+
+## changes/award-actions.changes.csv
+
+Source: edition.
+
+| Field | Type | Meaning and unit |
+|---|---|---|
+| change | text | Source or edition comparison classification |
+| action_id | text | Action id |
+| field | text | Changed field name when a record matched by key |
+| previous | text | Field value in the preceding edition or absent record as JSON |
+| current | text | Field value in this edition or added record as JSON |
+
+## changes/award-relationships.changes.csv
+
+Source: edition.
+
+| Field | Type | Meaning and unit |
+|---|---|---|
+| change | text | Source or edition comparison classification |
+| relationship_id | text | Relationship id |
+| field | text | Changed field name when a record matched by key |
+| previous | text | Field value in the preceding edition or absent record as JSON |
+| current | text | Field value in this edition or added record as JSON |
+
+## changes/award-snapshots.changes.csv
+
+Source: edition.
+
+| Field | Type | Meaning and unit |
+|---|---|---|
+| change | text | Source or edition comparison classification |
+| snapshot_id | text | Snapshot id |
+| field | text | Changed field name when a record matched by key |
+| previous | text | Field value in the preceding edition or absent record as JSON |
+| current | text | Field value in this edition or added record as JSON |
+
+## changes/baselines.changes.csv
+
+Source: edition.
+
+| Field | Type | Meaning and unit |
+|---|---|---|
+| change | text | Source or edition comparison classification |
+| notice_id | text | Notice id |
+| field | text | Changed field name when a record matched by key |
+| previous | text | Field value in the preceding edition or absent record as JSON |
+| current | text | Field value in this edition or added record as JSON |
+
+## changes/bwt_action_changes.changes.csv
+
+Source: edition.
+
+| Field | Type | Meaning and unit |
+|---|---|---|
+| change | text | Source or edition comparison classification |
+| source_transaction_key | text | Source award ID and transaction ID; blank when unavailable |
+| field | text | Changed field name when a record matched by key |
+| previous | text | Field value in the preceding edition or absent record as JSON |
+| current | text | Field value in this edition or added record as JSON |
+
+## changes/county-health.changes.csv
+
+Source: edition.
+
+| Field | Type | Meaning and unit |
+|---|---|---|
+| change | text | Source or edition comparison classification |
+| release | text | Release |
+| county_fips | text | Five-digit county FIPS code |
+| file | text | File |
+| source_field | text | Source field |
+| observation_year | text | Observation year |
+| field | text | Changed field name when a record matched by key |
+| previous | text | Field value in the preceding edition or absent record as JSON |
+| current | text | Field value in this edition or added record as JSON |
+
+## changes/ecec.changes.csv
+
+Source: edition.
+
+| Field | Type | Meaning and unit |
+|---|---|---|
+| change | text | Source or edition comparison classification |
+| period | text | Period |
+| population | text | Population |
+| component | text | Component |
+| field | text | Changed field name when a record matched by key |
+| previous | text | Field value in the preceding edition or absent record as JSON |
+| current | text | Field value in this edition or added record as JSON |
+
+## changes/eci.changes.csv
+
+Source: edition.
+
+| Field | Type | Meaning and unit |
+|---|---|---|
+| change | text | Source or edition comparison classification |
+| series | text | Series |
+| period | text | Period |
+| field | text | Changed field name when a record matched by key |
+| previous | text | Field value in the preceding edition or absent record as JSON |
+| current | text | Field value in this edition or added record as JSON |
+
+## changes/event-evidence.changes.csv
+
+Source: edition.
+
+| Field | Type | Meaning and unit |
+|---|---|---|
+| change | text | Source or edition comparison classification |
+| event_id | text | Event id |
+| field | text | Changed field name when a record matched by key |
+| previous | text | Field value in the preceding edition or absent record as JSON |
+| current | text | Field value in this edition or added record as JSON |
+
+## changes/events.changes.csv
+
+Source: edition.
+
+| Field | Type | Meaning and unit |
+|---|---|---|
+| change | text | Source or edition comparison classification |
+| event_id | text | Event id |
+| field | text | Changed field name when a record matched by key |
+| previous | text | Field value in the preceding edition or absent record as JSON |
+| current | text | Field value in this edition or added record as JSON |
+
+## changes/government-forecast.changes.csv
+
+Source: edition.
+
+| Field | Type | Meaning and unit |
+|---|---|---|
+| change | text | Source or edition comparison classification |
+| forecast_id | text | Forecast id |
+| field | text | Changed field name when a record matched by key |
+| previous | text | Field value in the preceding edition or absent record as JSON |
+| current | text | Field value in this edition or added record as JSON |
+
+## changes/historical-vintages.changes.csv
+
+Source: edition.
+
+| Field | Type | Meaning and unit |
+|---|---|---|
+| change | text | Source or edition comparison classification |
+| series | text | Series |
+| as_of | text | Reference date or requested historical vintage |
+| period | text | Period |
+| field | text | Changed field name when a record matched by key |
+| previous | text | Field value in the preceding edition or absent record as JSON |
+| current | text | Field value in this edition or added record as JSON |
+
+## changes/market_action_changes.changes.csv
+
+Source: edition.
+
+| Field | Type | Meaning and unit |
+|---|---|---|
+| change | text | Source or edition comparison classification |
+| source_transaction_key | text | Source award ID and transaction ID; blank when unavailable |
+| field | text | Changed field name when a record matched by key |
+| previous | text | Field value in the preceding edition or absent record as JSON |
+| current | text | Field value in this edition or added record as JSON |
+
+## changes/national_workforce.changes.csv
+
+Source: edition.
+
+| Field | Type | Meaning and unit |
+|---|---|---|
+| change | text | Source or edition comparison classification |
+| soc | text | Standard Occupational Classification code |
+| field | text | Changed field name when a record matched by key |
+| previous | text | Field value in the preceding edition or absent record as JSON |
+| current | text | Field value in this edition or added record as JSON |
+
+## changes/qcew.changes.csv
+
+Source: edition.
+
+| Field | Type | Meaning and unit |
+|---|---|---|
+| change | text | Source or edition comparison classification |
+| period | text | Period |
+| county_fips | text | Five-digit county FIPS code |
+| naics | text | North American Industry Classification System code |
+| field | text | Changed field name when a record matched by key |
+| previous | text | Field value in the preceding edition or absent record as JSON |
+| current | text | Field value in this edition or added record as JSON |
+
+## changes/requirement-documents.changes.csv
+
+Source: edition.
+
+| Field | Type | Meaning and unit |
+|---|---|---|
+| change | text | Source or edition comparison classification |
+| notice_id | text | Notice id |
+| attachment_id | text | Attachment id |
+| version_id | text | Version id |
+| field | text | Changed field name when a record matched by key |
+| previous | text | Field value in the preceding edition or absent record as JSON |
+| current | text | Field value in this edition or added record as JSON |
+
+## changes/requirement-proposals.changes.csv
+
+Source: edition.
+
+| Field | Type | Meaning and unit |
+|---|---|---|
+| change | text | Source or edition comparison classification |
+| id | text | Id |
+| field | text | Changed field name when a record matched by key |
+| previous | text | Field value in the preceding edition or absent record as JSON |
+| current | text | Field value in this edition or added record as JSON |
+
+## changes/sam-attachments.changes.csv
+
+Source: edition.
+
+| Field | Type | Meaning and unit |
+|---|---|---|
+| change | text | Source or edition comparison classification |
+| notice_id | text | Notice id |
+| attachment_id | text | Attachment id |
+| field | text | Changed field name when a record matched by key |
+| previous | text | Field value in the preceding edition or absent record as JSON |
+| current | text | Field value in this edition or added record as JSON |
+
+## changes/sam-notices.changes.csv
+
+Source: edition.
+
+| Field | Type | Meaning and unit |
+|---|---|---|
+| change | text | Source or edition comparison classification |
+| notice_id | text | Notice id |
+| field | text | Changed field name when a record matched by key |
+| previous | text | Field value in the preceding edition or absent record as JSON |
+| current | text | Field value in this edition or added record as JSON |
+
+## changes/sam-revisions.changes.csv
+
+Source: edition.
+
+| Field | Type | Meaning and unit |
+|---|---|---|
+| change | text | Source or edition comparison classification |
+| notice_id | text | Notice id |
+| revision_id | text | Revision id |
+| field | text | Changed field name when a record matched by key |
+| previous | text | Field value in the preceding edition or absent record as JSON |
+| current | text | Field value in this edition or added record as JSON |
+
+## changes/staffing-market.changes.csv
+
+Source: edition.
+
+| Field | Type | Meaning and unit |
+|---|---|---|
+| change | text | Source or edition comparison classification |
+| facility_id | text | Facility id |
+| soc | text | Standard Occupational Classification code |
+| field | text | Changed field name when a record matched by key |
+| previous | text | Field value in the preceding edition or absent record as JSON |
+| current | text | Field value in this edition or added record as JSON |
+
+## changes/vehicle_action_changes.changes.csv
+
+Source: edition.
+
+| Field | Type | Meaning and unit |
+|---|---|---|
+| change | text | Source or edition comparison classification |
+| source_transaction_key | text | Source award ID and transaction ID; blank when unavailable |
+| field | text | Changed field name when a record matched by key |
+| previous | text | Field value in the preceding edition or absent record as JSON |
+| current | text | Field value in this edition or added record as JSON |
+
+## changes/vehicle_actions.changes.csv
+
+Source: usaspending_watch.
+
+| Field | Type | Meaning and unit |
+|---|---|---|
+| change | text | Source or edition comparison classification |
+| source_transaction_key | text | Source award ID and transaction ID; blank when unavailable |
+| field | text | Changed field name when a record matched by key |
+| previous | text | Field value in the preceding edition or absent record as JSON |
+| current | text | Field value in this edition or added record as JSON |
+
+## changes/vehicle_award_changes.changes.csv
+
+Source: edition.
+
+| Field | Type | Meaning and unit |
+|---|---|---|
+| change | text | Source or edition comparison classification |
+| award_id | text | Award id |
+| field | text | Changed field name when a record matched by key |
+| previous | text | Field value in the preceding edition or absent record as JSON |
+| current | text | Field value in this edition or added record as JSON |
+
+## changes/vehicle_awards.changes.csv
+
+Source: edition.
+
+| Field | Type | Meaning and unit |
+|---|---|---|
+| change | text | Source or edition comparison classification |
+| award_id | text | Award id |
+| field | text | Changed field name when a record matched by key |
+| previous | text | Field value in the preceding edition or absent record as JSON |
+| current | text | Field value in this edition or added record as JSON |
+
+## changes/vehicle_market_rollup.changes.csv
+
+Source: edition.
+
+| Field | Type | Meaning and unit |
+|---|---|---|
+| change | text | Source or edition comparison classification |
+| vehicle | text | Vehicle |
+| recipient | text | Recipient |
+| recipient_uei | text | Recipient Unique Entity Identifier |
+| field | text | Changed field name when a record matched by key |
+| previous | text | Field value in the preceding edition or absent record as JSON |
+| current | text | Field value in this edition or added record as JSON |
+
+## changes/vehicle_parents.changes.csv
+
+Source: usaspending_watch.
+
+| Field | Type | Meaning and unit |
+|---|---|---|
+| change | text | Source or edition comparison classification |
+| vehicle | text | Vehicle |
+| parent_piid | text | Parent vehicle procurement instrument identifier |
+| field | text | Changed field name when a record matched by key |
+| previous | text | Field value in the preceding edition or absent record as JSON |
+| current | text | Field value in this edition or added record as JSON |
+
+## changes/vocabulary-coverage_patterns.changes.csv
+
+Source: edition.
+
+| Field | Type | Meaning and unit |
+|---|---|---|
+| change | text | Source or edition comparison classification |
+| code | text | Code |
+| field | text | Changed field name when a record matched by key |
+| previous | text | Field value in the preceding edition or absent record as JSON |
+| current | text | Field value in this edition or added record as JSON |
+
+## changes/vocabulary-geography.changes.csv
+
+Source: edition.
+
+| Field | Type | Meaning and unit |
+|---|---|---|
+| change | text | Source or edition comparison classification |
+| level | text | Level |
+| code | text | Code |
+| field | text | Changed field name when a record matched by key |
+| previous | text | Field value in the preceding edition or absent record as JSON |
+| current | text | Field value in this edition or added record as JSON |
+
+## changes/vocabulary-labor_categories.changes.csv
+
+Source: edition.
+
+| Field | Type | Meaning and unit |
+|---|---|---|
+| change | text | Source or edition comparison classification |
+| code | text | Code |
+| field | text | Changed field name when a record matched by key |
+| previous | text | Field value in the preceding edition or absent record as JSON |
+| current | text | Field value in this edition or added record as JSON |
+
+## changes/vocabulary-occupations.changes.csv
+
+Source: edition.
+
+| Field | Type | Meaning and unit |
+|---|---|---|
+| change | text | Source or edition comparison classification |
+| code | text | Code |
+| field | text | Changed field name when a record matched by key |
+| previous | text | Field value in the preceding edition or absent record as JSON |
+| current | text | Field value in this edition or added record as JSON |
+
+## changes/vocabulary-specialties.changes.csv
+
+Source: edition.
+
+| Field | Type | Meaning and unit |
+|---|---|---|
+| change | text | Source or edition comparison classification |
+| code | text | Code |
+| field | text | Changed field name when a record matched by key |
+| previous | text | Field value in the preceding edition or absent record as JSON |
+| current | text | Field value in this edition or added record as JSON |
+
+## changes/wage-determination.changes.csv
+
+Source: edition.
+
+| Field | Type | Meaning and unit |
+|---|---|---|
+| change | text | Source or edition comparison classification |
+| determination | text | Determination |
+| revision | text | Source document revision number |
+| classification | text | Classification |
+| field | text | Changed field name when a record matched by key |
+| previous | text | Field value in the preceding edition or absent record as JSON |
+| current | text | Field value in this edition or added record as JSON |
+
+## changes/workforce.changes.csv
+
+Source: edition.
+
+| Field | Type | Meaning and unit |
+|---|---|---|
+| change | text | Source or edition comparison classification |
+| period | text | Period |
+| agency | text | Agency |
+| occupation | text | Occupation |
+| measure | text | Measure |
+| field | text | Changed field name when a record matched by key |
+| previous | text | Field value in the preceding edition or absent record as JSON |
+| current | text | Field value in this edition or added record as JSON |
+
+## horizon/manifest.json
+
+Source: composite_refresh.
+
+| Field | Type | Meaning and unit |
+|---|---|---|
+| editions | array | Editions |
+| format | text | Versioned format identifier |
+| inputs | object | Inputs |
+
+## horizon/outlook-17589165234.json
+
+Source: composite_refresh.
+
+| Field | Type | Meaning and unit |
+|---|---|---|
+| awards | object | Awards |
+| comparison | object | Comparison |
+| definitions | object | Definitions |
+| format | text | Versioned format identifier |
+| last_success_in_supplied_history | object | Last success in supplied history |
+| sam | object | Sam |
+| vocabulary | object | Vocabulary |
+
+## horizon/outlook-17699407802.json
+
+Source: composite_refresh.
+
+| Field | Type | Meaning and unit |
+|---|---|---|
+| awards | object | Awards |
+| comparison | object | Comparison |
+| definitions | object | Definitions |
+| format | text | Versioned format identifier |
+| last_success_in_supplied_history | object | Last success in supplied history |
+| sam | object | Sam |
+| vocabulary | object | Vocabulary |
+
+## hub-inputs/awards/award-actions-manifest.json
+
+Source: bd_workbook.
+
+| Field | Type | Meaning and unit |
+|---|---|---|
+| schema_version | text | Schema version |
+| edition_id | text | Edition id |
+| retrieved_at | text | Retrieved at |
+| commit | text | Commit |
+| export_sha256 | object | SHA-256 hashes of the upstream exports before edition transformations |
+| counts | object | Counts |
+| coverage | object | Scope and limitations of the observations |
+| previous_edition_id | text | Identifier of the preceding published edition |
+| dependency_2a_sha256 | text | Dependency 2a sha256 |
+| baseline | boolean | Indicates first observed comparison in the upstream series |
+
+## hub-inputs/awards/award-actions.json
+
+Source: bd_workbook.
+
+| Field | Type | Meaning and unit |
+|---|---|---|
+| schema_version | text | Schema version |
+| edition_id | text | Edition id |
+| retrieved_at | text | Retrieved at |
+| baseline | boolean | Indicates first observed comparison in the upstream series |
+| coverage | object | Scope and limitations of the observations |
+| actions | array | Actions |
+| award_snapshots | array | Award snapshots |
+| coverage_history | array | Coverage history |
+| counts | object | Counts |
+
+## hub-inputs/awards/award-relationships.json
+
+Source: bd_workbook.
+
+| Field | Type | Meaning and unit |
+|---|---|---|
+| schema_version | integer | Schema version |
+| relationships | array | Relationships |
+| shared_solicitations | array | Shared solicitations |
+| vehicle_context | array | Vehicle context |
+| counts | object | Counts |
+| run_id | text | Run id |
+| commit | text | Commit |
+| as_of | text | Reference date or requested historical vintage |
+| coverage | object | Scope and limitations of the observations |
+
+## hub-inputs/awards/manifest.json
+
+Source: bd_workbook.
+
+| Field | Type | Meaning and unit |
+|---|---|---|
+| schema_version | integer | Schema version |
+| built_at | text | Built at |
+| run_id | text | Run id |
+| commit | text | Commit |
+| sam_archive_editions | array | Sam archive editions |
+| sources | object | Source register or upstream source references |
+| upstream | object | Upstream |
+| row_counts | object | Row counts |
+| notice_award_matching | object | Notice award matching |
+| transaction_keys_by_source | object | Identity rules for each public award source |
+| worksite_geography | object | Worksite geography |
+| input_sha256 | object | Input sha256 |
+| repository_inputs_sha256 | object | Repository inputs sha256 |
+| export_sha256 | object | SHA-256 hashes of the upstream exports before edition transformations |
+| award_relationships | object | Award relationships |
+
+## hub-inputs/companions/delivery.json
+
+Source: composite_refresh.
+
+| Field | Type | Meaning and unit |
+|---|---|---|
+| bytes | integer | Size in bytes or the archive byte locator for a SAM attachment |
+| checksums_url | text | Checksums url |
+| edition_id | text | Edition id |
+| feed_sha256 | text | Feed sha256 |
+| url | text | Url |
+| zip_sha256 | text | Zip sha256 |
+
+## hub-inputs/delivery.json
+
+Source: composite_refresh.
+
+| Field | Type | Meaning and unit |
+|---|---|---|
+| awards | text | Awards |
+| code_commit | text | Git commit of the build |
+| format | text | Versioned format identifier |
+| originals | text | Originals |
+| requirements | text | Requirements |
+| sam_changes | text | Sam changes |
+| sam_editions | array | Sam editions |
+| source_pins | object | Source pins |
+
+## hub-inputs/requirements/SHA256SUMS
+
+Source: requirements.
+Each row records a SHA-256 digest (64 hexadecimal characters) and relative file path.
+
+## hub-inputs/requirements/requirements.json
+
+Source: requirements.
+
+| Field | Type | Meaning and unit |
+|---|---|---|
+| archive_sha256 | text | Archive sha256 |
+| coverage | object | Scope and limitations of the observations |
+| documents | array | Documents |
+| edition_id | text | Edition id |
+| format | text | Versioned format identifier |
+| observed_at | text | Observed at |
+| ocr_enabled | boolean | Ocr enabled |
+| proposals | array | Proposals |
+| run_url | text | Producing GitHub Actions run |
+| source_coverage | object | Source coverage |
+| unavailable | array | Unavailable |
+
+## hub-inputs/sam/0/Meridian-SAM-v1-2026-12-22-1474452441-17589165234/SHA256SUMS
+
+Source: sam_v1.
+Each row records a SHA-256 digest (64 hexadecimal characters) and relative file path.
+
+## hub-inputs/sam/0/Meridian-SAM-v1-2026-12-22-1474452441-17589165234/manifest.json
+
+Source: sam_v1.
+
+| Field | Type | Meaning and unit |
+|---|---|---|
+| archive_sha256 | text | Archive sha256 |
+| artifact_id | integer | Artifact id |
+| attachments | object | Attachments |
+| descriptions | object | Descriptions |
+| discovery | object | Discovery |
+| edition_id | text | Edition id |
+| fetched_at | text | Fetched at |
+| file_sha256 | object | File sha256 |
+| format_version | integer | Format version |
+| posted_from | text | Posted from |
+| posted_to | text | Posted to |
+| run_url | text | Producing GitHub Actions run |
+| scope | object | Scope |
+
+## hub-inputs/sam/0/Meridian-SAM-v1-2026-12-22-1474452441-17589165234/reconciliation.json
+
+Source: sam_v1.
+
+| Field | Type | Meaning and unit |
+|---|---|---|
+| current_archive_attachment_refs_verified | integer | Current archive attachment refs verified |
+| reconciled_counts | object | Reconciled counts |
+| record_counts | object | Record counts |
+| recovery_description_records | object | Recovery description records |
+| reported_returned_notices_without_inventory | null | Reported returned notices without inventory |
+| source_manifest_counts | object | Source manifest counts |
+
+## hub-inputs/sam/0/Meridian-SAM-v1-2026-12-22-1474452441-17589165234/records.ndjson
+
+Source: sam_v1.
+
+| Field | Type | Meaning and unit |
+|---|---|---|
+| description | object | Description |
+| edition_id | text | Edition id |
+| evidence | object | Source locators supporting this observation |
+| kind | text | Kind |
+| notice_id | text | Notice id |
+| observed_at | text | Observed at |
+| returned_this_run | boolean | Returned this run |
+| revision_id | null or text | Revision id |
+| sam_url | text | Sam url |
+| inventory_grouping | object | Inventory grouping |
+| effective_fields | object | Effective fields |
+| observed_fields | object | Observed fields |
+| previous_revision_id | null | Previous revision id |
+| attachment_id | text | Attachment id |
+| bytes | null or object | Size in bytes or the archive byte locator for a SAM attachment |
+| reason | null or text | Reason |
+| source | text | Source |
+| status | text | Status |
+
+## hub-inputs/sam/1/Meridian-SAM-v1-2026-12-23-1474452441-17699407802/SHA256SUMS
+
+Source: sam_v1.
+Each row records a SHA-256 digest (64 hexadecimal characters) and relative file path.
+
+## hub-inputs/sam/1/Meridian-SAM-v1-2026-12-23-1474452441-17699407802/manifest.json
+
+Source: sam_v1.
+
+| Field | Type | Meaning and unit |
+|---|---|---|
+| archive_sha256 | text | Archive sha256 |
+| artifact_id | integer | Artifact id |
+| attachments | object | Attachments |
+| descriptions | object | Descriptions |
+| discovery | object | Discovery |
+| edition_id | text | Edition id |
+| fetched_at | text | Fetched at |
+| file_sha256 | object | File sha256 |
+| format_version | integer | Format version |
+| posted_from | text | Posted from |
+| posted_to | text | Posted to |
+| run_url | text | Producing GitHub Actions run |
+| scope | object | Scope |
+
+## hub-inputs/sam/1/Meridian-SAM-v1-2026-12-23-1474452441-17699407802/reconciliation.json
+
+Source: sam_v1.
+
+| Field | Type | Meaning and unit |
+|---|---|---|
+| current_archive_attachment_refs_verified | integer | Current archive attachment refs verified |
+| reconciled_counts | object | Reconciled counts |
+| record_counts | object | Record counts |
+| recovery_description_records | object | Recovery description records |
+| reported_returned_notices_without_inventory | null | Reported returned notices without inventory |
+| source_manifest_counts | object | Source manifest counts |
+
+## hub-inputs/sam/1/Meridian-SAM-v1-2026-12-23-1474452441-17699407802/records.ndjson
+
+Source: sam_v1.
+
+| Field | Type | Meaning and unit |
+|---|---|---|
+| description | object | Description |
+| edition_id | text | Edition id |
+| evidence | object | Source locators supporting this observation |
+| kind | text | Kind |
+| notice_id | text | Notice id |
+| observed_at | text | Observed at |
+| returned_this_run | boolean | Returned this run |
+| revision_id | null or text | Revision id |
+| sam_url | text | Sam url |
+| inventory_grouping | object | Inventory grouping |
+| effective_fields | object | Effective fields |
+| observed_fields | object | Observed fields |
+| previous_revision_id | null | Previous revision id |
+| attachment_id | text | Attachment id |
+| bytes | null or object | Size in bytes or the archive byte locator for a SAM attachment |
+| reason | null or text | Reason |
+| source | text | Source |
+| status | text | Status |
+
+## hub-inputs/sam-changes/SHA256SUMS
+
+Source: sam_v1.
+Each row records a SHA-256 digest (64 hexadecimal characters) and relative file path.
+
+## hub-inputs/sam-changes/baselines.ndjson
+
+Source: sam_v1.
+
+| Field | Type | Meaning and unit |
+|---|---|---|
+| designation | text | Designation |
+| edition_id | text | Edition id |
+| evidence | object | Source locators supporting this observation |
+| notice_id | text | Notice id |
+| observed_at | text | Observed at |
+| returned_this_run | boolean | Returned this run |
+| sam_url | text | Sam url |
+| inventory_grouping | object | Inventory grouping |
+
+## hub-inputs/sam-changes/event-evidence.ndjson
+
+Source: sam_v1.
+
+| Field | Type | Meaning and unit |
+|---|---|---|
+| after | see source schema | After |
+| before | see source schema | Before |
+| event_id | see source schema | Event id |
+
+## hub-inputs/sam-changes/events.ndjson
+
+Source: sam_v1.
+
+| Field | Type | Meaning and unit |
+|---|---|---|
+| edition_id | see source schema | Edition id |
+| event_id | see source schema | Event id |
+| event_type | see source schema | Event type |
+| evidence | see source schema | Source locators supporting this observation |
+| kind | see source schema | Kind |
+| new_value | see source schema | New value |
+| notice_id | see source schema | Notice id |
+| observed_at | see source schema | Observed at |
+| old_value | see source schema | Old value |
+| previous_revision_id | see source schema | Previous revision id |
+| revision_id | see source schema | Revision id |
+| sam_url | see source schema | Sam url |
+| subject | see source schema | Subject |
+
+## hub-inputs/sam-changes/manifest.json
+
+Source: sam_v1.
+
+| Field | Type | Meaning and unit |
+|---|---|---|
+| baseline_count | integer | Baseline count |
+| editions | array | Editions |
+| event_count | integer | Event count |
+| event_counts | object | Event counts |
+| feed_id | text | Feed id |
+| feed_version | integer | Feed version |
+| file_sha256 | object | File sha256 |
+| last_successful_discovery | object | Last successful discovery |
+| scope | object | Scope |
+
+## hub-inputs/sam-details/notices.ndjson
+
+Source: sam_v1.
+
+| Field | Type | Meaning and unit |
+|---|---|---|
+| notice_id | text | Notice id |
+| sam_url | text | Sam url |
+| details_observed_at | null or text | Details observed at |
+| details | object | Details |
+| status | text | Status |
+| details_source | text | Details source |
+
+## market/ceilings.csv
+
+Source: enterprise.
+
+| Field | Type | Meaning and unit |
+|---|---|---|
+| query | text | Query |
+| sample | text | Published sampling limits |
+| total_hits | decimal | Total hits |
+| price_usd_hour | decimal | Observed GSA contract ceiling, USD per hour |
+| labor_category | text | Labor category |
+| idv_piid | text | Idv piid |
+| vendor_name | text | Vendor name |
+| education_level | text | Education level |
+| min_years_experience | decimal | Minimum experience, years |
+| worksite | text | Worksite |
+| contract_end | text | Contract end |
+| source | text | Source |
+
+## market/county-health.csv
+
+Source: enterprise.
+
+| Field | Type | Meaning and unit |
+|---|---|---|
+| release | text | Release |
+| county_fips | text | Five-digit county FIPS code |
+| file | text | File |
+| source_field | text | Source field |
+| observation_year | text | Observation year |
+| value | text | Observation in the unit defined by the source field or named series |
+| source | text | Source |
+| dictionary | text | Dictionary |
+
+## market/ecec.csv
+
+Source: enterprise.
+
+| Field | Type | Meaning and unit |
+|---|---|---|
+| period | text | Period |
+| population | text | Population |
+| component | text | Component |
+| usd_per_hour_worked | decimal | Employer compensation component, USD per hour worked |
+| source | text | Source |
+
+## market/eci.csv
+
+Source: enterprise.
+
+| Field | Type | Meaning and unit |
+|---|---|---|
+| period | text | Period |
+| industry | text | Industry |
+| series | text | Series |
+| index | decimal | Published employment cost index, index points |
+| year_over_year_pct | decimal | Twelve-month change, percent |
+| source | text | Source |
+
+## market/government-forecast-changes.csv
+
+Source: enterprise.
+
+| Field | Type | Meaning and unit |
+|---|---|---|
+| observed | text | Observed |
+| change | text | Source or edition comparison classification |
+| identity | text | Identity |
+| prior | text | Prior |
+| current | text | Field value in this edition or added record as JSON |
+
+## market/government-forecast.csv
+
+Source: enterprise.
+
+| Field | Type | Meaning and unit |
+|---|---|---|
+| forecast_id | text | Forecast id |
+| title | text | Title |
+| description | text | Description |
+| source | text | Source |
+| coverage | text | Scope and limitations of the observations |
+
+## market/historical-vintages.csv
+
+Source: enterprise.
+
+| Field | Type | Meaning and unit |
+|---|---|---|
+| series | text | Series |
+| as_of | text | Reference date or requested historical vintage |
+| returned_vintage | text | Returned vintage |
+| period | text | Period |
+| value | text | Observation in the unit defined by the source field or named series |
+| source | text | Source |
+
+## market/national_workforce.csv
+
+Source: public_market.
+
+| Field | Type | Meaning and unit |
+|---|---|---|
+| soc | text | Standard Occupational Classification code |
+| occupation | text | Occupation |
+| annual_median | decimal | National median pay, USD per year |
+| employment | decimal | Base-year employment, jobs |
+| growth_percent | decimal | Projected change in employment, percent |
+| annual_openings | decimal | Average annual openings, openings per year |
+| base_year | text | Base year |
+| projection_year | text | Projection year |
+| geography | text | Geography |
+| source | text | Source |
+
+## market/qcew.csv
+
+Source: enterprise.
+
+| Field | Type | Meaning and unit |
+|---|---|---|
+| period | text | Period |
+| county_fips | text | Five-digit county FIPS code |
+| county | text | County |
+| naics | text | North American Industry Classification System code |
+| industry | text | Industry |
+| status | text | Status |
+| establishments | decimal | Number of establishments |
+| employment_month3 | decimal | Employment in the third month, jobs |
+| average_weekly_wage | decimal | Average covered weekly pay, USD per week |
+| source | text | Source |
+
+## market/staffing-market.csv
+
+Source: staffing.
+
+| Field | Type | Meaning and unit |
+|---|---|---|
+| facility_id | text | Facility id |
+| site | text | Site |
+| area | text | Labor-market area code |
+| soc | text | Standard Occupational Classification code |
+| labor_category | text | Labor category |
+| street | text | Street |
+| zip | text | Zip |
+| facility_source | text | Facility source |
+| facility_status | text | Facility status |
+| area_title | text | Area title |
+| occ_title | text | Occ title |
+| h_pct25 | decimal | Local 25th percentile wage, USD per hour |
+| h_median | decimal | Local median wage, USD per hour |
+| h_pct75 | decimal | Local 75th percentile wage, USD per hour |
+| a_median | decimal | Local median wage, USD per year |
+| vintage | text | Source release or observation vintage |
+| wage_source | text | Wage source |
+| checked | text | Date the source was checked |
+| wage_status | text | Wage status |
+
+## market/status.json
+
+Source: enterprise.
+
+| Field | Type | Meaning and unit |
+|---|---|---|
+| ceilings | object | Ceilings |
+| county-health | object | County-health |
+| ecec | object | Ecec |
+| eci | object | Eci |
+| government-forecast | object | Government-forecast |
+| historical-vintages | object | Historical-vintages |
+| qcew | object | Qcew |
+| va-forecast | object | Va-forecast |
+| wage-determination | object | Wage-determination |
+| workforce | object | Workforce |
+
+## market/wage-determination.csv
+
+Source: enterprise.
+
+| Field | Type | Meaning and unit |
+|---|---|---|
+| determination | text | Determination |
+| revision | text | Source document revision number |
+| revision_date | text | Revision date |
+| classification | text | Classification |
+| title | text | Title |
+| hourly_wage | decimal | Published wage determination base wage, USD per hour |
+| source | text | Source |
+| basis | text | Basis |
+
+## market/workforce.csv
+
+Source: enterprise.
+
+| Field | Type | Meaning and unit |
+|---|---|---|
+| period | text | Period |
+| agency | text | Agency |
+| occupation | text | Occupation |
+| measure | text | Measure |
+| count | decimal | Headcount for employment; actions for accessions and separations |
+| coverage | text | Scope and limitations of the observations |
+| source_version | text | Source version |
+| source | text | Source |
+
+## partner-vocabulary/SHA256SUMS
+
+Source: composite_refresh.
+Each row records a SHA-256 digest (64 hexadecimal characters) and relative file path.
+
+## partner-vocabulary/partner-vocabulary.json
+
+Source: composite_refresh.
+
+| Field | Type | Meaning and unit |
+|---|---|---|
+| coverage | object | Scope and limitations of the observations |
+| coverage_patterns | object | Coverage patterns |
+| crosswalk | object | Crosswalk |
+| format | text | Versioned format identifier |
+| geography | object | Geography |
+| kind | text | Kind |
+| labor_categories | object | Labor categories |
+| occupations | object | Occupations |
+| specialties | object | Specialties |
+| upstream | object | Upstream |
+
+## watch/bwt_action_changes.csv
+
+Source: usaspending_watch.
+
+| Field | Type | Meaning and unit |
+|---|---|---|
+| change | text | Source or edition comparison classification |
+| vehicle | text | Vehicle |
+| parent_piid | text | Parent vehicle procurement instrument identifier |
+| award_id | text | Award id |
+| piid | text | Order or award procurement instrument identifier |
+| award_type | text | Award type |
+| recipient | text | Recipient |
+| recipient_uei | text | Recipient Unique Entity Identifier |
+| action_date | text | Action date |
+| modification_number | text | Modification number |
+| action_kind | text | Action kind |
+| action_type | text | Action type |
+| transaction_obligation | decimal | Change in federal obligations for this single transaction, USD |
+| description | text | Description |
+| awarding_agency | text | Awarding agency |
+| awarding_subagency | text | Awarding subagency |
+| funding_agency | text | Funding agency |
+| naics | text | North American Industry Classification System code |
+| psc | text | Product or Service Code |
+| scopes | text | Public collector queries that returned the record |
+| changed_fields | text | Fields reported changed by the collector |
+| award_url | text | Award url |
+| source_transaction_key | text | Source award ID and transaction ID; blank when unavailable |
+
+## watch/manifest.json
+
+Source: usaspending_watch.
+
+| Field | Type | Meaning and unit |
+|---|---|---|
+| as_of | text | Reference date or requested historical vintage |
+| award_profiles | integer | Award profiles |
+| baseline | boolean | Indicates first observed comparison in the upstream series |
+| baseline_vehicles | array | Vehicles whose first observed profiles and actions are retained as an initial baseline |
+| bwt_action_changes | integer | Bwt action changes |
+| checked_at | text | Checked at |
+| commit | text | Commit |
+| config | object | Config |
+| date_filters | array | Date filters |
+| enrichment | object | Original-action reconciliation counts by vehicle and public date-window outcomes |
+| errors | array | Errors |
+| export_sha256 | object | SHA-256 hashes of the upstream exports before edition transformations |
+| market_action_changes | integer | Market action changes |
+| market_queries_completed | array | Market queries completed |
+| note | text | Note |
+| parent_awards_configured | integer | Parent awards configured |
+| parents_checked | integer | Parents checked |
+| retained_history | object | Retained history |
+| run_id | text | Run id |
+| schema_version | integer | Schema version |
+| source | text | Source |
+| status | text | Status |
+| tables | object | Watch CSV inventory and row counts |
+| vehicle_action_changes | integer | Vehicle action changes |
+| vehicle_coverage | object | Per-vehicle collection status and counts for configured parents, orders and actions |
+| vehicle_transactions | integer | Vehicle transactions |
+| vehicles | object | Vehicles |
+
+## watch/market_action_changes.csv
+
+Source: usaspending_watch.
+
+| Field | Type | Meaning and unit |
+|---|---|---|
+| change | text | Source or edition comparison classification |
+| vehicle | text | Vehicle |
+| parent_piid | text | Parent vehicle procurement instrument identifier |
+| award_id | text | Award id |
+| piid | text | Order or award procurement instrument identifier |
+| award_type | text | Award type |
+| recipient | text | Recipient |
+| recipient_uei | text | Recipient Unique Entity Identifier |
+| action_date | text | Action date |
+| modification_number | text | Modification number |
+| action_kind | text | Action kind |
+| action_type | text | Action type |
+| transaction_obligation | decimal | Change in federal obligations for this single transaction, USD |
+| description | text | Description |
+| awarding_agency | text | Awarding agency |
+| awarding_subagency | text | Awarding subagency |
+| funding_agency | text | Funding agency |
+| naics | text | North American Industry Classification System code |
+| psc | text | Product or Service Code |
+| scopes | text | Public collector queries that returned the record |
+| changed_fields | text | Fields reported changed by the collector |
+| award_url | text | Award url |
+| source_transaction_key | text | Source award ID and transaction ID; blank when unavailable |
+
+## watch/vehicle_action_changes.csv
+
+Source: usaspending_watch.
+
+| Field | Type | Meaning and unit |
+|---|---|---|
+| change | text | Source or edition comparison classification |
+| vehicle | text | Vehicle |
+| parent_piid | text | Parent vehicle procurement instrument identifier |
+| award_id | text | Award id |
+| piid | text | Order or award procurement instrument identifier |
+| award_type | text | Award type |
+| recipient | text | Recipient |
+| recipient_uei | text | Recipient Unique Entity Identifier |
+| action_date | text | Action date |
+| modification_number | text | Modification number |
+| action_kind | text | Action kind |
+| action_type | text | Action type |
+| transaction_obligation | decimal | Change in federal obligations for this single transaction, USD |
+| description | text | Description |
+| awarding_agency | text | Awarding agency |
+| awarding_subagency | text | Awarding subagency |
+| funding_agency | text | Funding agency |
+| naics | text | North American Industry Classification System code |
+| psc | text | Product or Service Code |
+| scopes | text | Public collector queries that returned the record |
+| changed_fields | text | Fields reported changed by the collector |
+| award_url | text | Award url |
+| source_transaction_key | text | Source award ID and transaction ID; blank when unavailable |
+
+## watch/vehicle_actions.csv
+
+Source: usaspending_watch.
+
+| Field | Type | Meaning and unit |
+|---|---|---|
+| vehicle | text | Vehicle |
+| parent_piid | text | Parent vehicle procurement instrument identifier |
+| award_id | text | Award id |
+| piid | text | Order or award procurement instrument identifier |
+| award_type | text | Award type |
+| recipient | text | Recipient |
+| recipient_uei | text | Recipient Unique Entity Identifier |
+| action_date | text | Action date |
+| modification_number | text | Modification number |
+| action_kind | text | Action kind |
+| action_type | text | Action type |
+| transaction_obligation | decimal | Change in federal obligations for this single transaction, USD |
+| description | text | Description |
+| awarding_agency | text | Awarding agency |
+| awarding_subagency | text | Awarding subagency |
+| funding_agency | text | Funding agency |
+| naics | text | North American Industry Classification System code |
+| psc | text | Product or Service Code |
+| scopes | text | Public collector queries that returned the record |
+| award_url | text | Award url |
+| source_transaction_key | text | Source award ID and transaction ID; blank when unavailable |
+| record_type | text | Record type |
+
+## watch/vehicle_award_changes.csv
+
+Source: usaspending_watch.
+
+| Field | Type | Meaning and unit |
+|---|---|---|
+| change | text | Source or edition comparison classification |
+| vehicle | text | Vehicle |
+| parent_piid | text | Parent vehicle procurement instrument identifier |
+| award_id | text | Award id |
+| piid | text | Order or award procurement instrument identifier |
+| record_type | text | Record type |
+| recipient | text | Recipient |
+| recipient_uei | text | Recipient Unique Entity Identifier |
+| description | text | Description |
+| award_type | text | Award type |
+| awarding_agency | text | Awarding agency |
+| funding_agency | text | Funding agency |
+| obligated_amount | decimal | Cumulative reported obligations on this award, USD |
+| performance_start | text | Performance start |
+| current_end | text | Current end |
+| potential_end | text | Potential end |
+| last_date_to_order | text | Last date to order |
+| naics | text | North American Industry Classification System code |
+| psc | text | Product or Service Code |
+| reported_current_value_including_options | decimal | Current award value including exercised options, USD |
+| reported_potential_value_including_options | decimal | Potential award value including all options, USD |
+| source_last_modified | text | Source last modified |
+| changed_fields | text | Fields reported changed by the collector |
+| award_url | text | Award url |
+| solicitation | text | Solicitation identifier reported in the latest award profile |
+| award_date_signed | text | Action date on the uniquely identified original reported action |
+| initial_action_key | text | Source transaction key of the original reported award action |
+| initial_action_status | text | Exact initial download match, unmatched download, unidentified original action, or unavailable action history |
+| initial_action_obligation | decimal | Obligation change on the original award action alone, USD |
+| initial_base_and_all_options_value | decimal | Reported base and all options amount on the original award action alone, USD |
+| initial_performance_end | text | Performance current end date on the original action; the source does not identify a guaranteed base-only end date |
+| awarding_office_name | text | Awarding contracting office name on the original reported action |
+| awarding_office_code | text | Awarding contracting office code on the original reported action |
+| funding_office_name | text | Funding office name on the original reported action |
+| funding_office_code | text | Funding office code on the original reported action |
+| number_of_offers_received | decimal | Number of offers on the latest contract data reported in the award profile |
+| extent_competed | text | Competition code from the latest reported award profile |
+| extent_competed_description | text | Extent competed description |
+| fair_opportunity_limited | text | Fair opportunity or limited sources code from the latest reported award profile |
+| fair_opportunity_limited_description | text | Fair opportunity limited description |
+| type_set_aside | text | Set-aside code from the latest reported award profile |
+| type_set_aside_description | text | Type set aside description |
+| type_of_contract_pricing | text | Contract pricing code from the latest reported award profile |
+| type_of_contract_pricing_description | text | Type of contract pricing description |
+
+## watch/vehicle_awards.csv
+
+Source: usaspending_watch.
+
+| Field | Type | Meaning and unit |
+|---|---|---|
+| change | text | Source or edition comparison classification |
+| vehicle | text | Vehicle |
+| parent_piid | text | Parent vehicle procurement instrument identifier |
+| award_id | text | Award id |
+| piid | text | Order or award procurement instrument identifier |
+| record_type | text | Record type |
+| recipient | text | Recipient |
+| recipient_uei | text | Recipient Unique Entity Identifier |
+| description | text | Description |
+| award_type | text | Award type |
+| awarding_agency | text | Awarding agency |
+| funding_agency | text | Funding agency |
+| obligated_amount | decimal | Cumulative reported obligations on this award, USD |
+| performance_start | text | Performance start |
+| current_end | text | Current end |
+| potential_end | text | Potential end |
+| last_date_to_order | text | Last date to order |
+| naics | text | North American Industry Classification System code |
+| psc | text | Product or Service Code |
+| reported_current_value_including_options | decimal | Current award value including exercised options, USD |
+| reported_potential_value_including_options | decimal | Potential award value including all options, USD |
+| source_last_modified | text | Source last modified |
+| changed_fields | text | Fields reported changed by the collector |
+| award_url | text | Award url |
+| solicitation | text | Solicitation identifier reported in the latest award profile |
+| award_date_signed | text | Action date on the uniquely identified original reported action |
+| initial_action_key | text | Source transaction key of the original reported award action |
+| initial_action_status | text | Exact initial download match, unmatched download, unidentified original action, or unavailable action history |
+| initial_action_obligation | decimal | Obligation change on the original award action alone, USD |
+| initial_base_and_all_options_value | decimal | Reported base and all options amount on the original award action alone, USD |
+| initial_performance_end | text | Performance current end date on the original action; the source does not identify a guaranteed base-only end date |
+| awarding_office_name | text | Awarding contracting office name on the original reported action |
+| awarding_office_code | text | Awarding contracting office code on the original reported action |
+| funding_office_name | text | Funding office name on the original reported action |
+| funding_office_code | text | Funding office code on the original reported action |
+| number_of_offers_received | decimal | Number of offers on the latest contract data reported in the award profile |
+| extent_competed | text | Competition code from the latest reported award profile |
+| extent_competed_description | text | Extent competed description |
+| fair_opportunity_limited | text | Fair opportunity or limited sources code from the latest reported award profile |
+| fair_opportunity_limited_description | text | Fair opportunity limited description |
+| type_set_aside | text | Set-aside code from the latest reported award profile |
+| type_set_aside_description | text | Type set aside description |
+| type_of_contract_pricing | text | Contract pricing code from the latest reported award profile |
+| type_of_contract_pricing_description | text | Type of contract pricing description |
+
+## watch/vehicle_market_rollup.csv
+
+Source: usaspending_watch.
+
+| Field | Type | Meaning and unit |
+|---|---|---|
+| vehicle | text | Vehicle |
+| recipient | text | Recipient |
+| recipient_uei | text | Recipient Unique Entity Identifier |
+| order_count | decimal | Order count |
+| orders_with_amount | decimal | Orders with amount |
+| reported_order_obligations | decimal | Sum of observed order obligations with reported amounts, USD |
+
+## watch/vehicle_parents.csv
+
+Source: usaspending_watch.
+
+| Field | Type | Meaning and unit |
+|---|---|---|
+| vehicle | text | Vehicle |
+| parent_piid | text | Parent vehicle procurement instrument identifier |
+| recipient | text | Recipient |
+| recipient_uei | text | Recipient Unique Entity Identifier |
+| ordering_period_start | text | Start date reported in the parent IDV profile |
+| ordering_period_end | text | Ordering period end date reported in the parent IDV profile |
+| pull_status | text | Complete when the parent, linked order profiles and actions were fetched. Enrichment is reported separately |
+
+## edition.json
+
+Source: edition.
+
+| Field | Type | Meaning and unit |
+|---|---|---|
+| code_commit | see source schema | Git commit of the build |
+| created_at | see source schema | Created at |
+| edition_id | see source schema | Edition id |
+| excluded | array | Deliberately omitted files with byte sizes and private archive locations |
+| files | array | Inventory of published file paths, sizes, hashes and observation grains |
+| format | see source schema | Versioned format identifier |
+| previous_edition_id | see source schema | Identifier of the preceding published edition |
+| run_url | see source schema | Producing GitHub Actions run |
+| sources | array | Source register or upstream source references |
+
+## SHA256SUMS
+
+Source: edition.
+Each row records a SHA-256 digest (64 hexadecimal characters) and relative file path.
+
+## DICTIONARY.md
+
+Source: edition.
+UTF-8 Markdown document.
+
+## Round 7 reader trial extensions
+New columns are appended. Existing award recipient name remains as reported, while recipient_name_current uses the newest source-modified profile for each loaded UEI, with an independent exact UEI search for the conflicting UEI. Office names are either reported or mapped from an unambiguous office code; a PIID prefix match is explicitly inferred. Plain title is sentence case, retaining known acronyms, trimmed at a word and under 90 characters.
+Notice-award links project linked rows from BD-workbook-61-1, retaining every candidate and conflict, not unmatched rows. Award date signed is the uniquely identified original modification date, not the performance start. Obligated amount is cumulative reported USAspending obligations. Status and basis are preserved. County wage crosswalk projects the pinned Census/DOL workbook crosswalk, including ambiguous geography without guessing.
+Wage determination area_name is the document's exact printed area, with semicolon-delimited five-digit county FIPS where verified. It is separate from OFLC wage areas.
+GSA MAS coverage is for one holder only, not the government-wide vehicle. Recipient subawards are based on reported USAspending subcontract records; primes report late or sometimes omit them entirely. The absence of a subaward is not evidence of no subcontract. Contractor-portal opportunities on ICSP, IHT 2.0, and GSA MAS are inherently incomplete in the public SAM notice list. No contractor portal access was attempted.
+Vehicle matches are named literal vehicle aliases or parent identifiers, with the source field(s) and matched words, never inferred from an office.
+New recipient and forecast scope is reported separately from the existing retained observations. No changes to status definitions, published allowlist or size limits.
