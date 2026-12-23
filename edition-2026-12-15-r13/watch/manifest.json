@@ -1,0 +1,232 @@
+{
+  "as_of": "2026-12-15",
+  "award_profiles": 550,
+  "baseline": false,
+  "bwt_action_changes": 0,
+  "checked_at": "2026-12-15T11:06:18.869027+00:00",
+  "commit": "f7ddd9a0718d8da70ffaadcda66c5c4042c13356",
+  "config": {
+    "market_agency": "Department of Veterans Affairs",
+    "market_naics": [
+      "561320",
+      "6211",
+      "6212",
+      "6213",
+      "6214",
+      "6215",
+      "6216",
+      "6219",
+      "6221",
+      "6222",
+      "6223",
+      "541511",
+      "541512",
+      "541519",
+      "541611"
+    ],
+    "recent_action_days": 90,
+    "recent_reported_update_days": 30,
+    "recipient_ueis": [
+      "NKCBT3KN6EF3"
+    ],
+    "vehicles": [
+      {
+        "agency_id": "3600",
+        "evidence": "https://govtribe.com/award/federal-vehicle/integrated-critical-staffing-program-icsp",
+        "name": "ICSP",
+        "parent_piids": [
+          "36C10X24D0003",
+          "36C10X24D0004",
+          "36C10X24D0005",
+          "36C10X24D0006",
+          "36C10X24D0007",
+          "36C10X24D0008",
+          "36C10X24D0009",
+          "36C10X24D0010"
+        ]
+      },
+      {
+        "agency_id": "3600",
+        "evidence": "https://govtribe.com/file/government-file/36c10x24r0026-public-announcement-dot-docx",
+        "name": "IHT 2.0",
+        "parent_piids": [
+          "36C10X25D0017",
+          "36C10X25D0018",
+          "36C10X25D0019",
+          "36C10X25D0020",
+          "36C10X25D0021",
+          "36C10X25D0022",
+          "36C10X25D0023",
+          "36C10X25D0024",
+          "36C10X25D0025"
+        ]
+      },
+      {
+        "agency_id": "3600",
+        "evidence": "https://govtribe.com/file/government-file/36c10x20d0006-001-dot-docx",
+        "name": "IHT (original)",
+        "parent_piids": [
+          "36C10X20D0002",
+          "36C10X20D0003",
+          "36C10X20D0004",
+          "36C10X20D0005",
+          "36C10X20D0006",
+          "36C10X20D0007"
+        ]
+      }
+    ]
+  },
+  "date_filters": [
+    {
+      "date_type": "action_date",
+      "end_date": "2026-12-15",
+      "start_date": "2026-09-17"
+    },
+    {
+      "date_type": "last_modified_date",
+      "end_date": "2026-12-15",
+      "start_date": "2026-11-16"
+    }
+  ],
+  "errors": [],
+  "export_sha256": {
+    "bwt_action_changes.csv": "4790d913c9166ec5413a45efdb7e3c0ec57789254079442c0fc068ecb8d00d9b",
+    "market_action_changes.csv": "34ae2bf840f37096ff2ca479aac837a12ce22b42f2a80a59f495990339ccab08",
+    "source_snapshot.json": "45c0c82da8c789c2dc90ddff9c5da64781d4ce144a3bc5eb63dbe5b54556a2a0",
+    "vehicle_action_changes.csv": "a045a0afc081128a6e8dbe78481772a07761884e774432e16773dcbfde724156",
+    "vehicle_award_changes.csv": "b7b123ac0724b5171d832c1f202aa4b9379f7eea9bef3d86f646a93e68f385d3",
+    "vehicle_awards.csv": "1515d9cf4623256f38831e667d5074fb0adbb90527bdbf29eca07a396580d5a5",
+    "vehicle_market_rollup.csv": "59bd0c82f4de99fd9462715188f5d9dc3099427fa2b6709ac191e387eb8b5a8e"
+  },
+  "market_action_changes": 7,
+  "market_queries_completed": [
+    "UEI NKCBT3KN6EF3",
+    "VA market"
+  ],
+  "note": "USAspending reflects reported data. New observations and revisions can be late reports or corrections. An observed change to a transaction is distinct from a new contract modification.",
+  "parent_awards_configured": 23,
+  "parents_checked": 23,
+  "run_id": "49524415313",
+  "schema_version": 2,
+  "source": "https://api.usaspending.gov/api/v2/",
+  "status": "complete",
+  "vehicle_action_changes": 1,
+  "vehicle_transactions": 2149,
+  "vehicles": {
+    "CONT_IDV_36C10X20D0002_3600": {
+      "child_orders": 45,
+      "parent_piid": "36C10X20D0002",
+      "vehicle": "IHT (original)"
+    },
+    "CONT_IDV_36C10X20D0003_3600": {
+      "child_orders": 15,
+      "parent_piid": "36C10X20D0003",
+      "vehicle": "IHT (original)"
+    },
+    "CONT_IDV_36C10X20D0004_3600": {
+      "child_orders": 26,
+      "parent_piid": "36C10X20D0004",
+      "vehicle": "IHT (original)"
+    },
+    "CONT_IDV_36C10X20D0005_3600": {
+      "child_orders": 8,
+      "parent_piid": "36C10X20D0005",
+      "vehicle": "IHT (original)"
+    },
+    "CONT_IDV_36C10X20D0006_3600": {
+      "child_orders": 65,
+      "parent_piid": "36C10X20D0006",
+      "vehicle": "IHT (original)"
+    },
+    "CONT_IDV_36C10X20D0007_3600": {
+      "child_orders": 46,
+      "parent_piid": "36C10X20D0007",
+      "vehicle": "IHT (original)"
+    },
+    "CONT_IDV_36C10X24D0003_3600": {
+      "child_orders": 35,
+      "parent_piid": "36C10X24D0003",
+      "vehicle": "ICSP"
+    },
+    "CONT_IDV_36C10X24D0004_3600": {
+      "child_orders": 13,
+      "parent_piid": "36C10X24D0004",
+      "vehicle": "ICSP"
+    },
+    "CONT_IDV_36C10X24D0005_3600": {
+      "child_orders": 19,
+      "parent_piid": "36C10X24D0005",
+      "vehicle": "ICSP"
+    },
+    "CONT_IDV_36C10X24D0006_3600": {
+      "child_orders": 15,
+      "parent_piid": "36C10X24D0006",
+      "vehicle": "ICSP"
+    },
+    "CONT_IDV_36C10X24D0007_3600": {
+      "child_orders": 42,
+      "parent_piid": "36C10X24D0007",
+      "vehicle": "ICSP"
+    },
+    "CONT_IDV_36C10X24D0008_3600": {
+      "child_orders": 92,
+      "parent_piid": "36C10X24D0008",
+      "vehicle": "ICSP"
+    },
+    "CONT_IDV_36C10X24D0009_3600": {
+      "child_orders": 23,
+      "parent_piid": "36C10X24D0009",
+      "vehicle": "ICSP"
+    },
+    "CONT_IDV_36C10X24D0010_3600": {
+      "child_orders": 20,
+      "parent_piid": "36C10X24D0010",
+      "vehicle": "ICSP"
+    },
+    "CONT_IDV_36C10X25D0017_3600": {
+      "child_orders": 15,
+      "parent_piid": "36C10X25D0017",
+      "vehicle": "IHT 2.0"
+    },
+    "CONT_IDV_36C10X25D0018_3600": {
+      "child_orders": 6,
+      "parent_piid": "36C10X25D0018",
+      "vehicle": "IHT 2.0"
+    },
+    "CONT_IDV_36C10X25D0019_3600": {
+      "child_orders": 7,
+      "parent_piid": "36C10X25D0019",
+      "vehicle": "IHT 2.0"
+    },
+    "CONT_IDV_36C10X25D0020_3600": {
+      "child_orders": 13,
+      "parent_piid": "36C10X25D0020",
+      "vehicle": "IHT 2.0"
+    },
+    "CONT_IDV_36C10X25D0021_3600": {
+      "child_orders": 3,
+      "parent_piid": "36C10X25D0021",
+      "vehicle": "IHT 2.0"
+    },
+    "CONT_IDV_36C10X25D0022_3600": {
+      "child_orders": 3,
+      "parent_piid": "36C10X25D0022",
+      "vehicle": "IHT 2.0"
+    },
+    "CONT_IDV_36C10X25D0023_3600": {
+      "child_orders": 6,
+      "parent_piid": "36C10X25D0023",
+      "vehicle": "IHT 2.0"
+    },
+    "CONT_IDV_36C10X25D0024_3600": {
+      "child_orders": 8,
+      "parent_piid": "36C10X25D0024",
+      "vehicle": "IHT 2.0"
+    },
+    "CONT_IDV_36C10X25D0025_3600": {
+      "child_orders": 2,
+      "parent_piid": "36C10X25D0025",
+      "vehicle": "IHT 2.0"
+    }
+  }
+}

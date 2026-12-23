@@ -1,0 +1,10 @@
+change,vehicle,recipient,recipient_uei,field,previous,current
+changed,ICSP,NORTH AMERICAN UNITED HEALTHCARE SERVICES JV LLC,TZJJK15REAR5,reported_order_obligations,25484789.77,25641203.63
+changed,ICSP,"TITAN-AUXO, LLC",NKRTU726LYL7,order_count,93,94
+changed,ICSP,"TITAN-AUXO, LLC",NKRTU726LYL7,orders_with_amount,93,94
+changed,ICSP,"TITAN-AUXO, LLC",NKRTU726LYL7,reported_order_obligations,134890255.64,135244841.24
+changed,ICSP,"VETERAN FIRST TECHNOLOGIES, LLC",NMG8Z21NFX99,order_count,23,24
+changed,ICSP,"VETERAN FIRST TECHNOLOGIES, LLC",NMG8Z21NFX99,orders_with_amount,23,24
+changed,ICSP,"VETERAN FIRST TECHNOLOGIES, LLC",NMG8Z21NFX99,reported_order_obligations,26819067.66,27366066.06
+changed,T4NG,"GOVCIO, LLC",D84JK2RNL7V4,reported_order_obligations,1452943622.45,1452193381.34
+changed,T4NG,"SALIENT CRGT, INC.",Q5LJNF15T2R5,reported_order_obligations,247466339.93,251437522.61
