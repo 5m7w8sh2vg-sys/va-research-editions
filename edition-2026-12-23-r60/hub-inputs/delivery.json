@@ -1,0 +1,54 @@
+{
+  "awards": "hub-inputs/awards",
+  "code_commit": "a15f2023f534c542a89bfa61aded166b88454c94",
+  "format": "meridian-hub-delivery/v1",
+  "originals": "Resolve original archives through the preserved refresh receipt; attachment bytes are not embedded here.",
+  "requirements": "hub-inputs/requirements",
+  "sam_changes": "hub-inputs/sam-changes",
+  "sam_editions": [
+    "hub-inputs/sam/0/Meridian-SAM-v1-2026-12-22-1474452441-17589165234",
+    "hub-inputs/sam/1/Meridian-SAM-v1-2026-12-23-1474452441-17699407802"
+  ],
+  "source_pins": {
+    "bd": {
+      "artifact": 17612927484,
+      "created": "2026-12-23T00:56:58Z",
+      "file": "bd.zip",
+      "run": 51212234024,
+      "sha256": "5d2077778bf60a9261976d7700c6b7e6148f7c1bbd4994993c0bf7f2f2b16790",
+      "size_bytes": 88207532
+    },
+    "benchmark": {
+      "artifact": 15329979607,
+      "created": "2026-11-29T21:40:04Z",
+      "file": "benchmark.zip",
+      "run": 46313302464,
+      "sha256": "3634e9e4deb8f37b09375bf2c6c8f6650c73f75dbc382577b9eb50600d1e970a",
+      "size_bytes": 1445935
+    },
+    "market": {
+      "artifact": 17705129210,
+      "created": "2026-12-23T20:57:07Z",
+      "file": "market.zip",
+      "run": 51436226737,
+      "sha256": "8ba5e9dae4d401b26630efa201c0c376a53f50ee9ea1569eaea19989b4be7460",
+      "size_bytes": 9517
+    },
+    "requirements": {
+      "artifact": 17700126669,
+      "created": "2026-12-23T19:42:12Z",
+      "file": "requirements.zip",
+      "run": 51420549412,
+      "sha256": "1849df28ebff6ed37cd9d92a78530051d9295681bc1793961eb16e297885c7d8",
+      "size_bytes": 72435
+    },
+    "sam_edition": {
+      "artifact": 17700462126,
+      "created": "2026-12-23T19:38:39Z",
+      "file": "sam-edition.zip",
+      "run": 51420549412,
+      "sha256": "a7087add8d7cb3d34fe88cb4eb4dbfea3fe33466775ea49ecadf2735bc8f59c7",
+      "size_bytes": 320740
+    }
+  }
+}

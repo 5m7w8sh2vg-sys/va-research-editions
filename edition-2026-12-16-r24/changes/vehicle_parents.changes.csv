@@ -1,0 +1,782 @@
+change,vehicle,parent_piid,field,previous,current
+changed,AVAIL,36C10X22D0013,ordering_period_end,2027-09-29,
+changed,AVAIL,36C10X22D0013,ordering_period_start,2022-09-30,
+changed,AVAIL,36C10X22D0013,pull_status,complete,partial
+changed,AVAIL,36C10X22D0013,recipient,ACCENTURE FEDERAL SERVICES LLC,
+changed,AVAIL,36C10X22D0013,recipient_uei,C47BNA8GM833,
+changed,AVAIL,36C10X22D0014,ordering_period_end,2027-09-29,
+changed,AVAIL,36C10X22D0014,ordering_period_start,2022-09-30,
+changed,AVAIL,36C10X22D0014,pull_status,complete,partial
+changed,AVAIL,36C10X22D0014,recipient,BOOZ ALLEN HAMILTON INC,
+changed,AVAIL,36C10X22D0014,recipient_uei,JCBMLGPE6Z71,
+changed,AVAIL,36C10X22D0015,ordering_period_end,2027-09-29,
+changed,AVAIL,36C10X22D0015,ordering_period_start,2022-09-30,
+changed,AVAIL,36C10X22D0015,pull_status,complete,partial
+changed,AVAIL,36C10X22D0015,recipient,"CUSTOMER VALUE PARTNERS, LLC",
+changed,AVAIL,36C10X22D0015,recipient_uei,L6R3M86AFBB5,
+changed,AVAIL,36C10X22D0016,ordering_period_end,2027-09-29,
+changed,AVAIL,36C10X22D0016,ordering_period_start,2022-09-30,
+changed,AVAIL,36C10X22D0016,pull_status,complete,partial
+changed,AVAIL,36C10X22D0016,recipient,DELOITTE CONSULTING LLP,
+changed,AVAIL,36C10X22D0016,recipient_uei,CKV2L9GZKJK3,
+changed,AVAIL,36C10X22D0017,ordering_period_end,2027-09-29,
+changed,AVAIL,36C10X22D0017,ordering_period_start,2022-09-30,
+changed,AVAIL,36C10X22D0017,pull_status,complete,partial
+changed,AVAIL,36C10X22D0017,recipient,"ECS FEDERAL, LLC",
+changed,AVAIL,36C10X22D0017,recipient_uei,XYB4JU4PA6T4,
+changed,AVAIL,36C10X22D0018,ordering_period_end,2027-09-29,
+changed,AVAIL,36C10X22D0018,ordering_period_start,2022-09-30,
+changed,AVAIL,36C10X22D0018,pull_status,complete,partial
+changed,AVAIL,36C10X22D0018,recipient,ERNST & YOUNG LLP,
+changed,AVAIL,36C10X22D0018,recipient_uei,ECMMFNMSLXM7,
+changed,AVAIL,36C10X22D0019,ordering_period_end,2027-09-29,
+changed,AVAIL,36C10X22D0019,ordering_period_start,2022-09-30,
+changed,AVAIL,36C10X22D0019,pull_status,complete,partial
+changed,AVAIL,36C10X22D0019,recipient,"GENERAL DYNAMICS INFORMATION TECHNOLOGY, INC.",
+changed,AVAIL,36C10X22D0019,recipient_uei,SMNWM6HN79X5,
+changed,AVAIL,36C10X22D0020,ordering_period_end,2027-09-29,
+changed,AVAIL,36C10X22D0020,ordering_period_start,2022-09-30,
+changed,AVAIL,36C10X22D0020,pull_status,complete,partial
+changed,AVAIL,36C10X22D0020,recipient,GUIDEHOUSE INC.,
+changed,AVAIL,36C10X22D0020,recipient_uei,N9NJK877QJK9,
+changed,AVAIL,36C10X22D0021,ordering_period_end,2027-09-29,
+changed,AVAIL,36C10X22D0021,ordering_period_start,2022-09-30,
+changed,AVAIL,36C10X22D0021,pull_status,complete,partial
+changed,AVAIL,36C10X22D0021,recipient,JJR SOLUTIONS LLC,
+changed,AVAIL,36C10X22D0021,recipient_uei,FTEMBMQ3SGR5,
+changed,AVAIL,36C10X22D0022,ordering_period_end,2027-09-29,
+changed,AVAIL,36C10X22D0022,ordering_period_start,2022-09-30,
+changed,AVAIL,36C10X22D0022,pull_status,complete,partial
+changed,AVAIL,36C10X22D0022,recipient,"LEIDOS, INC.",
+changed,AVAIL,36C10X22D0022,recipient_uei,QLNMVC12KWY3,
+changed,AVAIL,36C10X22D0023,ordering_period_end,2027-09-29,
+changed,AVAIL,36C10X22D0023,ordering_period_start,2022-09-30,
+changed,AVAIL,36C10X22D0023,pull_status,complete,partial
+changed,AVAIL,36C10X22D0023,recipient,READY COMPUTING GOVERNMENT SOLUTIONS LLC,
+changed,AVAIL,36C10X22D0023,recipient_uei,FUG1MUJL6AV8,
+changed,AVAIL,36C10X22D0026,ordering_period_end,2027-09-29,
+changed,AVAIL,36C10X22D0026,ordering_period_start,2022-09-30,
+changed,AVAIL,36C10X22D0026,pull_status,complete,partial
+changed,AVAIL,36C10X22D0026,recipient,"LONGVIEW INTERNATIONAL TECHNOLOGY SOLUTIONS, INC.",
+changed,AVAIL,36C10X22D0026,recipient_uei,CNM4U3TPGUE7,
+changed,AVAIL,36C10X22D0027,ordering_period_end,2027-09-27,
+changed,AVAIL,36C10X22D0027,ordering_period_start,2022-09-30,
+changed,AVAIL,36C10X22D0027,pull_status,complete,partial
+changed,AVAIL,36C10X22D0027,recipient,EDMOND SCIENTIFIC COMPANY,
+changed,AVAIL,36C10X22D0027,recipient_uei,XGLVQ5LDS4N7,
+changed,AVAIL,36C10X22D0028,ordering_period_end,2027-09-29,
+changed,AVAIL,36C10X22D0028,ordering_period_start,2022-09-30,
+changed,AVAIL,36C10X22D0028,pull_status,complete,partial
+changed,AVAIL,36C10X22D0028,recipient,"IRVING BURTON ASSOCIATES, LLC",
+changed,AVAIL,36C10X22D0028,recipient_uei,HJF7VK5P3DL4,
+changed,AVAIL,36C10X22D0029,ordering_period_end,2027-09-29,
+changed,AVAIL,36C10X22D0029,ordering_period_start,2022-09-30,
+changed,AVAIL,36C10X22D0029,pull_status,complete,partial
+changed,AVAIL,36C10X22D0029,recipient,THE BOSTON CONSULTING GROUP INC,
+changed,AVAIL,36C10X22D0029,recipient_uei,G2F1JNM6HCL4,
+changed,AVAIL,36C10X22D0030,ordering_period_end,2027-09-29,
+changed,AVAIL,36C10X22D0030,ordering_period_start,2022-09-30,
+changed,AVAIL,36C10X22D0030,pull_status,complete,partial
+changed,AVAIL,36C10X22D0030,recipient,"GOVCIO, LLC",
+changed,AVAIL,36C10X22D0030,recipient_uei,D84JK2RNL7V4,
+changed,AVAIL,36C10X22D0031,ordering_period_end,2027-09-29,
+changed,AVAIL,36C10X22D0031,ordering_period_start,2022-09-30,
+changed,AVAIL,36C10X22D0031,pull_status,complete,partial
+changed,AVAIL,36C10X22D0031,recipient,BY LIGHT PROFESSIONAL IT SERVICES LLC,
+changed,AVAIL,36C10X22D0031,recipient_uei,NKKQE6FG4C28,
+changed,BETPSS,36C10X21D0020,pull_status,complete,partial
+changed,BETPSS,36C10X21D0021,pull_status,complete,partial
+changed,BETPSS,36C10X21D0022,pull_status,complete,partial
+changed,BETPSS,36C10X21D0023,pull_status,complete,partial
+changed,BETPSS2,36C10X26D0023,pull_status,complete,partial
+changed,BETPSS2,36C10X26D0024,pull_status,complete,partial
+changed,BETPSS2,36C10X26D0026,pull_status,complete,partial
+changed,ICSP,36C10X24D0003,ordering_period_end,2034-01-10,
+changed,ICSP,36C10X24D0003,ordering_period_start,2024-01-11,
+changed,ICSP,36C10X24D0003,pull_status,complete,partial
+changed,ICSP,36C10X24D0003,recipient,ARROW ARC LLC,
+changed,ICSP,36C10X24D0003,recipient_uei,K6BVRM8LQ4Q8,
+changed,ICSP,36C10X24D0004,ordering_period_end,2034-01-10,
+changed,ICSP,36C10X24D0004,ordering_period_start,2024-01-11,
+changed,ICSP,36C10X24D0004,pull_status,complete,partial
+changed,ICSP,36C10X24D0004,recipient,ASPIRE-LUKE JV LLC,
+changed,ICSP,36C10X24D0004,recipient_uei,KN59E2ANK8Z8,
+changed,ICSP,36C10X24D0005,ordering_period_end,2034-01-10,
+changed,ICSP,36C10X24D0005,ordering_period_start,2024-01-11,
+changed,ICSP,36C10X24D0005,pull_status,complete,partial
+changed,ICSP,36C10X24D0005,recipient,"BLUE WATER THINKING,LLC",
+changed,ICSP,36C10X24D0005,recipient_uei,NKCBT3KN6EF3,
+changed,ICSP,36C10X24D0006,ordering_period_end,2034-01-10,
+changed,ICSP,36C10X24D0006,ordering_period_start,2024-01-11,
+changed,ICSP,36C10X24D0006,pull_status,complete,partial
+changed,ICSP,36C10X24D0006,recipient,NORTH AMERICAN UNITED HEALTHCARE SERVICES JV LLC,
+changed,ICSP,36C10X24D0006,recipient_uei,TZJJK15REAR5,
+changed,ICSP,36C10X24D0007,ordering_period_end,2034-01-10,
+changed,ICSP,36C10X24D0007,ordering_period_start,2024-01-11,
+changed,ICSP,36C10X24D0007,pull_status,complete,partial
+changed,ICSP,36C10X24D0007,recipient,PROMETHEUS FEDERAL SERVICES LLC,
+changed,ICSP,36C10X24D0007,recipient_uei,G6Y7CGJ7JLU6,
+changed,ICSP,36C10X24D0008,ordering_period_end,2034-01-10,
+changed,ICSP,36C10X24D0008,ordering_period_start,2024-01-11,
+changed,ICSP,36C10X24D0008,pull_status,complete,partial
+changed,ICSP,36C10X24D0008,recipient,"TITAN-AUXO, LLC",
+changed,ICSP,36C10X24D0008,recipient_uei,NKRTU726LYL7,
+changed,ICSP,36C10X24D0009,ordering_period_end,2034-01-10,
+changed,ICSP,36C10X24D0009,ordering_period_start,2024-01-11,
+changed,ICSP,36C10X24D0009,pull_status,complete,partial
+changed,ICSP,36C10X24D0009,recipient,"VETERAN FIRST TECHNOLOGIES, LLC",
+changed,ICSP,36C10X24D0009,recipient_uei,NMG8Z21NFX99,
+changed,ICSP,36C10X24D0010,ordering_period_end,2034-01-10,
+changed,ICSP,36C10X24D0010,ordering_period_start,2024-01-11,
+changed,ICSP,36C10X24D0010,pull_status,complete,partial
+changed,ICSP,36C10X24D0010,recipient,WELLPATH MEDICAL LLC,
+changed,ICSP,36C10X24D0010,recipient_uei,FT1SJ698WEY5,
+changed,IHT (original),36C10X20D0002,ordering_period_end,2025-09-30,
+changed,IHT (original),36C10X20D0002,ordering_period_start,2020-04-01,
+changed,IHT (original),36C10X20D0002,pull_status,complete,partial
+changed,IHT (original),36C10X20D0002,recipient,APTIVE HTG LLC,
+changed,IHT (original),36C10X20D0002,recipient_uei,L2LMMGFF12A3,
+changed,IHT (original),36C10X20D0003,ordering_period_end,2025-09-30,
+changed,IHT (original),36C10X20D0003,ordering_period_start,2020-04-01,
+changed,IHT (original),36C10X20D0003,pull_status,complete,partial
+changed,IHT (original),36C10X20D0003,recipient,"HRS CONSULTING, INC.",
+changed,IHT (original),36C10X20D0003,recipient_uei,PQK6F6BNG6K7,
+changed,IHT (original),36C10X20D0004,ordering_period_end,2025-09-30,
+changed,IHT (original),36C10X20D0004,ordering_period_start,2020-04-01,
+changed,IHT (original),36C10X20D0004,pull_status,complete,partial
+changed,IHT (original),36C10X20D0004,recipient,RB MANAGEMENT CONSULTANTS LLC,
+changed,IHT (original),36C10X20D0004,recipient_uei,HEAKVJCG8MV6,
+changed,IHT (original),36C10X20D0005,ordering_period_end,2025-09-30,
+changed,IHT (original),36C10X20D0005,ordering_period_start,2020-04-01,
+changed,IHT (original),36C10X20D0005,pull_status,complete,partial
+changed,IHT (original),36C10X20D0005,recipient,"SIERRA7, INC.",
+changed,IHT (original),36C10X20D0005,recipient_uei,NP4TUKF8QCM5,
+changed,IHT (original),36C10X20D0006,ordering_period_end,2025-09-30,
+changed,IHT (original),36C10X20D0006,ordering_period_start,2020-04-01,
+changed,IHT (original),36C10X20D0006,pull_status,complete,partial
+changed,IHT (original),36C10X20D0006,recipient,TITAN ALPHA LLC,
+changed,IHT (original),36C10X20D0006,recipient_uei,EGLRC9AH8XA7,
+changed,IHT (original),36C10X20D0007,ordering_period_end,2025-09-30,
+changed,IHT (original),36C10X20D0007,ordering_period_start,2020-04-01,
+changed,IHT (original),36C10X20D0007,pull_status,complete,partial
+changed,IHT (original),36C10X20D0007,recipient,"TRILOGY FEDERAL, LLC",
+changed,IHT (original),36C10X20D0007,recipient_uei,QY6ZENEB34D9,
+changed,IHT 2.0,36C10X25D0017,ordering_period_end,2035-08-25,
+changed,IHT 2.0,36C10X25D0017,ordering_period_start,2025-08-26,
+changed,IHT 2.0,36C10X25D0017,pull_status,complete,partial
+changed,IHT 2.0,36C10X25D0017,recipient,AGILE4VETS LLC,
+changed,IHT 2.0,36C10X25D0017,recipient_uei,GFDKYZ6HZJF1,
+changed,IHT 2.0,36C10X25D0018,ordering_period_end,2035-08-25,
+changed,IHT 2.0,36C10X25D0018,ordering_period_start,2025-08-26,
+changed,IHT 2.0,36C10X25D0018,pull_status,complete,partial
+changed,IHT 2.0,36C10X25D0018,recipient,ARROW ARC LLC,
+changed,IHT 2.0,36C10X25D0018,recipient_uei,K6BVRM8LQ4Q8,
+changed,IHT 2.0,36C10X25D0019,ordering_period_end,2035-08-25,
+changed,IHT 2.0,36C10X25D0019,ordering_period_start,2025-08-26,
+changed,IHT 2.0,36C10X25D0019,pull_status,complete,partial
+changed,IHT 2.0,36C10X25D0019,recipient,"BLUE WATER THINKING,LLC",
+changed,IHT 2.0,36C10X25D0019,recipient_uei,NKCBT3KN6EF3,
+changed,IHT 2.0,36C10X25D0020,ordering_period_end,2035-08-25,
+changed,IHT 2.0,36C10X25D0020,ordering_period_start,2025-08-26,
+changed,IHT 2.0,36C10X25D0020,pull_status,complete,partial
+changed,IHT 2.0,36C10X25D0020,recipient,PROMETHEUS FEDERAL SERVICES LLC,
+changed,IHT 2.0,36C10X25D0020,recipient_uei,G6Y7CGJ7JLU6,
+changed,IHT 2.0,36C10X25D0021,ordering_period_end,2035-08-25,
+changed,IHT 2.0,36C10X25D0021,ordering_period_start,2025-08-26,
+changed,IHT 2.0,36C10X25D0021,pull_status,complete,partial
+changed,IHT 2.0,36C10X25D0021,recipient,REEFPOINT GROUP LLC,
+changed,IHT 2.0,36C10X25D0021,recipient_uei,SJ7DG9KSK4U5,
+changed,IHT 2.0,36C10X25D0022,ordering_period_end,2035-08-25,
+changed,IHT 2.0,36C10X25D0022,ordering_period_start,2025-08-26,
+changed,IHT 2.0,36C10X25D0022,pull_status,complete,partial
+changed,IHT 2.0,36C10X25D0022,recipient,"RIOS PARTNERS, LLC",
+changed,IHT 2.0,36C10X25D0022,recipient_uei,EP5NXCGQB6K6,
+changed,IHT 2.0,36C10X25D0023,ordering_period_end,2035-08-25,
+changed,IHT 2.0,36C10X25D0023,ordering_period_start,2025-08-26,
+changed,IHT 2.0,36C10X25D0023,pull_status,complete,partial
+changed,IHT 2.0,36C10X25D0023,recipient,"TITAN-AUXO, LLC",
+changed,IHT 2.0,36C10X25D0023,recipient_uei,NKRTU726LYL7,
+changed,IHT 2.0,36C10X25D0024,ordering_period_end,2035-08-25,
+changed,IHT 2.0,36C10X25D0024,ordering_period_start,2025-08-26,
+changed,IHT 2.0,36C10X25D0024,pull_status,complete,partial
+changed,IHT 2.0,36C10X25D0024,recipient,TRIBILITY LLC,
+changed,IHT 2.0,36C10X25D0024,recipient_uei,KF4VPNCLCGU1,
+changed,IHT 2.0,36C10X25D0025,ordering_period_end,2035-08-25,
+changed,IHT 2.0,36C10X25D0025,ordering_period_start,2025-08-26,
+changed,IHT 2.0,36C10X25D0025,pull_status,complete,partial
+changed,IHT 2.0,36C10X25D0025,recipient,"GREENSIDE SOLUTIONS, LLC",
+changed,IHT 2.0,36C10X25D0025,recipient_uei,RCEAZNZ492Z3,
+changed,T4,VA11811D1000,ordering_period_end,2016-06-30,
+changed,T4,VA11811D1000,ordering_period_start,2011-06-30,
+changed,T4,VA11811D1000,pull_status,complete,partial
+changed,T4,VA11811D1000,recipient,LEIDOS SMS INC,
+changed,T4,VA11811D1000,recipient_uei,NPUZV84KPU17,
+changed,T4,VA11811D1001,ordering_period_end,2016-06-30,
+changed,T4,VA11811D1001,ordering_period_start,2011-06-30,
+changed,T4,VA11811D1001,pull_status,complete,partial
+changed,T4,VA11811D1001,recipient,"LONGVIEW INTERNATIONAL TECHNOLOGY SOLUTIONS, INC.",
+changed,T4,VA11811D1001,recipient_uei,WF7UJRKJXNC3,
+changed,T4,VA11811D1002,ordering_period_end,2016-06-29,
+changed,T4,VA11811D1002,ordering_period_start,2011-06-30,
+changed,T4,VA11811D1002,pull_status,complete,partial
+changed,T4,VA11811D1002,recipient,"SALIENT CRGT, INC.",
+changed,T4,VA11811D1002,recipient_uei,Q5LJNF15T2R5,
+changed,T4,VA11811D1003,ordering_period_end,2016-06-29,
+changed,T4,VA11811D1003,ordering_period_start,2011-06-30,
+changed,T4,VA11811D1003,pull_status,complete,partial
+changed,T4,VA11811D1003,recipient,"MANTECH ADVANCED SYSTEMS INTERNATIONAL, INC.",
+changed,T4,VA11811D1003,recipient_uei,JY2BDT2K58Z6,
+changed,T4,VA11811D1004,ordering_period_end,2021-06-30,
+changed,T4,VA11811D1004,ordering_period_start,2011-06-30,
+changed,T4,VA11811D1004,pull_status,complete,partial
+changed,T4,VA11811D1004,recipient,BY LIGHT PROFESSIONAL IT SERVICES LLC,
+changed,T4,VA11811D1004,recipient_uei,NKKQE6FG4C28,
+changed,T4,VA11811D1005,ordering_period_end,2016-06-30,
+changed,T4,VA11811D1005,ordering_period_start,2011-06-30,
+changed,T4,VA11811D1005,pull_status,complete,partial
+changed,T4,VA11811D1005,recipient,TECHNATOMY CORPORATION,
+changed,T4,VA11811D1005,recipient_uei,TXMENY1BVR37,
+changed,T4,VA11811D1006,ordering_period_end,2016-06-30,
+changed,T4,VA11811D1006,ordering_period_start,2011-06-30,
+changed,T4,VA11811D1006,pull_status,complete,partial
+changed,T4,VA11811D1006,recipient,"ADAMS COMMUNICATION & ENGINEERING TECHNOLOGY, INC.",
+changed,T4,VA11811D1006,recipient_uei,ZKLQH4M1NU77,
+changed,T4,VA11811D1007,ordering_period_end,2021-06-30,
+changed,T4,VA11811D1007,ordering_period_start,2011-06-30,
+changed,T4,VA11811D1007,pull_status,complete,partial
+changed,T4,VA11811D1007,recipient,"CACI-ISS, LLC",
+changed,T4,VA11811D1007,recipient_uei,EPPXR2P9KYU6,
+changed,T4,VA11811D1008,ordering_period_end,2016-06-30,
+changed,T4,VA11811D1008,ordering_period_start,2011-06-30,
+changed,T4,VA11811D1008,pull_status,complete,partial
+changed,T4,VA11811D1008,recipient,BOOZ ALLEN HAMILTON INC,
+changed,T4,VA11811D1008,recipient_uei,JCBMLGPE6Z71,
+changed,T4,VA11811D1009,ordering_period_end,2016-06-30,
+changed,T4,VA11811D1009,ordering_period_start,2011-06-30,
+changed,T4,VA11811D1009,pull_status,complete,partial
+changed,T4,VA11811D1009,recipient,PERATON INC.,
+changed,T4,VA11811D1009,recipient_uei,ZBPQEJVECCT4,
+changed,T4,VA11811D1010,ordering_period_end,2016-06-30,
+changed,T4,VA11811D1010,ordering_period_start,2011-06-30,
+changed,T4,VA11811D1010,pull_status,complete,partial
+changed,T4,VA11811D1010,recipient,"GENERAL DYNAMICS INFORMATION TECHNOLOGY, INC.",
+changed,T4,VA11811D1010,recipient_uei,NYM8TAUFLXP3,
+changed,T4,VA11811D1011,ordering_period_end,2021-06-30,
+changed,T4,VA11811D1011,ordering_period_start,2011-06-30,
+changed,T4,VA11811D1011,pull_status,complete,partial
+changed,T4,VA11811D1011,recipient,"ASM RESEARCH, LLC",
+changed,T4,VA11811D1011,recipient_uei,TDJMB5JLT149,
+changed,T4,VA11811D1012,ordering_period_end,2016-06-29,
+changed,T4,VA11811D1012,ordering_period_start,2011-06-30,
+changed,T4,VA11811D1012,pull_status,complete,partial
+changed,T4,VA11811D1012,recipient,"LEIDOS, INC.",
+changed,T4,VA11811D1012,recipient_uei,P1DHVE8PH2Q3,
+changed,T4,VA11811D1013,ordering_period_end,2016-06-30,
+changed,T4,VA11811D1013,ordering_period_start,2011-06-30,
+changed,T4,VA11811D1013,pull_status,complete,partial
+changed,T4,VA11811D1013,recipient,"INFORMATION INNOVATORS, LLC",
+changed,T4,VA11811D1013,recipient_uei,G6SVY56MGEL9,
+changed,T4,VA11811D1014,ordering_period_end,2016-06-30,
+changed,T4,VA11811D1014,ordering_period_start,2011-06-30,
+changed,T4,VA11811D1014,pull_status,complete,partial
+changed,T4,VA11811D1014,recipient,PERATON ENTERPRISE SOLUTIONS LLC,
+changed,T4,VA11811D1014,recipient_uei,MBSRAWAQ9559,
+changed,T4NG,36C10B21D1030,ordering_period_end,2026-03-06,
+changed,T4NG,36C10B21D1030,ordering_period_start,2021-02-25,
+changed,T4NG,36C10B21D1030,pull_status,complete,partial
+changed,T4NG,36C10B21D1030,recipient,TECHNATOMY CORPORATION,
+changed,T4NG,36C10B21D1030,recipient_uei,TXMENY1BVR37,
+changed,T4NG,36C10B21D1031,ordering_period_end,2026-03-06,
+changed,T4NG,36C10B21D1031,ordering_period_start,2021-02-25,
+changed,T4NG,36C10B21D1031,pull_status,complete,partial
+changed,T4NG,36C10B21D1031,recipient,"DECISIVE POINT CONSULTING GROUP, LLC",
+changed,T4NG,36C10B21D1031,recipient_uei,HQLKNJUKBJM7,
+changed,T4NG,36C10B21D1032,ordering_period_end,2026-03-07,
+changed,T4NG,36C10B21D1032,ordering_period_start,2021-02-25,
+changed,T4NG,36C10B21D1032,pull_status,complete,partial
+changed,T4NG,36C10B21D1032,recipient,DYNAMIC GOVERNMENT RESOURCES LLC,
+changed,T4NG,36C10B21D1032,recipient_uei,XUFTMCL9RF78,
+changed,T4NG,36C10B21D1033,ordering_period_end,2026-03-06,
+changed,T4NG,36C10B21D1033,ordering_period_start,2021-02-25,
+changed,T4NG,36C10B21D1033,pull_status,complete,partial
+changed,T4NG,36C10B21D1033,recipient,"MIND COMPUTING, INC.",
+changed,T4NG,36C10B21D1033,recipient_uei,WLWRCWJAH9Q8,
+changed,T4NG,36C10B21D1034,ordering_period_end,2026-03-06,
+changed,T4NG,36C10B21D1034,ordering_period_start,2021-02-25,
+changed,T4NG,36C10B21D1034,pull_status,complete,partial
+changed,T4NG,36C10B21D1034,recipient,"DEXTERITECH SOLUTIONS, LLC",
+changed,T4NG,36C10B21D1034,recipient_uei,PYMEW12MFFH7,
+changed,T4NG,36C10B21D1035,ordering_period_end,2026-03-06,
+changed,T4NG,36C10B21D1035,ordering_period_start,2021-02-25,
+changed,T4NG,36C10B21D1035,pull_status,complete,partial
+changed,T4NG,36C10B21D1035,recipient,"CLIENT FIRST TECHNOLOGIES, INC",
+changed,T4NG,36C10B21D1035,recipient_uei,FLG4E9KX6Z86,
+changed,T4NG,36C10B21D1036,ordering_period_end,2026-03-06,
+changed,T4NG,36C10B21D1036,ordering_period_start,2021-02-25,
+changed,T4NG,36C10B21D1036,pull_status,complete,partial
+changed,T4NG,36C10B21D1036,recipient,THUNDERYARD LIBERTY JV LLC,
+changed,T4NG,36C10B21D1036,recipient_uei,LJM9BNU47VP8,
+changed,T4NG,36C10B21D1037,ordering_period_end,2026-03-06,
+changed,T4NG,36C10B21D1037,ordering_period_start,2021-02-25,
+changed,T4NG,36C10B21D1037,pull_status,complete,partial
+changed,T4NG,36C10B21D1037,recipient,MAVERIS LLC,
+changed,T4NG,36C10B21D1037,recipient_uei,NEKWPBM5VT33,
+changed,T4NG,VA11816D1001,ordering_period_end,2026-03-06,
+changed,T4NG,VA11816D1001,ordering_period_start,2016-03-07,
+changed,T4NG,VA11816D1001,pull_status,complete,partial
+changed,T4NG,VA11816D1001,recipient,COGNOSANTE MVH LLC,
+changed,T4NG,VA11816D1001,recipient_uei,XDDKMXTVJSN8,
+changed,T4NG,VA11816D1002,ordering_period_end,2026-03-06,
+changed,T4NG,VA11816D1002,ordering_period_start,2016-03-07,
+changed,T4NG,VA11816D1002,pull_status,complete,partial
+changed,T4NG,VA11816D1002,recipient,SCIENCE APPLICATIONS INTERNATIONAL CORPORATION,
+changed,T4NG,VA11816D1002,recipient_uei,MMLKPW9JLX64,
+changed,T4NG,VA11816D1003,ordering_period_end,2026-03-06,
+changed,T4NG,VA11816D1003,ordering_period_start,2016-03-07,
+changed,T4NG,VA11816D1003,pull_status,complete,partial
+changed,T4NG,VA11816D1003,recipient,"GOVCIO, LLC",
+changed,T4NG,VA11816D1003,recipient_uei,D84JK2RNL7V4,
+changed,T4NG,VA11816D1004,ordering_period_end,2026-03-07,
+changed,T4NG,VA11816D1004,ordering_period_start,2016-03-07,
+changed,T4NG,VA11816D1004,pull_status,complete,partial
+changed,T4NG,VA11816D1004,recipient,LEIDOS SMS INC,
+changed,T4NG,VA11816D1004,recipient_uei,NPUZV84KPU17,
+changed,T4NG,VA11816D1005,ordering_period_end,2026-03-07,
+changed,T4NG,VA11816D1005,ordering_period_start,2016-03-07,
+changed,T4NG,VA11816D1005,pull_status,complete,partial
+changed,T4NG,VA11816D1005,recipient,TISTA SCIENCE AND TECHNOLOGY CORPORATION,
+changed,T4NG,VA11816D1005,recipient_uei,L73LKJ1JCVM7,
+changed,T4NG,VA11816D1006,ordering_period_end,2026-03-06,
+changed,T4NG,VA11816D1006,ordering_period_start,2016-03-07,
+changed,T4NG,VA11816D1006,pull_status,complete,partial
+changed,T4NG,VA11816D1006,recipient,"FAVOR TECHCONSULTING, LLC",
+changed,T4NG,VA11816D1006,recipient_uei,R4WTAS3E7BA4,
+changed,T4NG,VA11816D1007,ordering_period_end,2026-03-06,
+changed,T4NG,VA11816D1007,ordering_period_start,2016-03-07,
+changed,T4NG,VA11816D1007,pull_status,complete,partial
+changed,T4NG,VA11816D1007,recipient,BOOZ ALLEN HAMILTON INC,
+changed,T4NG,VA11816D1007,recipient_uei,KHK6E1JW9C15,
+changed,T4NG,VA11816D1008,ordering_period_end,2026-03-06,
+changed,T4NG,VA11816D1008,ordering_period_start,2016-03-07,
+changed,T4NG,VA11816D1008,pull_status,complete,partial
+changed,T4NG,VA11816D1008,recipient,INTERNATIONAL BUSINESS MACHINES CORPORATION,
+changed,T4NG,VA11816D1008,recipient_uei,VV9KH3L99VE3,
+changed,T4NG,VA11816D1009,ordering_period_end,2026-03-06,
+changed,T4NG,VA11816D1009,ordering_period_start,2016-03-07,
+changed,T4NG,VA11816D1009,pull_status,complete,partial
+changed,T4NG,VA11816D1009,recipient,CERNER CORPORATION,
+changed,T4NG,VA11816D1009,recipient_uei,DMHXTXRARC74,
+changed,T4NG,VA11816D1010,ordering_period_end,2026-03-06,
+changed,T4NG,VA11816D1010,ordering_period_start,2016-03-07,
+changed,T4NG,VA11816D1010,pull_status,complete,partial
+changed,T4NG,VA11816D1010,recipient,"AMERICAN COMMUNICATIONS SOLUTIONS, LLC",
+changed,T4NG,VA11816D1010,recipient_uei,VE4NKB8SJSH8,
+changed,T4NG,VA11816D1011,ordering_period_end,2026-03-07,
+changed,T4NG,VA11816D1011,ordering_period_start,2016-03-07,
+changed,T4NG,VA11816D1011,pull_status,complete,partial
+changed,T4NG,VA11816D1011,recipient,CIVITASDX LLC,
+changed,T4NG,VA11816D1011,recipient_uei,FPJ9KNDMM4W4,
+changed,T4NG,VA11816D1012,ordering_period_end,2026-03-06,
+changed,T4NG,VA11816D1012,ordering_period_start,2016-03-07,
+changed,T4NG,VA11816D1012,pull_status,complete,partial
+changed,T4NG,VA11816D1012,recipient,"PEREGRINE DIGITAL SERVICES, LLC",
+changed,T4NG,VA11816D1012,recipient_uei,Y9HWG178WPA9,
+changed,T4NG,VA11816D1013,ordering_period_end,2026-03-06,
+changed,T4NG,VA11816D1013,ordering_period_start,2016-03-07,
+changed,T4NG,VA11816D1013,pull_status,complete,partial
+changed,T4NG,VA11816D1013,recipient,ACCENTURE FEDERAL SERVICES LLC,
+changed,T4NG,VA11816D1013,recipient_uei,C47BNA8GM833,
+changed,T4NG,VA11816D1014,ordering_period_end,2026-03-06,
+changed,T4NG,VA11816D1014,ordering_period_start,2016-03-07,
+changed,T4NG,VA11816D1014,pull_status,complete,partial
+changed,T4NG,VA11816D1014,recipient,"SIERRA7, INC.",
+changed,T4NG,VA11816D1014,recipient_uei,NP4TUKF8QCM5,
+changed,T4NG,VA11816D1015,ordering_period_end,2026-03-06,
+changed,T4NG,VA11816D1015,ordering_period_start,2016-03-07,
+changed,T4NG,VA11816D1015,pull_status,complete,partial
+changed,T4NG,VA11816D1015,recipient,BOOZ ALLEN HAMILTON INC,
+changed,T4NG,VA11816D1015,recipient_uei,KHK6E1JW9C15,
+changed,T4NG,VA11816D1016,ordering_period_end,2026-03-06,
+changed,T4NG,VA11816D1016,ordering_period_start,2016-03-07,
+changed,T4NG,VA11816D1016,pull_status,complete,partial
+changed,T4NG,VA11816D1016,recipient,"GENERAL DYNAMICS INFORMATION TECHNOLOGY, INC.",
+changed,T4NG,VA11816D1016,recipient_uei,SMNWM6HN79X5,
+changed,T4NG,VA11816D1017,ordering_period_end,2026-03-06,
+changed,T4NG,VA11816D1017,ordering_period_start,2016-03-07,
+changed,T4NG,VA11816D1017,pull_status,complete,partial
+changed,T4NG,VA11816D1017,recipient,INTERNATIONAL BUSINESS MACHINES CORPORATION,
+changed,T4NG,VA11816D1017,recipient_uei,VV9KH3L99VE3,
+changed,T4NG,VA11816D1018,ordering_period_end,2026-03-06,
+changed,T4NG,VA11816D1018,ordering_period_start,2016-03-07,
+changed,T4NG,VA11816D1018,pull_status,complete,partial
+changed,T4NG,VA11816D1018,recipient,"SALIENT CRGT, INC.",
+changed,T4NG,VA11816D1018,recipient_uei,Q5LJNF15T2R5,
+changed,T4NG,VA11816D1019,ordering_period_end,2026-03-06,
+changed,T4NG,VA11816D1019,ordering_period_start,2016-03-07,
+changed,T4NG,VA11816D1019,pull_status,complete,partial
+changed,T4NG,VA11816D1019,recipient,BY LIGHT PROFESSIONAL IT SERVICES LLC,
+changed,T4NG,VA11816D1019,recipient_uei,NKKQE6FG4C28,
+changed,T4NG,VA11816D1020,ordering_period_end,2026-03-06,
+changed,T4NG,VA11816D1020,ordering_period_start,2016-03-07,
+changed,T4NG,VA11816D1020,pull_status,complete,partial
+changed,T4NG,VA11816D1020,recipient,"SPREZZATURA MANAGEMENT CONSULTING, LLC",
+changed,T4NG,VA11816D1020,recipient_uei,YQAFFMK4GGU1,
+changed,T4NG,VA11816D1021,pull_status,complete,partial
+changed,T4NG,VA11816D1022,pull_status,complete,partial
+changed,T4NG,VA11816D1023,pull_status,complete,partial
+changed,T4NG,VA11816D1024,pull_status,complete,partial
+changed,T4NG,VA11816D1025,pull_status,complete,partial
+changed,T4NG,VA11816D1026,pull_status,complete,partial
+changed,T4NG,VA11816D1027,pull_status,complete,partial
+changed,T4NG,VA11816D1028,pull_status,complete,partial
+changed,T4NG2,36C10B24D0001,ordering_period_end,2033-10-30,
+changed,T4NG2,36C10B24D0001,ordering_period_start,2023-10-31,
+changed,T4NG2,36C10B24D0001,pull_status,complete,partial
+changed,T4NG2,36C10B24D0001,recipient,DIGIPATHY LLC,
+changed,T4NG2,36C10B24D0001,recipient_uei,SETKRYNCRB95,
+changed,T4NG2,36C10B24D0002,ordering_period_end,2033-10-30,
+changed,T4NG2,36C10B24D0002,ordering_period_start,2023-10-31,
+changed,T4NG2,36C10B24D0002,pull_status,complete,partial
+changed,T4NG2,36C10B24D0002,recipient,"GOVCIO, LLC",
+changed,T4NG2,36C10B24D0002,recipient_uei,D84JK2RNL7V4,
+changed,T4NG2,36C10B24D0003,ordering_period_end,2033-10-30,
+changed,T4NG2,36C10B24D0003,ordering_period_start,2023-10-31,
+changed,T4NG2,36C10B24D0003,pull_status,complete,partial
+changed,T4NG2,36C10B24D0003,recipient,VETERANS EZ INFO INC.,
+changed,T4NG2,36C10B24D0003,recipient_uei,HH52KZGMV2Y6,
+changed,T4NG2,36C10B24D0004,ordering_period_end,2033-10-30,
+changed,T4NG2,36C10B24D0004,ordering_period_start,2023-10-31,
+changed,T4NG2,36C10B24D0004,pull_status,complete,partial
+changed,T4NG2,36C10B24D0004,recipient,SCIENCE APPLICATIONS INTERNATIONAL CORPORATION,
+changed,T4NG2,36C10B24D0004,recipient_uei,MMLKPW9JLX64,
+changed,T4NG2,36C10B24D0005,ordering_period_end,2033-10-30,
+changed,T4NG2,36C10B24D0005,ordering_period_start,2023-10-31,
+changed,T4NG2,36C10B24D0005,pull_status,complete,partial
+changed,T4NG2,36C10B24D0005,recipient,DYNAMIC GOVERNMENT RESOURCES 2 LLC,
+changed,T4NG2,36C10B24D0005,recipient_uei,V71AYRST4NY4,
+changed,T4NG2,36C10B24D0006,ordering_period_end,2033-10-30,
+changed,T4NG2,36C10B24D0006,ordering_period_start,2023-10-31,
+changed,T4NG2,36C10B24D0006,pull_status,complete,partial
+changed,T4NG2,36C10B24D0006,recipient,"CANOPY HEALTH, LLC",
+changed,T4NG2,36C10B24D0006,recipient_uei,SAH5JEHJ4T69,
+changed,T4NG2,36C10B24D0007,ordering_period_end,2033-10-30,
+changed,T4NG2,36C10B24D0007,ordering_period_start,2023-10-31,
+changed,T4NG2,36C10B24D0007,pull_status,complete,partial
+changed,T4NG2,36C10B24D0007,recipient,"NXG SOLUTIONS, LLC",
+changed,T4NG2,36C10B24D0007,recipient_uei,MLVKV1FXJY63,
+changed,T4NG2,36C10B24D0008,ordering_period_end,2033-10-30,
+changed,T4NG2,36C10B24D0008,ordering_period_start,2023-10-31,
+changed,T4NG2,36C10B24D0008,pull_status,complete,partial
+changed,T4NG2,36C10B24D0008,recipient,SILODYNAMICS LLC,
+changed,T4NG2,36C10B24D0008,recipient_uei,FRKQSG6WXEK4,
+changed,T4NG2,36C10B24D0009,ordering_period_end,2033-10-30,
+changed,T4NG2,36C10B24D0009,ordering_period_start,2023-10-31,
+changed,T4NG2,36C10B24D0009,pull_status,complete,partial
+changed,T4NG2,36C10B24D0009,recipient,ALPHA COMMUNICATIONS SERVICES LLC,
+changed,T4NG2,36C10B24D0009,recipient_uei,LJ16THMB2NM3,
+changed,T4NG2,36C10B24D0010,ordering_period_end,2033-10-30,
+changed,T4NG2,36C10B24D0010,ordering_period_start,2023-10-31,
+changed,T4NG2,36C10B24D0010,pull_status,complete,partial
+changed,T4NG2,36C10B24D0010,recipient,"RP AND PARTNERS, LLC",
+changed,T4NG2,36C10B24D0010,recipient_uei,KV3GEQPCJUN4,
+changed,T4NG2,36C10B24D0011,ordering_period_end,2033-10-30,
+changed,T4NG2,36C10B24D0011,ordering_period_start,2023-10-31,
+changed,T4NG2,36C10B24D0011,pull_status,complete,partial
+changed,T4NG2,36C10B24D0011,recipient,SCIO JV LLC,
+changed,T4NG2,36C10B24D0011,recipient_uei,V2E4DBNMT6D3,
+changed,T4NG2,36C10B24D0012,ordering_period_end,2033-10-30,
+changed,T4NG2,36C10B24D0012,ordering_period_start,2023-10-31,
+changed,T4NG2,36C10B24D0012,pull_status,complete,partial
+changed,T4NG2,36C10B24D0012,recipient,T4 DESIGNS LLC,
+changed,T4NG2,36C10B24D0012,recipient_uei,ERJ3YADC88K4,
+changed,T4NG2,36C10B24D0013,ordering_period_end,2033-10-30,
+changed,T4NG2,36C10B24D0013,ordering_period_start,2023-10-31,
+changed,T4NG2,36C10B24D0013,pull_status,complete,partial
+changed,T4NG2,36C10B24D0013,recipient,"H2 TECHNOLOGY GROUP, LLC",
+changed,T4NG2,36C10B24D0013,recipient_uei,SFSWTQARVYK6,
+changed,T4NG2,36C10B24D0014,ordering_period_end,2033-10-30,
+changed,T4NG2,36C10B24D0014,ordering_period_start,2023-10-31,
+changed,T4NG2,36C10B24D0014,pull_status,complete,partial
+changed,T4NG2,36C10B24D0014,recipient,VCH PARTNERS LLC,
+changed,T4NG2,36C10B24D0014,recipient_uei,GL94VFFVFSG4,
+changed,T4NG2,36C10B24D0015,ordering_period_end,2033-10-30,
+changed,T4NG2,36C10B24D0015,ordering_period_start,2023-10-31,
+changed,T4NG2,36C10B24D0015,pull_status,complete,partial
+changed,T4NG2,36C10B24D0015,recipient,A2E DIGITAL SOLUTIONS LLC,
+changed,T4NG2,36C10B24D0015,recipient_uei,TTQ2BJXUL9F1,
+changed,T4NG2,36C10B24D0016,ordering_period_end,2033-10-05,
+changed,T4NG2,36C10B24D0016,ordering_period_start,2023-10-31,
+changed,T4NG2,36C10B24D0016,pull_status,complete,partial
+changed,T4NG2,36C10B24D0016,recipient,CREDENCE MANAGEMENT SOLUTIONS LIMITED LIABILITY COMPANY,
+changed,T4NG2,36C10B24D0016,recipient_uei,FZNCSKF4X6D9,
+changed,T4NG2,36C10B24D0017,ordering_period_end,2033-10-30,
+changed,T4NG2,36C10B24D0017,ordering_period_start,2023-10-31,
+changed,T4NG2,36C10B24D0017,pull_status,complete,partial
+changed,T4NG2,36C10B24D0017,recipient,"OPTIMAL LINK, LLC",
+changed,T4NG2,36C10B24D0017,recipient_uei,WK64V957TGQ6,
+changed,T4NG2,36C10B24D0018,ordering_period_end,2033-10-30,
+changed,T4NG2,36C10B24D0018,ordering_period_start,2023-10-31,
+changed,T4NG2,36C10B24D0018,pull_status,complete,partial
+changed,T4NG2,36C10B24D0018,recipient,COGNOSANTE MVH LLC,
+changed,T4NG2,36C10B24D0018,recipient_uei,XDDKMXTVJSN8,
+changed,T4NG2,36C10B24D0019,ordering_period_end,2033-10-30,
+changed,T4NG2,36C10B24D0019,ordering_period_start,2023-10-31,
+changed,T4NG2,36C10B24D0019,pull_status,complete,partial
+changed,T4NG2,36C10B24D0019,recipient,"ZETTA SOLUTIONS, LLC",
+changed,T4NG2,36C10B24D0019,recipient_uei,Q5YBZFZNBXG6,
+changed,T4NG2,36C10B24D0020,ordering_period_end,2033-10-30,
+changed,T4NG2,36C10B24D0020,ordering_period_start,2023-10-31,
+changed,T4NG2,36C10B24D0020,pull_status,complete,partial
+changed,T4NG2,36C10B24D0020,recipient,"STARLO INNOVATION, LLC",
+changed,T4NG2,36C10B24D0020,recipient_uei,QXLPGPMEA9K6,
+changed,T4NG2,36C10B24D0021,ordering_period_end,2033-10-30,
+changed,T4NG2,36C10B24D0021,ordering_period_start,2023-10-31,
+changed,T4NG2,36C10B24D0021,pull_status,complete,partial
+changed,T4NG2,36C10B24D0021,recipient,"ECS FEDERAL, LLC",
+changed,T4NG2,36C10B24D0021,recipient_uei,XYB4JU4PA6T4,
+changed,T4NG2,36C10B24D0023,ordering_period_end,2033-10-30,
+changed,T4NG2,36C10B24D0023,ordering_period_start,2023-10-31,
+changed,T4NG2,36C10B24D0023,pull_status,complete,partial
+changed,T4NG2,36C10B24D0023,recipient,GALAPAGOS-INTELLIDYNE SOLUTIONS LLC,
+changed,T4NG2,36C10B24D0023,recipient_uei,GZH7FE68BQV7,
+changed,T4NG2,36C10B24D0024,ordering_period_end,2033-10-30,
+changed,T4NG2,36C10B24D0024,ordering_period_start,2023-10-31,
+changed,T4NG2,36C10B24D0024,pull_status,complete,partial
+changed,T4NG2,36C10B24D0024,recipient,BOOZ ALLEN HAMILTON INC,
+changed,T4NG2,36C10B24D0024,recipient_uei,JCBMLGPE6Z71,
+changed,T4NG2,36C10B24D0025,ordering_period_end,2033-10-30,
+changed,T4NG2,36C10B24D0025,ordering_period_start,2023-10-31,
+changed,T4NG2,36C10B24D0025,pull_status,complete,partial
+changed,T4NG2,36C10B24D0025,recipient,ATL-NG LLC,
+changed,T4NG2,36C10B24D0025,recipient_uei,QDB7AVAR97W8,
+changed,T4NG2,36C10B24D0026,ordering_period_end,2033-10-30,
+changed,T4NG2,36C10B24D0026,ordering_period_start,2023-10-31,
+changed,T4NG2,36C10B24D0026,pull_status,complete,partial
+changed,T4NG2,36C10B24D0026,recipient,"1TECHJV, LLC",
+changed,T4NG2,36C10B24D0026,recipient_uei,PP15SAJH2BZ8,
+changed,T4NG2,36C10B24D0027,ordering_period_end,2033-10-30,
+changed,T4NG2,36C10B24D0027,ordering_period_start,2023-10-31,
+changed,T4NG2,36C10B24D0027,pull_status,complete,partial
+changed,T4NG2,36C10B24D0027,recipient,"MANTECH ADVANCED SYSTEMS INTERNATIONAL, INC.",
+changed,T4NG2,36C10B24D0027,recipient_uei,JY2BDT2K58Z6,
+changed,T4NG2,36C10B24D0029,ordering_period_end,2033-10-30,
+changed,T4NG2,36C10B24D0029,ordering_period_start,2023-10-31,
+changed,T4NG2,36C10B24D0029,pull_status,complete,partial
+changed,T4NG2,36C10B24D0029,recipient,DELOITTE CONSULTING LLP,
+changed,T4NG2,36C10B24D0029,recipient_uei,CKV2L9GZKJK3,
+changed,T4NG2,36C10B24D0030,ordering_period_end,2033-10-30,
+changed,T4NG2,36C10B24D0030,ordering_period_start,2023-10-31,
+changed,T4NG2,36C10B24D0030,pull_status,complete,partial
+changed,T4NG2,36C10B24D0030,recipient,CLEAR VANTAGE POINT SOLUTIONS II LLC,
+changed,T4NG2,36C10B24D0030,recipient_uei,ULDXTLGF7H14,
+changed,T4NG2,36C10B24D0031,ordering_period_end,2033-10-30,
+changed,T4NG2,36C10B24D0031,ordering_period_start,2024-03-07,
+changed,T4NG2,36C10B24D0031,pull_status,complete,partial
+changed,T4NG2,36C10B24D0031,recipient,CGI FEDERAL INC.,
+changed,T4NG2,36C10B24D0031,recipient_uei,TRKEP1HEBNS5,
+changed,T4NG2,36C10B25D0012,ordering_period_end,2033-10-30,
+changed,T4NG2,36C10B25D0012,ordering_period_start,2025-05-19,
+changed,T4NG2,36C10B25D0012,pull_status,complete,partial
+changed,T4NG2,36C10B25D0012,recipient,"TAURIAN CONSULTING, LLC",
+changed,T4NG2,36C10B25D0012,recipient_uei,C3NWEVDNHTA5,
+changed,T4NG2,36C10B25D0013,ordering_period_end,2033-10-30,
+changed,T4NG2,36C10B25D0013,ordering_period_start,2025-05-19,
+changed,T4NG2,36C10B25D0013,pull_status,complete,partial
+changed,T4NG2,36C10B25D0013,recipient,"PEREGRINE DIGITAL SERVICES, LLC",
+changed,T4NG2,36C10B25D0013,recipient_uei,Y9HWG178WPA9,
+changed,T4NG2,36C10B25D0014,ordering_period_end,2033-10-30,
+changed,T4NG2,36C10B25D0014,ordering_period_start,2025-05-19,
+changed,T4NG2,36C10B25D0014,pull_status,complete,partial
+changed,T4NG2,36C10B25D0014,recipient,TECHNATOMY CORPORATION,
+changed,T4NG2,36C10B25D0014,recipient_uei,TXMENY1BVR37,
+changed,VACS,36C10D21D0007,ordering_period_end,2026-09-14,
+changed,VACS,36C10D21D0007,ordering_period_start,2021-09-15,
+changed,VACS,36C10D21D0007,pull_status,complete,partial
+changed,VACS,36C10D21D0007,recipient,"RIOS PARTNERS, LLC",
+changed,VACS,36C10D21D0007,recipient_uei,EP5NXCGQB6K6,
+changed,VACS,36C10D22D0025,ordering_period_end,2027-09-29,
+changed,VACS,36C10D22D0025,ordering_period_start,2022-09-30,
+changed,VACS,36C10D22D0025,pull_status,complete,partial
+changed,VACS,36C10D22D0025,recipient,ALL IN SOLUTIONS LLC,
+changed,VACS,36C10D22D0025,recipient_uei,JJLMBNFX4JH5,
+changed,VACS,36C10D22D0026,ordering_period_end,2027-09-29,
+changed,VACS,36C10D22D0026,ordering_period_start,2022-09-30,
+changed,VACS,36C10D22D0026,pull_status,complete,partial
+changed,VACS,36C10D22D0026,recipient,"BLUE WATER THINKING,LLC",
+changed,VACS,36C10D22D0026,recipient_uei,NKCBT3KN6EF3,
+changed,VACS,36C10D22D0027,ordering_period_end,2027-09-29,
+changed,VACS,36C10D22D0027,ordering_period_start,2022-09-30,
+changed,VACS,36C10D22D0027,pull_status,complete,partial
+changed,VACS,36C10D22D0027,recipient,SAG CORPORATION,
+changed,VACS,36C10D22D0027,recipient_uei,WEPCNMBW2RW4,
+changed,VACS,36C10D22D0028,ordering_period_end,2027-09-29,
+changed,VACS,36C10D22D0028,ordering_period_start,2022-09-30,
+changed,VACS,36C10D22D0028,pull_status,complete,partial
+changed,VACS,36C10D22D0028,recipient,"SPREZZATURA MANAGEMENT CONSULTING, LLC",
+changed,VACS,36C10D22D0028,recipient_uei,YQAFFMK4GGU1,
+changed,VECTOR,36C10X18D0008,pull_status,complete,partial
+changed,VECTOR,36C10X18D0011,pull_status,complete,partial
+changed,VECTOR,VA119A17D0081,pull_status,complete,partial
+changed,VECTOR,VA119A17D0084,pull_status,complete,partial
+changed,VECTOR,VA119A17D0088,pull_status,complete,partial
+changed,VECTOR,VA119A17D0090,pull_status,complete,partial
+changed,VECTOR,VA119A17D0093,pull_status,complete,partial
+changed,VECTOR,VA119A17D0094,pull_status,complete,partial
+changed,VECTOR,VA119A17D0097,pull_status,complete,partial
+changed,VECTOR,VA119A17D0099,pull_status,complete,partial
+changed,VECTOR,VA119A17D0100,pull_status,complete,partial
+changed,VECTOR,VA119A17D0101,pull_status,complete,partial
+changed,VECTOR,VA119A17D0102,pull_status,complete,partial
+changed,VECTOR,VA119A17D0104,pull_status,complete,partial
+changed,VECTOR,VA119A17D0105,pull_status,complete,partial
+changed,VECTOR,VA119A17D0110,pull_status,complete,partial
+changed,VECTOR,VA119A17D0111,pull_status,complete,partial
+changed,VECTOR,VA119A17D0112,pull_status,complete,partial
+changed,VECTOR,VA119A17D0116,pull_status,complete,partial
+changed,VECTOR,VA119A17D0117,pull_status,complete,partial
+changed,VECTOR,VA119A17D0118,pull_status,complete,partial
+changed,VECTOR,VA119A17D0120,pull_status,complete,partial
+changed,VECTOR,VA119A17D0121,pull_status,complete,partial
+changed,VECTOR,VA119A17D0123,pull_status,complete,partial
+changed,VECTOR,VA119A17D0124,pull_status,complete,partial
+changed,VECTOR,VA119A17D0127,pull_status,complete,partial
+changed,VECTOR,VA119A17D0128,pull_status,complete,partial
+changed,VECTOR,VA119A17D0129,pull_status,complete,partial
+changed,VECTOR,VA119A17D0131,pull_status,complete,partial
+changed,VECTOR,VA119A17D0132,pull_status,complete,partial
+changed,VECTOR,VA119A17D0133,pull_status,complete,partial
+changed,VECTOR,VA119A17D0134,pull_status,complete,partial
+changed,VECTOR,VA119A17D0135,pull_status,complete,partial
+changed,VECTOR,VA119A17D0136,pull_status,complete,partial
+changed,VECTOR,VA119A17D0137,pull_status,complete,partial
+changed,VECTOR,VA119A17D0139,pull_status,complete,partial
+changed,VECTOR,VA119A17D0141,pull_status,complete,partial
+changed,VECTOR,VA119A17D0142,pull_status,complete,partial
+changed,VECTOR,VA119A17D0143,pull_status,complete,partial
+changed,VECTOR,VA119A17D0144,pull_status,complete,partial
+changed,VECTOR,VA119A17D0145,pull_status,complete,partial
+changed,VECTOR,VA119A17D0146,ordering_period_end,2028-08-26,
+changed,VECTOR,VA119A17D0146,ordering_period_start,2017-09-29,
+changed,VECTOR,VA119A17D0146,pull_status,complete,partial
+changed,VECTOR,VA119A17D0146,recipient,"ADVANCED MANAGEMENT STRATEGIES GROUP, INC.",
+changed,VECTOR,VA119A17D0146,recipient_uei,D72GB943Q923,
+changed,VECTOR,VA119A17D0147,ordering_period_end,2027-09-27,
+changed,VECTOR,VA119A17D0147,ordering_period_start,2017-09-29,
+changed,VECTOR,VA119A17D0147,pull_status,complete,partial
+changed,VECTOR,VA119A17D0147,recipient,"OMNI CONSULTING SOLUTIONS, INC.",
+changed,VECTOR,VA119A17D0147,recipient_uei,Y4PCM34SMQV5,
+changed,VECTOR,VA119A17D0148,ordering_period_end,2027-09-28,
+changed,VECTOR,VA119A17D0148,ordering_period_start,2017-09-29,
+changed,VECTOR,VA119A17D0148,pull_status,complete,partial
+changed,VECTOR,VA119A17D0148,recipient,"METRICS, LLC",
+changed,VECTOR,VA119A17D0148,recipient_uei,F541XAYTKKN5,
+changed,VECTOR,VA119A17D0149,ordering_period_end,2023-08-26,
+changed,VECTOR,VA119A17D0149,ordering_period_start,2017-09-29,
+changed,VECTOR,VA119A17D0149,pull_status,complete,partial
+changed,VECTOR,VA119A17D0149,recipient,METRIS LLC,
+changed,VECTOR,VA119A17D0149,recipient_uei,Z2DYNRYCHZY9,
+changed,VECTOR,VA119A17D0150,ordering_period_end,2028-08-26,
+changed,VECTOR,VA119A17D0150,ordering_period_start,2017-09-29,
+changed,VECTOR,VA119A17D0150,pull_status,complete,partial
+changed,VECTOR,VA119A17D0150,recipient,ASSOCIATED VETERANS LLC - QUALITY SOLUTIONS.,
+changed,VECTOR,VA119A17D0150,recipient_uei,GC66FADM7NM7,
+changed,VECTOR,VA119A17D0151,ordering_period_end,2023-08-26,
+changed,VECTOR,VA119A17D0151,ordering_period_start,2017-09-29,
+changed,VECTOR,VA119A17D0151,pull_status,complete,partial
+changed,VECTOR,VA119A17D0151,recipient,ATP2 LLC,
+changed,VECTOR,VA119A17D0151,recipient_uei,LHV7MCXF51J8,
+changed,VECTOR,VA119A17D0152,ordering_period_end,2023-08-26,
+changed,VECTOR,VA119A17D0152,ordering_period_start,2017-09-29,
+changed,VECTOR,VA119A17D0152,pull_status,complete,partial
+changed,VECTOR,VA119A17D0152,recipient,AXIOM CORPORATION,
+changed,VECTOR,VA119A17D0152,recipient_uei,P9RUDLNB39W6,
+changed,VECTOR,VA119A17D0153,ordering_period_end,2027-09-28,
+changed,VECTOR,VA119A17D0153,ordering_period_start,2017-09-29,
+changed,VECTOR,VA119A17D0153,pull_status,complete,partial
+changed,VECTOR,VA119A17D0153,recipient,MAINSAIL GROUP LLC,
+changed,VECTOR,VA119A17D0153,recipient_uei,VHK6XTKE1567,
+changed,VECTOR,VA119A17D0154,ordering_period_end,2028-08-26,
+changed,VECTOR,VA119A17D0154,ordering_period_start,2017-09-29,
+changed,VECTOR,VA119A17D0154,pull_status,complete,partial
+changed,VECTOR,VA119A17D0154,recipient,"ATHENA TECHNOLOGY GROUP, INC.",
+changed,VECTOR,VA119A17D0154,recipient_uei,CV14DKAKFFJ9,
+changed,VECTOR,VA119A17D0156,ordering_period_end,2028-08-26,
+changed,VECTOR,VA119A17D0156,ordering_period_start,2017-09-29,
+changed,VECTOR,VA119A17D0156,pull_status,complete,partial
+changed,VECTOR,VA119A17D0156,recipient,"J&B HARTIGAN, INC.",
+changed,VECTOR,VA119A17D0156,recipient_uei,W2KTNKG5MVN4,
+changed,VECTOR,VA119A17D0157,ordering_period_end,2023-08-26,
+changed,VECTOR,VA119A17D0157,ordering_period_start,2017-09-29,
+changed,VECTOR,VA119A17D0157,pull_status,complete,partial
+changed,VECTOR,VA119A17D0157,recipient,BRENNSYS TECHNOLOGY LLC,
+changed,VECTOR,VA119A17D0157,recipient_uei,WPH4T2F5XXU7,
+changed,VECTOR,VA119A17D0158,ordering_period_end,2023-08-26,
+changed,VECTOR,VA119A17D0158,ordering_period_start,2017-09-29,
+changed,VECTOR,VA119A17D0158,pull_status,complete,partial
+changed,VECTOR,VA119A17D0158,recipient,BACIK GROUP LLC,
+changed,VECTOR,VA119A17D0158,recipient_uei,DN7UQLDB21F5,
+changed,VECTOR,VA119A17D0159,ordering_period_end,2027-09-28,
+changed,VECTOR,VA119A17D0159,ordering_period_start,2017-09-29,
+changed,VECTOR,VA119A17D0159,pull_status,complete,partial
+changed,VECTOR,VA119A17D0159,recipient,JJR SOLUTIONS LLC,
+changed,VECTOR,VA119A17D0159,recipient_uei,FTEMBMQ3SGR5,
+changed,VECTOR,VA119A17D0160,ordering_period_end,2023-08-26,
+changed,VECTOR,VA119A17D0160,ordering_period_start,2017-09-29,
+changed,VECTOR,VA119A17D0160,pull_status,complete,partial
+changed,VECTOR,VA119A17D0160,recipient,INTEPROS FEDERAL INCORPORATED,
+changed,VECTOR,VA119A17D0160,recipient_uei,WPD2U59BGNC9,
+changed,VECTOR,VA119A17D0161,ordering_period_end,2028-08-26,
+changed,VECTOR,VA119A17D0161,ordering_period_start,2017-09-29,
+changed,VECTOR,VA119A17D0161,pull_status,complete,partial
+changed,VECTOR,VA119A17D0161,recipient,"BDR SOLUTIONS, LLC",
+changed,VECTOR,VA119A17D0161,recipient_uei,JSFGNJZZLLA6,
+changed,VECTOR,VA119A17D0162,ordering_period_end,2017-11-24,
+changed,VECTOR,VA119A17D0162,ordering_period_start,2017-09-29,
+changed,VECTOR,VA119A17D0162,pull_status,complete,partial
+changed,VECTOR,VA119A17D0162,recipient,"GO ENERGISTICS, LLC",
+changed,VECTOR,VA119A17D0162,recipient_uei,R37RBYJR5AE7,
+changed,VECTOR,VA119A17D0163,ordering_period_end,2027-09-28,
+changed,VECTOR,VA119A17D0163,ordering_period_start,2017-09-29,
+changed,VECTOR,VA119A17D0163,pull_status,complete,partial
+changed,VECTOR,VA119A17D0163,recipient,DUTY FIRST CONSULTING LLC,
+changed,VECTOR,VA119A17D0163,recipient_uei,Q9LAZK8AELW8,
+changed,VECTOR,VA119A17D0164,ordering_period_end,2023-08-26,
+changed,VECTOR,VA119A17D0164,ordering_period_start,2017-10-27,
+changed,VECTOR,VA119A17D0164,pull_status,complete,partial
+changed,VECTOR,VA119A17D0164,recipient,"CREATIVE BUSINESS SOLUTIONS, INC.",
+changed,VECTOR,VA119A17D0164,recipient_uei,ES6RTUBDKBJ4,
+changed,VECTOR,VA119A17D0165,ordering_period_end,2028-08-26,
+changed,VECTOR,VA119A17D0165,ordering_period_start,2017-09-29,
+changed,VECTOR,VA119A17D0165,pull_status,complete,partial
+changed,VECTOR,VA119A17D0165,recipient,"COLEY & ASSOCIATES, INC",
+changed,VECTOR,VA119A17D0165,recipient_uei,MFXCSVWL48J7,
+changed,VECTOR,VA119A17D0166,ordering_period_end,2025-09-11,
+changed,VECTOR,VA119A17D0166,ordering_period_start,2017-09-29,
+changed,VECTOR,VA119A17D0166,pull_status,complete,partial
+changed,VECTOR,VA119A17D0166,recipient,COGENT SOLUTIONS INC.,
+changed,VECTOR,VA119A17D0166,recipient_uei,L4LHN6923621,
+changed,VECTOR,VA119A17D0167,ordering_period_end,2027-09-28,
+changed,VECTOR,VA119A17D0167,ordering_period_start,2017-09-29,
+changed,VECTOR,VA119A17D0167,pull_status,complete,partial
+changed,VECTOR,VA119A17D0167,recipient,CLAXTON LOGISTICS SERVICES LLC,
+changed,VECTOR,VA119A17D0167,recipient_uei,HNYKGMKW1L57,
+changed,VECTOR,VA119A17D0168,ordering_period_end,2028-08-26,
+changed,VECTOR,VA119A17D0168,ordering_period_start,2017-09-29,
+changed,VECTOR,VA119A17D0168,pull_status,complete,partial
+changed,VECTOR,VA119A17D0168,recipient,BLUEPATH LABS LLC,
+changed,VECTOR,VA119A17D0168,recipient_uei,N6MATAY6X1L3,
+changed,VECTOR,VA119A17D0169,ordering_period_end,2023-08-26,
+changed,VECTOR,VA119A17D0169,ordering_period_start,2017-09-29,
+changed,VECTOR,VA119A17D0169,pull_status,complete,partial
+changed,VECTOR,VA119A17D0169,recipient,"CAREER MANAGEMENT ASSOCIATES OF IOWA, LLC",
+changed,VECTOR,VA119A17D0169,recipient_uei,S7MMPLQMYNL9,
+changed,VECTOR,VA119A17D0170,ordering_period_end,2023-08-26,
+changed,VECTOR,VA119A17D0170,ordering_period_start,2017-09-29,
+changed,VECTOR,VA119A17D0170,pull_status,complete,partial
+changed,VECTOR,VA119A17D0170,recipient,OASYS INTERNATIONAL LLC,
+changed,VECTOR,VA119A17D0170,recipient_uei,FJX9CNNLEM21,
+changed,VECTOR,VA119A17D0171,ordering_period_end,2023-08-26,
+changed,VECTOR,VA119A17D0171,ordering_period_start,2017-10-26,
+changed,VECTOR,VA119A17D0171,pull_status,complete,partial
+changed,VECTOR,VA119A17D0171,recipient,"B 3 GROUP, LLC",
+changed,VECTOR,VA119A17D0171,recipient_uei,SVSAKVZJN1S7,
