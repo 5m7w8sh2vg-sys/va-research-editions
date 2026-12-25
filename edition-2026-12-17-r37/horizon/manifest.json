@@ -1,0 +1,51 @@
+{
+  "editions": [
+    {
+      "edition_id": "b1354c5e0a225b308843559a0bf1cc98106306a9ddfb01b8b857e0156383349a",
+      "file": "outlook-16868349866.json"
+    },
+    {
+      "edition_id": "c8caf14059a7c4de911a1a3dcd28ff757b518c9c1ee6764ce8709b43cb25fefe",
+      "file": "outlook-17148957929.json"
+    }
+  ],
+  "format": "horizon.market-manifest.v1",
+  "inputs": {
+    "awards": {
+      "artifact": 16812627458,
+      "created": "2026-12-14T21:36:49Z",
+      "file": "bd.zip",
+      "run": 49397427256,
+      "sha256": "6cc5c8acfd1b924f4077dac553d9034fda0618c8ce87b8dd48f2976f58bf504b",
+      "size_bytes": 52817569
+    },
+    "partners": {
+      "created": "2026-12-17T22:16:04Z",
+      "file": "partner-vocabulary.zip",
+      "run": 50170883370,
+      "sha256": "aa9f9cefe093f5a1773cb49c92e15b90d6d66a035369d844ef328b5357e3474f"
+    },
+    "repo_id": 1474452441,
+    "repository": "5m7w8sh2vg-sys/va-opportunity-crawler",
+    "sam": [
+      {
+        "artifact": 16868349866,
+        "created": "2026-12-15T10:50:50Z",
+        "file": "sam-16868349866.zip",
+        "run": 49522580689,
+        "sha256": "aa41e3845468719d030590f249d4db08af4391e4920bf4886b5ddbfd069df411",
+        "size_bytes": 516135686
+      },
+      {
+        "artifact": 17148957929,
+        "created": "2026-12-17T18:27:13Z",
+        "file": "sam-17148957929.zip",
+        "lookback_days": 14,
+        "posted_to": "2026-12-17",
+        "run": 50125967145,
+        "sha256": "4ff1adf34fc1b91cb0be9db4d584ec089093c2e8dc8c9ec0aceb270942351313",
+        "size_bytes": 419890143
+      }
+    ]
+  }
+}
