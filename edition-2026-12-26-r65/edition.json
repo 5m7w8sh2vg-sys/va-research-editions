@@ -1,0 +1,1439 @@
+{
+  "code_commit": "352edfd631f3957f4e31c0686a0cc7229739c9c8",
+  "created_at": "2026-12-26T21:37:53.999452Z",
+  "edition_id": "edition-2026-12-26-r65",
+  "excluded": [
+    {
+      "bytes": 465339,
+      "location": "https://github.com/5m7w8sh2vg-sys/va-opportunity-crawler/actions/runs/51987000012",
+      "path": "sam-17927466589.zip",
+      "source_id": "sam_archive"
+    },
+    {
+      "bytes": 63903,
+      "location": "https://github.com/5m7w8sh2vg-sys/va-opportunity-crawler/actions/runs/51824697562",
+      "path": "raw/A-action_date.zip",
+      "source_id": "va_prime"
+    },
+    {
+      "bytes": 282340,
+      "location": "https://github.com/5m7w8sh2vg-sys/va-opportunity-crawler/actions/runs/51824697562",
+      "path": "raw/A-last_modified_date.zip",
+      "source_id": "va_prime"
+    },
+    {
+      "bytes": 266456,
+      "location": "https://github.com/5m7w8sh2vg-sys/va-opportunity-crawler/actions/runs/51824697562",
+      "path": "raw/B-action_date.zip",
+      "source_id": "va_prime"
+    },
+    {
+      "bytes": 726354,
+      "location": "https://github.com/5m7w8sh2vg-sys/va-opportunity-crawler/actions/runs/51824697562",
+      "path": "raw/B-last_modified_date.zip",
+      "source_id": "va_prime"
+    },
+    {
+      "bytes": 390288,
+      "location": "https://github.com/5m7w8sh2vg-sys/va-opportunity-crawler/actions/runs/51824697562",
+      "path": "raw/C-action_date.zip",
+      "source_id": "va_prime"
+    },
+    {
+      "bytes": 1397354,
+      "location": "https://github.com/5m7w8sh2vg-sys/va-opportunity-crawler/actions/runs/51824697562",
+      "path": "raw/C-last_modified_date.zip",
+      "source_id": "va_prime"
+    },
+    {
+      "bytes": 94985,
+      "location": "https://github.com/5m7w8sh2vg-sys/va-opportunity-crawler/actions/runs/51824697562",
+      "path": "raw/D-action_date.zip",
+      "source_id": "va_prime"
+    },
+    {
+      "bytes": 285745,
+      "location": "https://github.com/5m7w8sh2vg-sys/va-opportunity-crawler/actions/runs/51824697562",
+      "path": "raw/D-last_modified_date.zip",
+      "source_id": "va_prime"
+    },
+    {
+      "bytes": 22993400,
+      "location": "https://github.com/5m7w8sh2vg-sys/va-opportunity-crawler/actions/runs/51824697562",
+      "path": "va-prime-transactions.csv",
+      "source_id": "va_prime"
+    },
+    {
+      "bytes": 84291391,
+      "location": "https://github.com/5m7w8sh2vg-sys/va-opportunity-crawler/actions/runs/51212234024",
+      "path": "Public_BD_2026-12-23.xlsx",
+      "source_id": "bd_workbook"
+    },
+    {
+      "bytes": 14845582,
+      "location": "https://github.com/5m7w8sh2vg-sys/va-opportunity-crawler/actions/runs/52012254092",
+      "path": "worksite-pricing.zip",
+      "source_id": "composite_refresh"
+    }
+  ],
+  "files": [
+    {
+      "bytes": 58635,
+      "format": "md",
+      "grain": "current_snapshot",
+      "key_fields": [],
+      "path": "DICTIONARY.md",
+      "rows": null,
+      "sha256": "46897f7dd3c0a2d98c80a1f6a9527e53babe43e4fdeac0beb26e8c93041a6ffa",
+      "source_id": "edition"
+    },
+    {
+      "bytes": 11039,
+      "format": "md",
+      "grain": "current_snapshot",
+      "key_fields": [],
+      "path": "SUMMARY.md",
+      "rows": null,
+      "sha256": "de72c5b626f3f15f066568e34a56e89c8eec750923ce06f52d2d3b9dc3f491e3",
+      "source_id": "edition"
+    },
+    {
+      "bytes": 41,
+      "format": "csv",
+      "grain": "delta",
+      "key_fields": [],
+      "path": "changes/award-actions.changes.csv",
+      "rows": 0,
+      "sha256": "dea04a9f6726b2d5c9f1e16e703a645ae6e9af7b0a6b5c9426dc6b8e8f2e0df1",
+      "source_id": "edition"
+    },
+    {
+      "bytes": 47,
+      "format": "csv",
+      "grain": "delta",
+      "key_fields": [],
+      "path": "changes/award-relationships.changes.csv",
+      "rows": 0,
+      "sha256": "7909d550d5ff84d0fe1ff0e7a756ea18d056b3dc53b570d046ebaa87474016db",
+      "source_id": "edition"
+    },
+    {
+      "bytes": 43,
+      "format": "csv",
+      "grain": "delta",
+      "key_fields": [],
+      "path": "changes/award-snapshots.changes.csv",
+      "rows": 0,
+      "sha256": "0660c558e3586f49006df7b8159539d8b5c85b546d9ac9087a2fafa1b3f61e9e",
+      "source_id": "edition"
+    },
+    {
+      "bytes": 288671,
+      "format": "csv",
+      "grain": "delta",
+      "key_fields": [],
+      "path": "changes/baselines.changes.csv",
+      "rows": 722,
+      "sha256": "0b95008ab52d316c9312cb97b2d98f6332ba50647786501e38a8624b7215091e",
+      "source_id": "edition"
+    },
+    {
+      "bytes": 1585,
+      "format": "csv",
+      "grain": "delta",
+      "key_fields": [],
+      "path": "changes/bwt_action_changes.changes.csv",
+      "rows": 3,
+      "sha256": "f792ef09ef7867c02465fb6444ece8a8daa68ef40d3e955b188c3175ec1e1a85",
+      "source_id": "edition"
+    },
+    {
+      "bytes": 86,
+      "format": "csv",
+      "grain": "delta",
+      "key_fields": [],
+      "path": "changes/county-health.changes.csv",
+      "rows": 0,
+      "sha256": "d1b49211eb5149f4d78797c52ac66cee0bfaebecb418acaa1f5f34daa5c04eb6",
+      "source_id": "edition"
+    },
+    {
+      "bytes": 43,
+      "format": "csv",
+      "grain": "delta",
+      "key_fields": [],
+      "path": "changes/county_wage_crosswalk.changes.csv",
+      "rows": 0,
+      "sha256": "36ec9614518feef71773d3dbda503a75d9884226131812c9ff92fcd4c0f5bec1",
+      "source_id": "edition"
+    },
+    {
+      "bytes": 59,
+      "format": "csv",
+      "grain": "delta",
+      "key_fields": [],
+      "path": "changes/ecec.changes.csv",
+      "rows": 0,
+      "sha256": "84e0e36aa7b4fc6d8f095689b66e876b763f892f754814ebeb4c95f024664aa0",
+      "source_id": "edition"
+    },
+    {
+      "bytes": 45,
+      "format": "csv",
+      "grain": "delta",
+      "key_fields": [],
+      "path": "changes/eci.changes.csv",
+      "rows": 0,
+      "sha256": "6aae08da520f39ef8f7e7abe640d18e490728cb4456676df6368cd2d3f2159cf",
+      "source_id": "edition"
+    },
+    {
+      "bytes": 40,
+      "format": "csv",
+      "grain": "delta",
+      "key_fields": [],
+      "path": "changes/event-evidence.changes.csv",
+      "rows": 0,
+      "sha256": "4a4aa3040cb4777d8d2662d5924b8396e4c6a11c556ff95283cfe63d41cffb28",
+      "source_id": "edition"
+    },
+    {
+      "bytes": 40,
+      "format": "csv",
+      "grain": "delta",
+      "key_fields": [],
+      "path": "changes/events.changes.csv",
+      "rows": 0,
+      "sha256": "4a4aa3040cb4777d8d2662d5924b8396e4c6a11c556ff95283cfe63d41cffb28",
+      "source_id": "edition"
+    },
+    {
+      "bytes": 43,
+      "format": "csv",
+      "grain": "delta",
+      "key_fields": [],
+      "path": "changes/government-forecast.changes.csv",
+      "rows": 0,
+      "sha256": "48244d297a6da8ab28a5d74bda1ef48a24a2177974e3c6a936f64178470a4548",
+      "source_id": "edition"
+    },
+    {
+      "bytes": 51,
+      "format": "csv",
+      "grain": "delta",
+      "key_fields": [],
+      "path": "changes/historical-vintages.changes.csv",
+      "rows": 0,
+      "sha256": "7a33609e46c4b61a431156b7356251b9bf47b60027fb24d0175d20be0d95306b",
+      "source_id": "edition"
+    },
+    {
+      "bytes": 54,
+      "format": "csv",
+      "grain": "delta",
+      "key_fields": [],
+      "path": "changes/market_action_changes.changes.csv",
+      "rows": 0,
+      "sha256": "59a720af240dcfac72edbac020aab4f64549011aee652424931ea8e2263e0f20",
+      "source_id": "edition"
+    },
+    {
+      "bytes": 35,
+      "format": "csv",
+      "grain": "delta",
+      "key_fields": [],
+      "path": "changes/national_workforce.changes.csv",
+      "rows": 0,
+      "sha256": "c4ccc4693316e56d0a959c370d5b675d646efaba167b2139d6be3156b52b5012",
+      "source_id": "edition"
+    },
+    {
+      "bytes": 66,
+      "format": "csv",
+      "grain": "delta",
+      "key_fields": [],
+      "path": "changes/notice_award_links.changes.csv",
+      "rows": 0,
+      "sha256": "62955e64e645c49d64c5f4de8a49e4585ee76ed5d414f19c4bdc203103b66246",
+      "source_id": "edition"
+    },
+    {
+      "bytes": 56,
+      "format": "csv",
+      "grain": "delta",
+      "key_fields": [],
+      "path": "changes/qcew.changes.csv",
+      "rows": 0,
+      "sha256": "cd007b0dac35904024386c1677b96f5f57e39eb90d86a89e9dcde5f9da40f92f",
+      "source_id": "edition"
+    },
+    {
+      "bytes": 41,
+      "format": "csv",
+      "grain": "delta",
+      "key_fields": [],
+      "path": "changes/recipient_awards.changes.csv",
+      "rows": 0,
+      "sha256": "2030816b30b3176279f3f47d85e528738b84280894c3028c266b6b611b1d0577",
+      "source_id": "edition"
+    },
+    {
+      "bytes": 56,
+      "format": "csv",
+      "grain": "delta",
+      "key_fields": [],
+      "path": "changes/recipient_subawards.changes.csv",
+      "rows": 0,
+      "sha256": "b5d1d15b3962c1e9bda762e551bd991fbe743bafe2e620605a6dfdf291836e42",
+      "source_id": "edition"
+    },
+    {
+      "bytes": 66,
+      "format": "csv",
+      "grain": "delta",
+      "key_fields": [],
+      "path": "changes/requirement-documents.changes.csv",
+      "rows": 0,
+      "sha256": "56cc28e3188aa61a02f91b04b780788899b6b612d2cbce3bc3e4dcfebc9bca83",
+      "source_id": "edition"
+    },
+    {
+      "bytes": 34,
+      "format": "csv",
+      "grain": "delta",
+      "key_fields": [],
+      "path": "changes/requirement-proposals.changes.csv",
+      "rows": 0,
+      "sha256": "9c7d913ce57ab0c69ce4c4bdf8a037dc0ee6dfad3c11f36c39f07da1a6b78d2a",
+      "source_id": "edition"
+    },
+    {
+      "bytes": 55,
+      "format": "csv",
+      "grain": "delta",
+      "key_fields": [],
+      "path": "changes/sam-attachments.changes.csv",
+      "rows": 0,
+      "sha256": "22596fe3f61c659af7c2535571b7370758c975d55de3883666a886df39ea6578",
+      "source_id": "edition"
+    },
+    {
+      "bytes": 6488,
+      "format": "csv",
+      "grain": "delta",
+      "key_fields": [],
+      "path": "changes/sam-notices.changes.csv",
+      "rows": 24,
+      "sha256": "504f2000184f49d2a5e4b2a099b0a9845bd5135172e5afd509d937ab7531f832",
+      "source_id": "edition"
+    },
+    {
+      "bytes": 53,
+      "format": "csv",
+      "grain": "delta",
+      "key_fields": [],
+      "path": "changes/sam-revisions.changes.csv",
+      "rows": 0,
+      "sha256": "d945e4a938334a27af6d14f9e21674df76d9cf4944628a43ae5cdc0a1ce34430",
+      "source_id": "edition"
+    },
+    {
+      "bytes": 47,
+      "format": "csv",
+      "grain": "delta",
+      "key_fields": [],
+      "path": "changes/staffing-market.changes.csv",
+      "rows": 0,
+      "sha256": "618f98cd1e7eeb91e478106457efe5f32dcf34c51058e1593de7b89e418a7681",
+      "source_id": "edition"
+    },
+    {
+      "bytes": 1585,
+      "format": "csv",
+      "grain": "delta",
+      "key_fields": [],
+      "path": "changes/vehicle_action_changes.changes.csv",
+      "rows": 3,
+      "sha256": "f792ef09ef7867c02465fb6444ece8a8daa68ef40d3e955b188c3175ec1e1a85",
+      "source_id": "edition"
+    },
+    {
+      "bytes": 6431,
+      "format": "csv",
+      "grain": "delta",
+      "key_fields": [],
+      "path": "changes/vehicle_actions.changes.csv",
+      "rows": 20,
+      "sha256": "1cf6cc644f2eefb35117906fbdce0c9f3b5f3046639f1fb581872c3451694c0a",
+      "source_id": "usaspending_watch"
+    },
+    {
+      "bytes": 12443,
+      "format": "csv",
+      "grain": "delta",
+      "key_fields": [],
+      "path": "changes/vehicle_award_changes.changes.csv",
+      "rows": 90,
+      "sha256": "d44e0766c1f3a0c98f20f51cbbceb67d88d32cda357122058fe175a86524de60",
+      "source_id": "edition"
+    },
+    {
+      "bytes": 123416,
+      "format": "csv",
+      "grain": "delta",
+      "key_fields": [],
+      "path": "changes/vehicle_awards.changes.csv",
+      "rows": 1255,
+      "sha256": "b1ff1679b43c360a8e8530a4b887b93b5e3ef50caa5eec11cc19e74689b7da90",
+      "source_id": "edition"
+    },
+    {
+      "bytes": 714,
+      "format": "csv",
+      "grain": "delta",
+      "key_fields": [],
+      "path": "changes/vehicle_market_rollup.changes.csv",
+      "rows": 8,
+      "sha256": "613cf04f5c5339ca064e4052f25289ac630124429a20d116bcdacd1f5f045aed",
+      "source_id": "edition"
+    },
+    {
+      "bytes": 431,
+      "format": "csv",
+      "grain": "delta",
+      "key_fields": [],
+      "path": "changes/vehicle_parents.changes.csv",
+      "rows": 2,
+      "sha256": "1266d610fdeed2f0c7ab03fc525a0813c797b83999dacd9b841b424eb4bb0193",
+      "source_id": "usaspending_watch"
+    },
+    {
+      "bytes": 36,
+      "format": "csv",
+      "grain": "delta",
+      "key_fields": [],
+      "path": "changes/vocabulary-coverage_patterns.changes.csv",
+      "rows": 0,
+      "sha256": "a19f7e27f4a48b41ffd64e74405b27c388226afd029f3c5d97217e1834494745",
+      "source_id": "edition"
+    },
+    {
+      "bytes": 42,
+      "format": "csv",
+      "grain": "delta",
+      "key_fields": [],
+      "path": "changes/vocabulary-geography.changes.csv",
+      "rows": 0,
+      "sha256": "afface2a15b4a0deeda75466f34065bf7b4631c228cd2ad81fc195d078a0df59",
+      "source_id": "edition"
+    },
+    {
+      "bytes": 3913,
+      "format": "csv",
+      "grain": "delta",
+      "key_fields": [],
+      "path": "changes/vocabulary-labor_categories.changes.csv",
+      "rows": 4,
+      "sha256": "88f2d5742bc30fed78e0bc6fc1bebbd2dd6628f02560a86c4b0f4f987b647b9a",
+      "source_id": "edition"
+    },
+    {
+      "bytes": 36,
+      "format": "csv",
+      "grain": "delta",
+      "key_fields": [],
+      "path": "changes/vocabulary-occupations.changes.csv",
+      "rows": 0,
+      "sha256": "a19f7e27f4a48b41ffd64e74405b27c388226afd029f3c5d97217e1834494745",
+      "source_id": "edition"
+    },
+    {
+      "bytes": 36,
+      "format": "csv",
+      "grain": "delta",
+      "key_fields": [],
+      "path": "changes/vocabulary-specialties.changes.csv",
+      "rows": 0,
+      "sha256": "a19f7e27f4a48b41ffd64e74405b27c388226afd029f3c5d97217e1834494745",
+      "source_id": "edition"
+    },
+    {
+      "bytes": 69,
+      "format": "csv",
+      "grain": "delta",
+      "key_fields": [],
+      "path": "changes/wage-determination.changes.csv",
+      "rows": 0,
+      "sha256": "79e562914782b5901f999915bb7a242ddd02da091c9cc3c18061bd2988de94a5",
+      "source_id": "edition"
+    },
+    {
+      "bytes": 64,
+      "format": "csv",
+      "grain": "delta",
+      "key_fields": [],
+      "path": "changes/workforce.changes.csv",
+      "rows": 0,
+      "sha256": "0b908b39d22a82d24a8ec4b1ed0e69a434f0b81ed555ad35690ed4c005ed4541",
+      "source_id": "edition"
+    },
+    {
+      "bytes": 1559,
+      "format": "json",
+      "grain": "current_snapshot",
+      "key_fields": [],
+      "path": "horizon/manifest.json",
+      "rows": null,
+      "sha256": "f6e602633aeba71b03fcfa0584eaf3825ded44f35faf9208c70646dd82f0c133",
+      "source_id": "composite_refresh"
+    },
+    {
+      "bytes": 44503,
+      "format": "json",
+      "grain": "current_snapshot",
+      "key_fields": [],
+      "path": "horizon/outlook-17867931740.json",
+      "rows": null,
+      "sha256": "5397f0b31c53bc1dd14483230bc742be11d26e6bdbfad4c805ea231fc478ba1a",
+      "source_id": "composite_refresh"
+    },
+    {
+      "bytes": 44259,
+      "format": "json",
+      "grain": "current_snapshot",
+      "key_fields": [],
+      "path": "horizon/outlook-17927466589.json",
+      "rows": null,
+      "sha256": "8c4e20a9a5ca7518752f102aa3c51bd9aefdf8b14b3dd7844baa9d75e399f45c",
+      "source_id": "composite_refresh"
+    },
+    {
+      "bytes": 280001,
+      "format": "json",
+      "grain": "current_snapshot",
+      "key_fields": [],
+      "path": "hub-inputs/awards/award-actions-manifest.json",
+      "rows": null,
+      "sha256": "043c725c72283c50b2c7d1fc478b2c22a9f9959adf60c138ea7932718810cbb8",
+      "source_id": "bd_workbook"
+    },
+    {
+      "bytes": 10276864,
+      "format": "json",
+      "grain": "cumulative",
+      "key_fields": [
+        "action_id"
+      ],
+      "path": "hub-inputs/awards/award-actions.json",
+      "rows": 2174,
+      "sha256": "93a921b50ac44c6a08214160e10f8212b1c45a6a8c2c0c5a80ef4842ead92e39",
+      "source_id": "bd_workbook"
+    },
+    {
+      "bytes": 1032296,
+      "format": "json",
+      "grain": "current_snapshot",
+      "key_fields": [
+        "relationship_id"
+      ],
+      "path": "hub-inputs/awards/award-relationships.json",
+      "rows": 331,
+      "sha256": "fe022d751d5fbfbddddad59e151b2f5c7dc30a66193f896756955e59aad3fa27",
+      "source_id": "bd_workbook"
+    },
+    {
+      "bytes": 277365,
+      "format": "json",
+      "grain": "current_snapshot",
+      "key_fields": [],
+      "path": "hub-inputs/awards/manifest.json",
+      "rows": null,
+      "sha256": "cc8d20fabfed401a5810277470c6deae101ddd4783380779b937b692d1ba6b97",
+      "source_id": "bd_workbook"
+    },
+    {
+      "bytes": 610,
+      "format": "json",
+      "grain": "current_snapshot",
+      "key_fields": [
+        "edition_id"
+      ],
+      "path": "hub-inputs/companions/delivery.json",
+      "rows": 1,
+      "sha256": "68f68ce2c057d13f03aa0a7358a28891a55368fec327bb0a268e4e42747a89d1",
+      "source_id": "composite_refresh"
+    },
+    {
+      "bytes": 1862,
+      "format": "json",
+      "grain": "current_snapshot",
+      "key_fields": [],
+      "path": "hub-inputs/delivery.json",
+      "rows": null,
+      "sha256": "4b227644f1bff0b127d3f26340693fa78d49bb0feb3921acdbb8a0f31dcfb867",
+      "source_id": "composite_refresh"
+    },
+    {
+      "bytes": 84,
+      "format": "sha256sums",
+      "grain": "run_window",
+      "key_fields": [],
+      "path": "hub-inputs/requirements/SHA256SUMS",
+      "rows": null,
+      "sha256": "935bb6ba8f82512ca1d23d5e35a2c052027b721cba6bcd9259c8acf0b777e537",
+      "source_id": "requirements"
+    },
+    {
+      "bytes": 1474962,
+      "format": "json",
+      "grain": "run_window",
+      "key_fields": [],
+      "path": "hub-inputs/requirements/requirements.json",
+      "rows": 3429,
+      "sha256": "b9b7fe648a72d259faa6626ce9290df68087d2f42cf71ef1fc20a7e654746f18",
+      "source_id": "requirements"
+    },
+    {
+      "bytes": 247,
+      "format": "sha256sums",
+      "grain": "run_window",
+      "key_fields": [],
+      "path": "hub-inputs/sam/0/Meridian-SAM-v1-2026-12-25-1474452441-17867931740/SHA256SUMS",
+      "rows": null,
+      "sha256": "ee0abb4f409a6a3911ff2bad0ecd576c5b0a1ac939f8eaa230554d3a59e0817e",
+      "source_id": "sam_v1"
+    },
+    {
+      "bytes": 1350,
+      "format": "json",
+      "grain": "run_window",
+      "key_fields": [],
+      "path": "hub-inputs/sam/0/Meridian-SAM-v1-2026-12-25-1474452441-17867931740/manifest.json",
+      "rows": null,
+      "sha256": "9e4e2cc7cd66aa1813b5f67ca1c2574296c893af2409e467f7a7d5382a5da5a9",
+      "source_id": "sam_v1"
+    },
+    {
+      "bytes": 907,
+      "format": "json",
+      "grain": "run_window",
+      "key_fields": [],
+      "path": "hub-inputs/sam/0/Meridian-SAM-v1-2026-12-25-1474452441-17867931740/reconciliation.json",
+      "rows": null,
+      "sha256": "041d89f8df5a33fce62ab4a3efbe589e2c75d3f1e6ff7836e35b8047ef36eaee",
+      "source_id": "sam_v1"
+    },
+    {
+      "bytes": 2438625,
+      "format": "ndjson",
+      "grain": "run_window",
+      "key_fields": [],
+      "path": "hub-inputs/sam/0/Meridian-SAM-v1-2026-12-25-1474452441-17867931740/records.ndjson",
+      "rows": 2599,
+      "sha256": "ad9a21c7664ad123b2e9eafab5230967ad35391634447fc14013beafcdb1d1f6",
+      "source_id": "sam_v1"
+    },
+    {
+      "bytes": 247,
+      "format": "sha256sums",
+      "grain": "run_window",
+      "key_fields": [],
+      "path": "hub-inputs/sam/1/Meridian-SAM-v1-2026-12-26-1474452441-17927466589/SHA256SUMS",
+      "rows": null,
+      "sha256": "3f0e8402a373ab1daa01c29c80da58c3e74f5149d88bad9d4eaf9cb9863434ee",
+      "source_id": "sam_v1"
+    },
+    {
+      "bytes": 1350,
+      "format": "json",
+      "grain": "run_window",
+      "key_fields": [],
+      "path": "hub-inputs/sam/1/Meridian-SAM-v1-2026-12-26-1474452441-17927466589/manifest.json",
+      "rows": null,
+      "sha256": "0bbf4aa5862a8660e25d44106d8ab275f94b0606e4e02efbcb48964942361d87",
+      "source_id": "sam_v1"
+    },
+    {
+      "bytes": 907,
+      "format": "json",
+      "grain": "run_window",
+      "key_fields": [],
+      "path": "hub-inputs/sam/1/Meridian-SAM-v1-2026-12-26-1474452441-17927466589/reconciliation.json",
+      "rows": null,
+      "sha256": "4c30f798a5558d7dc810e2381e7c99e0fae5091242c7febab12e148264a97730",
+      "source_id": "sam_v1"
+    },
+    {
+      "bytes": 2408728,
+      "format": "ndjson",
+      "grain": "run_window",
+      "key_fields": [],
+      "path": "hub-inputs/sam/1/Meridian-SAM-v1-2026-12-26-1474452441-17927466589/records.ndjson",
+      "rows": 2576,
+      "sha256": "59f1bbc347879755ca596b0ac4ced79a07d1a4f63c620627335e6b3127a72d1d",
+      "source_id": "sam_v1"
+    },
+    {
+      "bytes": 331,
+      "format": "sha256sums",
+      "grain": "current_snapshot",
+      "key_fields": [],
+      "path": "hub-inputs/sam-changes/SHA256SUMS",
+      "rows": null,
+      "sha256": "56fa7bc605b9502763eae8be2d16e7d3d11071a7f1c93eb1908ae37f465b5946",
+      "source_id": "sam_v1"
+    },
+    {
+      "bytes": 2002012,
+      "format": "ndjson",
+      "grain": "run_window",
+      "key_fields": [
+        "notice_id"
+      ],
+      "path": "hub-inputs/sam-changes/baselines.ndjson",
+      "rows": 2431,
+      "sha256": "73c9b7769590ad136f54fa745de6726d645094e684042db441ffc05573b3ba86",
+      "source_id": "sam_v1"
+    },
+    {
+      "bytes": 0,
+      "format": "ndjson",
+      "grain": "delta",
+      "key_fields": [
+        "event_id"
+      ],
+      "path": "hub-inputs/sam-changes/event-evidence.ndjson",
+      "rows": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_id": "sam_v1"
+    },
+    {
+      "bytes": 0,
+      "format": "ndjson",
+      "grain": "delta",
+      "key_fields": [
+        "event_id"
+      ],
+      "path": "hub-inputs/sam-changes/events.ndjson",
+      "rows": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_id": "sam_v1"
+    },
+    {
+      "bytes": 3488,
+      "format": "json",
+      "grain": "current_snapshot",
+      "key_fields": [],
+      "path": "hub-inputs/sam-changes/manifest.json",
+      "rows": null,
+      "sha256": "3369aa418262f1f2c085ab6aed09e12516ea1fc3169e4535876a134a672c003e",
+      "source_id": "sam_v1"
+    },
+    {
+      "bytes": 1649668,
+      "format": "ndjson",
+      "grain": "cumulative",
+      "key_fields": [
+        "notice_id"
+      ],
+      "path": "hub-inputs/sam-details/notices.ndjson",
+      "rows": 2431,
+      "sha256": "f41a5e84f2130bc33edc1da9c3c0e1c9000a56b65e14c26cd91d21e09317245c",
+      "source_id": "sam_v1"
+    },
+    {
+      "bytes": 57954,
+      "format": "csv",
+      "grain": "current_snapshot",
+      "key_fields": [],
+      "path": "market/ceilings.csv",
+      "rows": 200,
+      "sha256": "31310f0faac846cfeb9ed5ce872572a2cd0cb723c4f57d7192f0fea901f26b1e",
+      "source_id": "enterprise"
+    },
+    {
+      "bytes": 876159,
+      "format": "csv",
+      "grain": "current_snapshot",
+      "key_fields": [
+        "release",
+        "county_fips",
+        "file",
+        "source_field",
+        "observation_year"
+      ],
+      "path": "market/county-health.csv",
+      "rows": 3850,
+      "sha256": "cd68c93a3c97c69768871a97d2ff3bdd03c54040c11e30a7f97661e1049b0065",
+      "source_id": "enterprise"
+    },
+    {
+      "bytes": 431209,
+      "format": "csv",
+      "grain": "current_snapshot",
+      "key_fields": [
+        "county_fips"
+      ],
+      "path": "market/county_wage_crosswalk.csv",
+      "rows": 3222,
+      "sha256": "a5a805042272300ca64e76e361240942ac656936426bc0d819241ca7036ec69b",
+      "source_id": "bd_workbook"
+    },
+    {
+      "bytes": 514,
+      "format": "csv",
+      "grain": "current_snapshot",
+      "key_fields": [
+        "period",
+        "population",
+        "component"
+      ],
+      "path": "market/ecec.csv",
+      "rows": 3,
+      "sha256": "1f5fcc8bb6260f3dda1bdd462002794758c321f4fa70068cc458e367dccbc14f",
+      "source_id": "enterprise"
+    },
+    {
+      "bytes": 3293,
+      "format": "csv",
+      "grain": "current_snapshot",
+      "key_fields": [
+        "series",
+        "period"
+      ],
+      "path": "market/eci.csv",
+      "rows": 22,
+      "sha256": "4aa8c72975bab7e8304fa57e55997c61c7641be6449f1bb8f7d31bce8fc49c3f",
+      "source_id": "enterprise"
+    },
+    {
+      "bytes": 733940,
+      "format": "csv",
+      "grain": "current_snapshot",
+      "key_fields": [],
+      "path": "market/government-forecast-changes.csv",
+      "rows": 720,
+      "sha256": "d8ad598e24ebc8e67413172b57229e311fe8ffbc29b0299558d2246c4a7639db",
+      "source_id": "enterprise"
+    },
+    {
+      "bytes": 769594,
+      "format": "csv",
+      "grain": "current_snapshot",
+      "key_fields": [
+        "forecast_id"
+      ],
+      "path": "market/government-forecast.csv",
+      "rows": 869,
+      "sha256": "98f338a3155dbe8790bb0b4c0f65432fb2d8b71a0234222bbd81efd58c2a16be",
+      "source_id": "enterprise"
+    },
+    {
+      "bytes": 4130,
+      "format": "csv",
+      "grain": "current_snapshot",
+      "key_fields": [
+        "series",
+        "as_of",
+        "period"
+      ],
+      "path": "market/historical-vintages.csv",
+      "rows": 22,
+      "sha256": "f95268e865ece581f85256f1c31468fc564c772c73152bc5cfd82dbf565b5915",
+      "source_id": "enterprise"
+    },
+    {
+      "bytes": 3376,
+      "format": "csv",
+      "grain": "current_snapshot",
+      "key_fields": [
+        "soc"
+      ],
+      "path": "market/national_workforce.csv",
+      "rows": 20,
+      "sha256": "de4cf83ad563d0f5ea912332f4c63b5c4f9c7f25d687969c86b78b9b0211bd2f",
+      "source_id": "public_market"
+    },
+    {
+      "bytes": 977,
+      "format": "csv",
+      "grain": "current_snapshot",
+      "key_fields": [
+        "period",
+        "county_fips",
+        "naics"
+      ],
+      "path": "market/qcew.csv",
+      "rows": 6,
+      "sha256": "4618d1f63ee33a3efd36bac0be1ccf93c3caafb28ad1a8f0d9202b78aca48c14",
+      "source_id": "enterprise"
+    },
+    {
+      "bytes": 1623,
+      "format": "csv",
+      "grain": "current_snapshot",
+      "key_fields": [
+        "facility_id",
+        "soc"
+      ],
+      "path": "market/staffing-market.csv",
+      "rows": 4,
+      "sha256": "50fe86c85530824837496de5821352450b594979456950165f975d28d2ebd12f",
+      "source_id": "staffing"
+    },
+    {
+      "bytes": 2597,
+      "format": "json",
+      "grain": "current_snapshot",
+      "key_fields": [],
+      "path": "market/status.json",
+      "rows": null,
+      "sha256": "e56debba0eef75754439b8eb4772ca01a216e0214a90dbe271c6fbcf0f2ad0f7",
+      "source_id": "enterprise"
+    },
+    {
+      "bytes": 194805,
+      "format": "csv",
+      "grain": "current_snapshot",
+      "key_fields": [
+        "determination",
+        "revision",
+        "classification"
+      ],
+      "path": "market/wage-determination.csv",
+      "rows": 1038,
+      "sha256": "541e7d96260f72f80e3afcf0baf801450c3d79482e72b2469fff30624095af0c",
+      "source_id": "enterprise"
+    },
+    {
+      "bytes": 3126,
+      "format": "csv",
+      "grain": "current_snapshot",
+      "key_fields": [
+        "period",
+        "agency",
+        "occupation",
+        "measure"
+      ],
+      "path": "market/workforce.csv",
+      "rows": 27,
+      "sha256": "da35b5e982f26fac2b5975c5339a33b20c8e6f8f475ea869a8e5a3ff884da408",
+      "source_id": "enterprise"
+    },
+    {
+      "bytes": 90,
+      "format": "sha256sums",
+      "grain": "current_snapshot",
+      "key_fields": [],
+      "path": "partner-vocabulary/SHA256SUMS",
+      "rows": null,
+      "sha256": "93801128c9f4c033d7496618d0093dedfb81cd7b161a03e819e7f4f80efd2cd7",
+      "source_id": "composite_refresh"
+    },
+    {
+      "bytes": 620829,
+      "format": "json",
+      "grain": "current_snapshot",
+      "key_fields": [],
+      "path": "partner-vocabulary/partner-vocabulary.json",
+      "rows": 4671,
+      "sha256": "3f1b7c84dcac5b77a8e1c88fb9c817e0e7085e504105d8fcf26c67b613b3f5f6",
+      "source_id": "composite_refresh"
+    },
+    {
+      "bytes": 2130,
+      "format": "csv",
+      "grain": "delta",
+      "key_fields": [
+        "source_transaction_key"
+      ],
+      "path": "watch/bwt_action_changes.csv",
+      "rows": 3,
+      "sha256": "1de32142c566ece39a3d17c2346af7e48bf720d79e1c13bedb27265551d4c779",
+      "source_id": "usaspending_watch"
+    },
+    {
+      "bytes": 239811,
+      "format": "json",
+      "grain": "current_snapshot",
+      "key_fields": [],
+      "path": "watch/manifest.json",
+      "rows": null,
+      "sha256": "6b6eaa3bc7afae00ffc62143fc17064d073ef8c447be212d0e2f2b09e251688a",
+      "source_id": "usaspending_watch"
+    },
+    {
+      "bytes": 286,
+      "format": "csv",
+      "grain": "delta",
+      "key_fields": [
+        "source_transaction_key"
+      ],
+      "path": "watch/market_action_changes.csv",
+      "rows": 0,
+      "sha256": "20c0e36b9d9522dadbdda97abc77f6aa166f31d0d9817a55963d45372cb3cb35",
+      "source_id": "usaspending_watch"
+    },
+    {
+      "bytes": 112855,
+      "format": "csv",
+      "grain": "current_snapshot",
+      "key_fields": [
+        "notice_id",
+        "federal_award_key",
+        "status"
+      ],
+      "path": "watch/notice_award_links.csv",
+      "rows": 428,
+      "sha256": "9b0c08d7efe64234a3a46dac7ced2ac6eeec3a9e3e5ba201097919a7b0eb6de5",
+      "source_id": "bd_workbook"
+    },
+    {
+      "bytes": 32735,
+      "format": "csv",
+      "grain": "current_snapshot",
+      "key_fields": [
+        "award_key"
+      ],
+      "path": "watch/recipient_awards.csv",
+      "rows": 72,
+      "sha256": "bd3f6f7e5df587545d856f2fd12d1db2b7ffd177a9082b4ec9d3e581ecd13a46",
+      "source_id": "usaspending_watch"
+    },
+    {
+      "bytes": 15031,
+      "format": "csv",
+      "grain": "current_snapshot",
+      "key_fields": [
+        "subaward_observation_key"
+      ],
+      "path": "watch/recipient_subawards.csv",
+      "rows": 39,
+      "sha256": "b4110c68e38e86699479cabf36b9d55dc565949a5f9a4a08d2da0eba8bf9ea23",
+      "source_id": "usaspending_watch"
+    },
+    {
+      "bytes": 2130,
+      "format": "csv",
+      "grain": "delta",
+      "key_fields": [
+        "source_transaction_key"
+      ],
+      "path": "watch/vehicle_action_changes.csv",
+      "rows": 3,
+      "sha256": "1de32142c566ece39a3d17c2346af7e48bf720d79e1c13bedb27265551d4c779",
+      "source_id": "usaspending_watch"
+    },
+    {
+      "bytes": 8738913,
+      "format": "csv",
+      "grain": "cumulative",
+      "key_fields": [
+        "source_transaction_key"
+      ],
+      "path": "watch/vehicle_actions.csv",
+      "rows": 14177,
+      "sha256": "940cca9a98520949b29b3105734bc01d9f5e4e7530e5152c6ddec28a2238ebbd",
+      "source_id": "usaspending_watch"
+    },
+    {
+      "bytes": 101802,
+      "format": "csv",
+      "grain": "delta",
+      "key_fields": [
+        "award_id"
+      ],
+      "path": "watch/vehicle_award_changes.csv",
+      "rows": 90,
+      "sha256": "d4933ebf382c79b6e0ab6893cd1c38b3b2f3e1c9043acad2892ac154de83e340",
+      "source_id": "usaspending_watch"
+    },
+    {
+      "bytes": 2195140,
+      "format": "csv",
+      "grain": "current_snapshot",
+      "key_fields": [
+        "award_id"
+      ],
+      "path": "watch/vehicle_awards.csv",
+      "rows": 2291,
+      "sha256": "569c251e108ab71d6f75b3ca3439f7a2e1086eab6a3ddd71ce8e2b21a1efd008",
+      "source_id": "usaspending_watch"
+    },
+    {
+      "bytes": 11082,
+      "format": "csv",
+      "grain": "current_snapshot",
+      "key_fields": [
+        "vehicle",
+        "recipient",
+        "recipient_uei"
+      ],
+      "path": "watch/vehicle_market_rollup.csv",
+      "rows": 174,
+      "sha256": "7604ee7540623e3bd641f907bde2a10b98f9d053dc764decf63b1a9f085b0194",
+      "source_id": "usaspending_watch"
+    },
+    {
+      "bytes": 19593,
+      "format": "csv",
+      "grain": "current_snapshot",
+      "key_fields": [
+        "vehicle",
+        "parent_piid"
+      ],
+      "path": "watch/vehicle_parents.csv",
+      "rows": 212,
+      "sha256": "6376a4a3e5253d8058dcaf21c1bad9da91a664213c539f20b689ad0dc823deb9",
+      "source_id": "usaspending_watch"
+    }
+  ],
+  "format": "bwt.research-edition/v1",
+  "previous_edition_id": "edition-2026-12-25-r62",
+  "run_url": "https://github.com/5m7w8sh2vg-sys/va-opportunity-crawler/actions/runs/52012254092",
+  "sources": [
+    {
+      "artifact_id": 17927466589,
+      "feeds": [],
+      "feeds_text": "Original notice and attachment retrieval observations.",
+      "last_successful_at": null,
+      "observed_at": "2026-12-26T18:05:19.153069Z",
+      "plain_name": "Original SAM archive",
+      "reason": "The original SAM archive could not fully refresh descriptions, attachments; the next eligible check can retry unavailable observations. Technical detail: descriptions: Previously archived originals were not supplied; The crawler reports missing descriptions; attachments: The crawler reports missing attachments; Previously archived originals were not supplied; Some attachment listings or assessments could not be established",
+      "run_id": 51987000012,
+      "source_id": "sam_archive",
+      "status": "partial",
+      "window": {
+        "from": "2026-12-13",
+        "through": "2026-12-26",
+        "timezone": "America/New_York"
+      },
+      "workflow": "va-opportunities"
+    },
+    {
+      "artifact_id": 17926423579,
+      "feeds": [
+        "hub-inputs/sam/0/Meridian-SAM-v1-2026-12-25-1474452441-17867931740/SHA256SUMS",
+        "hub-inputs/sam/0/Meridian-SAM-v1-2026-12-25-1474452441-17867931740/manifest.json",
+        "hub-inputs/sam/0/Meridian-SAM-v1-2026-12-25-1474452441-17867931740/reconciliation.json",
+        "hub-inputs/sam/0/Meridian-SAM-v1-2026-12-25-1474452441-17867931740/records.ndjson",
+        "hub-inputs/sam/1/Meridian-SAM-v1-2026-12-26-1474452441-17927466589/SHA256SUMS",
+        "hub-inputs/sam/1/Meridian-SAM-v1-2026-12-26-1474452441-17927466589/manifest.json",
+        "hub-inputs/sam/1/Meridian-SAM-v1-2026-12-26-1474452441-17927466589/reconciliation.json",
+        "hub-inputs/sam/1/Meridian-SAM-v1-2026-12-26-1474452441-17927466589/records.ndjson",
+        "hub-inputs/sam-changes/SHA256SUMS",
+        "hub-inputs/sam-changes/baselines.ndjson",
+        "hub-inputs/sam-changes/event-evidence.ndjson",
+        "hub-inputs/sam-changes/events.ndjson",
+        "hub-inputs/sam-changes/manifest.json",
+        "hub-inputs/sam-details/notices.ndjson"
+      ],
+      "feeds_text": "Normalized notices, revisions and attachments.",
+      "last_successful_at": null,
+      "notice_details": {
+        "archives": [
+          {
+            "artifact_id": 17867931740,
+            "rows": 79,
+            "status": "verified"
+          },
+          {
+            "artifact_id": 17927466589,
+            "rows": 72,
+            "status": "verified"
+          }
+        ],
+        "field_counts": {
+          "naics": 2261,
+          "office": 2297,
+          "place_of_performance": 1479,
+          "posted_date": 2406,
+          "psc": 2263,
+          "response_deadline": 1937,
+          "set_aside": 1212,
+          "title": 2406,
+          "type": 2297
+        },
+        "inventory_solicitations": 2336,
+        "prior": "edition-2026-12-25-r62",
+        "recovery": {
+          "attempted_at": "2026-12-21T22:35:44.831287+00:00",
+          "etag": "\"5882c41d8f708f8964d9e2604eb930d1-27\"",
+          "extract": "https://s3.amazonaws.com/falextracts/Contract%20Opportunities/datagov/ContractOpportunitiesFullCSV.csv",
+          "last_successful_at": "2026-12-21T22:35:44.831287+00:00",
+          "remaining": 134,
+          "remaining_sha256": "d825baee596e595fc3dd2c16f6c5614d5ccf78efe2302de6e970adc193bbd743",
+          "requested": 178,
+          "rows": 0,
+          "status": "retained"
+        },
+        "states": {
+          "carried": 2225,
+          "inventory_only": 109,
+          "observed": 72,
+          "unavailable": 25
+        }
+      },
+      "observed_at": "2026-12-26T18:05:19.153069Z",
+      "plain_name": "SAM notice inventory",
+      "reason": "The normalized SAM inventory could not fully refresh descriptions, attachments; the next eligible check can retry unavailable observations. Technical detail: descriptions: Previously archived originals were not supplied; The crawler reports missing descriptions; attachments: The crawler reports missing attachments; Previously archived originals were not supplied; Some attachment listings or assessments could not be established",
+      "run_id": 51987000012,
+      "source_id": "sam_v1",
+      "status": "partial",
+      "window": {
+        "from": "2026-12-13",
+        "through": "2026-12-26",
+        "timezone": "America/New_York"
+      },
+      "workflow": "va-opportunities"
+    },
+    {
+      "artifact_id": 17927337352,
+      "feeds": [
+        "hub-inputs/requirements/SHA256SUMS",
+        "hub-inputs/requirements/requirements.json"
+      ],
+      "feeds_text": "Public document versions and parsed requirement lines.",
+      "last_successful_at": null,
+      "observed_at": "2026-12-26T18:05:19.153069Z",
+      "plain_name": "Requirements",
+      "reason": "The requirements retrieval and parsing could not fully refresh descriptions, attachments, requirement document retrieval or parsing; the next eligible check can retry unavailable observations. Technical detail: descriptions: Previously archived originals were not supplied; The crawler reports missing descriptions; attachments: The crawler reports missing attachments; Previously archived originals were not supplied; Some attachment listings or assessments could not be established; Document parse coverage: {\"document_status\": {}, \"unavailable\": 73, \"versions\": 0}",
+      "run_id": 51987000012,
+      "source_id": "requirements",
+      "status": "partial",
+      "window": {
+        "from": "2026-12-13",
+        "through": "2026-12-26",
+        "timezone": "America/New_York"
+      },
+      "workflow": "va-opportunities"
+    },
+    {
+      "artifact_id": 17936339330,
+      "delivery": "Current",
+      "feeds": [
+        "changes/vehicle_actions.changes.csv",
+        "changes/vehicle_parents.changes.csv",
+        "watch/bwt_action_changes.csv",
+        "watch/manifest.json",
+        "watch/market_action_changes.csv",
+        "watch/recipient_awards.csv",
+        "watch/recipient_subawards.csv",
+        "watch/vehicle_action_changes.csv",
+        "watch/vehicle_actions.csv",
+        "watch/vehicle_award_changes.csv",
+        "watch/vehicle_awards.csv",
+        "watch/vehicle_market_rollup.csv",
+        "watch/vehicle_parents.csv"
+      ],
+      "feeds_text": "Configured vehicle awards and actions; separately dated recipient awards and subaward observations.",
+      "last_attempt": {
+        "artifact_id": 17936339330,
+        "at": "2026-12-26T21:36:12.609168+00:00",
+        "coverage": {
+          "awards_carried": 2289,
+          "fresh_award_profiles": 2,
+          "fresh_vehicle_transactions": 3,
+          "missing_market_queries": 0,
+          "missing_parents": 0,
+          "newly_verified_awards": 2,
+          "newly_verified_transactions": 3,
+          "unresolved_profiles": 0,
+          "unverified_linked_orders": 0
+        },
+        "errors": 0,
+        "run_id": 52011303178,
+        "status": "complete"
+      },
+      "last_successful_at": "2026-12-26T21:36:12.609168+00:00",
+      "observed_at": "2026-12-26T21:36:12.609168+00:00",
+      "original_actions_matched": 1201,
+      "plain_name": "Awards on every vehicle",
+      "recipient_observation": {
+        "commit": "ca84d9f853240f4e5d0a6c3828eb6b8ee3b8821b",
+        "edition": "edition-2026-12-23-r51445692751",
+        "manifest_sha256": "be08700d2a7406664e7e80201815513f183c7a8ff05d9f161acb1047c8eec4b4",
+        "observed_at": "2026-12-23T21:47:27.378655+00:00",
+        "prime_delivered": 72,
+        "prime_reported": {
+          "contracts": 63,
+          "direct_payments": 0,
+          "grants": 0,
+          "idvs": 9,
+          "loans": 0,
+          "other": 0
+        },
+        "prime_retrieved": 72,
+        "qualification": "Retained verified all-agency recipient search and subaward observations; current configured-watch recipient rows merged by federal award key. Not a new all-agency search.",
+        "subaward_delivered": 39,
+        "subaward_reported": {
+          "subcontracts": 39,
+          "subgrants": 0
+        }
+      },
+      "run_id": 52011303178,
+      "source_id": "usaspending_watch",
+      "status": "complete",
+      "window": {
+        "from": "2026-09-28",
+        "through": "2026-12-26",
+        "timezone": "UTC"
+      },
+      "workflow": "usaspending-watch"
+    },
+    {
+      "artifact_id": 17864420476,
+      "carried_from_edition": "edition-2026-12-25-r62",
+      "feeds": [],
+      "feeds_text": "Coverage of the VA prime transaction register; bulk register is separately retained.",
+      "last_successful_at": "2026-12-25T17:57:22.524581+00:00",
+      "observed_at": "2026-12-25T17:57:22.524581+00:00",
+      "plain_name": "VA contract actions of the last month",
+      "run_id": 51824697562,
+      "source_id": "va_prime",
+      "status": "complete",
+      "window": {
+        "from": "2026-11-25",
+        "through": "2026-12-24",
+        "timezone": "UTC"
+      },
+      "workflow": "va-prime-actions"
+    },
+    {
+      "artifact_id": 17612927484,
+      "carried_from_edition": "edition-2026-12-23-r47",
+      "feeds": [
+        "hub-inputs/awards/award-actions-manifest.json",
+        "hub-inputs/awards/award-actions.json",
+        "hub-inputs/awards/award-relationships.json",
+        "hub-inputs/awards/manifest.json",
+        "market/county_wage_crosswalk.csv",
+        "watch/notice_award_links.csv"
+      ],
+      "feeds_text": "Award relationships, selected linked public awards and county wage crosswalk.",
+      "last_successful_at": "2026-12-23T00:56:26.604164+00:00",
+      "notice_link_projection": {
+        "excluded": 3843,
+        "excluded_by_status": {
+          "Competing solicitation candidates": 3216,
+          "Conflicting candidate": 627
+        },
+        "included": 428,
+        "included_by_status": {
+          "Conflicting candidate": 9,
+          "PIID corroborated": 172,
+          "Solicitation candidate": 247
+        },
+        "total": 4271
+      },
+      "observed_at": "2026-12-23T00:56:26.604164+00:00",
+      "plain_name": "Award histories, order by order",
+      "run_id": 51212234024,
+      "source_id": "bd_workbook",
+      "status": "complete",
+      "window": {
+        "from": "2026-12-23T00:56:26.604164+00:00",
+        "through": "2026-12-23T00:56:26.604164+00:00",
+        "timezone": "UTC"
+      },
+      "workflow": "bd-workbook"
+    },
+    {
+      "artifact_id": 17716270884,
+      "carried_from_edition": "edition-2026-12-24-r61",
+      "feeds": [
+        "market/national_workforce.csv"
+      ],
+      "feeds_text": "National occupational workforce and public market observations.",
+      "last_successful_at": "2026-12-23T22:59:40.790483+00:00",
+      "observed_at": "2026-12-23T22:59:40.790483+00:00",
+      "plain_name": "Public market",
+      "run_id": 51458750915,
+      "source_id": "public_market",
+      "status": "complete",
+      "window": {
+        "from": "2026-12-23T22:59:40.790483+00:00",
+        "through": "2026-12-23T22:59:40.790483+00:00",
+        "timezone": "UTC"
+      },
+      "workflow": "public-market"
+    },
+    {
+      "artifact_id": 15516176247,
+      "carried_from_edition": "edition-2026-12-03-r4",
+      "feeds": [
+        "market/staffing-market.csv"
+      ],
+      "feeds_text": "Facility and local staffing wage observations.",
+      "last_successful_at": "2026-12-01",
+      "observed_at": "2026-12-01",
+      "plain_name": "Staffing market",
+      "run_id": 46700722220,
+      "source_id": "staffing",
+      "status": "complete",
+      "window": {
+        "from": "2026-12-01",
+        "through": "2026-12-01",
+        "timezone": "UTC"
+      },
+      "workflow": "research-reports"
+    },
+    {
+      "artifact_id": 17715292664,
+      "carried_from_edition": "edition-2026-12-23-r60",
+      "feeds": [
+        "market/ceilings.csv",
+        "market/county-health.csv",
+        "market/ecec.csv",
+        "market/eci.csv",
+        "market/government-forecast-changes.csv",
+        "market/government-forecast.csv",
+        "market/historical-vintages.csv",
+        "market/qcew.csv",
+        "market/status.json",
+        "market/wage-determination.csv",
+        "market/workforce.csv"
+      ],
+      "feeds_text": "Compensation, workforce, public forecasts, health and wage determinations.",
+      "last_successful_at": null,
+      "observed_at": "2026-12-23T22:58:38+00:00",
+      "plain_name": "Enterprise research",
+      "reason": "The enterprise collector could not fully refresh va-forecast; the next eligible check can retry unavailable observations. Technical detail: Later main run 51458705722 concluded cancelled. va-forecast: va-forecast has no verified observation from this check; the next scheduled run will try again. Technical detail: VA public forecast form returned a server error",
+      "run_id": 51458024882,
+      "source_id": "enterprise",
+      "status": "stale",
+      "window": {
+        "from": "2026-12-23T22:55:42+00:00",
+        "through": "2026-12-23T22:58:38+00:00",
+        "timezone": "UTC"
+      },
+      "workflow": "enterprise"
+    },
+    {
+      "artifact_id": 17937570485,
+      "feeds": [
+        "horizon/manifest.json",
+        "horizon/outlook-17867931740.json",
+        "horizon/outlook-17927466589.json",
+        "hub-inputs/companions/delivery.json",
+        "hub-inputs/delivery.json",
+        "partner-vocabulary/SHA256SUMS",
+        "partner-vocabulary/partner-vocabulary.json"
+      ],
+      "feeds_text": "Combined public research inputs and companion references.",
+      "last_successful_at": "2026-12-26T21:36:58Z",
+      "observed_at": "2026-12-26T21:36:58Z",
+      "plain_name": "The edition as a whole",
+      "pricing_source_commit": "352edfd631f3957f4e31c0686a0cc7229739c9c8",
+      "run_id": 52012254092,
+      "source_id": "composite_refresh",
+      "status": "complete",
+      "window": {
+        "from": "2026-12-26T21:36:58Z",
+        "through": "2026-12-26T21:36:58Z",
+        "timezone": "UTC"
+      },
+      "workflow": "research-edition"
+    }
+  ]
+}

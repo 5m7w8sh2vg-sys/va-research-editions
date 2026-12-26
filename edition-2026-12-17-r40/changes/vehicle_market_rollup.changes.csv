@@ -1,0 +1,5 @@
+change,vehicle,recipient,recipient_uei,field,previous,current
+changed,ICSP,"TITAN-AUXO, LLC",NKRTU726LYL7,order_count,92,93
+changed,ICSP,"TITAN-AUXO, LLC",NKRTU726LYL7,orders_with_amount,92,93
+changed,ICSP,"TITAN-AUXO, LLC",NKRTU726LYL7,reported_order_obligations,131476820.73,133046051.16
+changed,T4NG,BY LIGHT PROFESSIONAL IT SERVICES LLC,NKKQE6FG4C28,reported_order_obligations,534445091.76,527670140.09
