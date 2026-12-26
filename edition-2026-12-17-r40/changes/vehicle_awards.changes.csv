@@ -1,0 +1,31 @@
+change,award_id,field,previous,current
+changed,CONT_AWD_15B20822F00000110_1540_36C10X20D0003_3600,awarding_office_code,,15B208
+changed,CONT_AWD_15B20822F00000110_1540_36C10X20D0003_3600,awarding_office_name,,FCI LORETTO
+changed,CONT_AWD_15B20822F00000110_1540_36C10X20D0003_3600,funding_office_code,,15B208
+changed,CONT_AWD_15B20822F00000110_1540_36C10X20D0003_3600,funding_office_name,,FCI LORETTO
+changed,CONT_AWD_15B20822F00000110_1540_36C10X20D0003_3600,initial_action_status,download_unmatched,matched
+changed,CONT_AWD_15B20822F00000110_1540_36C10X20D0003_3600,initial_base_and_all_options_value,,6122.42
+changed,CONT_AWD_15B20822F00000110_1540_36C10X20D0003_3600,initial_performance_end,,2022-09-30
+changed,CONT_AWD_36C10B23N10190023_3600_VA11816D1019_3600,current_end,2026-12-15,2027-12-15
+changed,CONT_AWD_36C10B23N10190023_3600_VA11816D1019_3600,obligated_amount,716234.76,926842.42
+changed,CONT_AWD_36C10B23N10190023_3600_VA11816D1019_3600,reported_current_value_including_options,716234.76,926842.42
+changed,CONT_AWD_36C10B23N10190023_3600_VA11816D1019_3600,source_last_modified,2026-06-16,2026-12-14
+changed,CONT_AWD_36C10B24N10190019_3600_VA11816D1019_3600,current_end,2026-12-17,2027-01-04
+changed,CONT_AWD_36C10B24N10190019_3600_VA11816D1019_3600,obligated_amount,81686401.71,74700842.38
+changed,CONT_AWD_36C10B24N10190019_3600_VA11816D1019_3600,reported_current_value_including_options,81686401.71,74700842.38
+changed,CONT_AWD_36C10B24N10190019_3600_VA11816D1019_3600,reported_potential_value_including_options,138511408.97,131525849.64
+changed,CONT_AWD_36C10B24N10190019_3600_VA11816D1019_3600,source_last_modified,2026-11-04,2026-12-14
+changed,CONT_AWD_36C24425N1133_3600_36C10X24D0008_3600,current_end,2027-09-07,2026-09-07
+changed,CONT_AWD_36C24425N1133_3600_36C10X24D0008_3600,obligated_amount,1877740.80,1843187.23
+changed,CONT_AWD_36C24425N1133_3600_36C10X24D0008_3600,potential_end,2027-09-07,2026-09-07
+changed,CONT_AWD_36C24425N1133_3600_36C10X24D0008_3600,reported_current_value_including_options,1877740.80,1843187.23
+changed,CONT_AWD_36C24425N1133_3600_36C10X24D0008_3600,reported_potential_value_including_options,1877740.80,1843187.23
+changed,CONT_AWD_36C24425N1133_3600_36C10X24D0008_3600,source_last_modified,2026-12-09,2026-12-15
+changed,CONT_AWD_36C25726N0493_3600_36C10X24D0003_3600,current_end,2027-04-26,2027-06-02
+changed,CONT_AWD_36C25726N0493_3600_36C10X24D0003_3600,potential_end,2029-04-02,2027-11-24
+changed,CONT_AWD_36C25726N0493_3600_36C10X24D0003_3600,source_last_modified,2026-11-03,2026-12-15
+added,CONT_AWD_36C26127N0211_3600_36C10X24D0008_3600,,,"{""award_date_signed"": ""2026-12-14"", ""award_id"": ""CONT_AWD_36C26127N0211_3600_36C10X24D0008_3600"", ""award_type"": ""DELIVERY ORDER"", ""award_url"": ""https://www.usaspending.gov/award/CONT_AWD_36C26127N0211_3600_36C10X24D0008_3600"", ""awarding_agency"": ""Department of Veterans Affairs"", ""awarding_office_code"": """", ""awarding_office_name"": """", ""change"": """", ""changed_fields"": """", ""current_end"": ""2028-01-03"", ""description"": ""BIOREPOSITORY LAB TECHNICIANS FOR VAPAHCS EO 14398 INCLUDED"", ""extent_competed"": ""D"", ""extent_competed_description"": ""FULL AND OPEN COMPETITION AFTER EXCLUSION OF SOURCES"", ""fair_opportunity_limited"": ""FAIR"", ""fair_opportunity_limited_description"": ""FAIR OPPORTUNITY GIVEN"", ""funding_agency"": ""Department of Veterans Affairs"", ""funding_office_code"": """", ""funding_office_name"": """", ""initial_action_key"": ""CONT_AWD_36C26127N0211_3600_36C10X24D0008_3600|CONT_TX_3600_3600_36C26127N0211_0_36C10X24D0008_0"", ""initial_action_obligation"": ""288288.00"", ""initial_action_status"": ""download_unmatched"", ""initial_base_and_all_options_value"": """", ""initial_performance_end"": """", ""last_date_to_order"": """", ""naics"": ""561320"", ""number_of_offers_received"": ""2"", ""obligated_amount"": ""288288.00"", ""parent_piid"": ""36C10X24D0008"", ""performance_start"": ""2027-01-04"", ""piid"": ""36C26127N0211"", ""potential_end"": ""2031-01-03"", ""psc"": ""Q999"", ""recipient"": ""TITAN-AUXO, LLC"", ""recipient_uei"": ""NKRTU726LYL7"", ""record_type"": ""Order or contract"", ""reported_current_value_including_options"": ""288288.00"", ""reported_potential_value_including_options"": ""1164716.80"", ""solicitation"": """", ""source_last_modified"": ""2026-12-14"", ""type_of_contract_pricing"": ""J"", ""type_of_contract_pricing_description"": ""FIRM FIXED PRICE"", ""type_set_aside"": """", ""type_set_aside_description"": """", ""vehicle"": ""ICSP""}"
+changed,CONT_AWD_36C26226F0098_3600_36C10X24D0008_3600,current_end,2026-12-31,2027-12-31
+changed,CONT_AWD_36C26226F0098_3600_36C10X24D0008_3600,obligated_amount,1289808.00,2605304.00
+changed,CONT_AWD_36C26226F0098_3600_36C10X24D0008_3600,reported_current_value_including_options,1289808.00,2605304.00
+changed,CONT_AWD_36C26226F0098_3600_36C10X24D0008_3600,source_last_modified,2025-12-22,2026-12-15

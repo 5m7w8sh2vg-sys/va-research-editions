@@ -1,0 +1,7 @@
+﻿period,county_fips,county,naics,industry,status,establishments,employment_month3,average_weekly_wage,source
+2026-Q1,36029,Erie County NY,621,Ambulatory health care,Published,1511,25843,1529,https://data.bls.gov/cew/data/api/2026/1/area/36029.csv
+2026-Q1,36029,Erie County NY,622,Hospitals,Published,15,14670,1543,https://data.bls.gov/cew/data/api/2026/1/area/36029.csv
+2026-Q1,36029,Erie County NY,541,"Professional, scientific and technical services",Published,2439,23727,1688,https://data.bls.gov/cew/data/api/2026/1/area/36029.csv
+2026-Q1,12095,Orange County FL,622,Hospitals,Published,120,38317,1703,https://data.bls.gov/cew/data/api/2026/1/area/12095.csv
+2026-Q1,12095,Orange County FL,621,Ambulatory health care,Published,3793,47674,1874,https://data.bls.gov/cew/data/api/2026/1/area/12095.csv
+2026-Q1,12095,Orange County FL,541,"Professional, scientific and technical services",Published,9674,71989,2167,https://data.bls.gov/cew/data/api/2026/1/area/12095.csv

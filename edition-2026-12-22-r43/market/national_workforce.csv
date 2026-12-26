@@ -1,0 +1,21 @@
+﻿soc,occupation,annual_median,employment,growth_percent,annual_openings,base_year,projection_year,geography,source
+15-1252,Software developers,135980,1717800,10.2,95300,2025,2035,United States,https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm
+15-1212,Information security analysts,129180,192900,21,14100,2025,2035,United States,https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm
+15-1211,Computer systems analysts,105850,544400,7.9,32900,2025,2035,United States,https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm
+15-2051,Data scientists,120230,275600,34.6,24800,2025,2035,United States,https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm
+15-1242,Database administrators,104620,75000,-0.1,3300,2025,2035,United States,https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm
+15-1244,Network and computer systems administrators,99130,323600,-4.1,13400,2025,2035,United States,https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm
+15-1241,Computer network architects,134050,181800,7.7,9600,2025,2035,United States,https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm
+15-1254,Web developers,92650,87400,3.8,5300,2025,2035,United States,https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm
+15-1253,Software quality assurance analysts and testers,104300,187600,5.7,10700,2025,2035,United States,https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm
+13-1082,Project management specialists,102320,1094300,6.7,76500,2025,2035,United States,https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm
+13-1111,Management analysts,101860,1077100,10.1,94100,2025,2035,United States,https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm
+29-1141,Registered nurses,97550,3465400,5.6,180800,2025,2035,United States,https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm
+31-9097,Phlebotomists,45230,143900,6.8,18000,2025,2035,United States,https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm
+29-2010,Clinical laboratory technologists and technicians,62930,343000,2.7,20800,2025,2035,United States,https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm
+29-1021,"Dentists, general",170950,141900,5.7,4200,2025,2035,United States,https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm
+29-1292,Dental hygienists,98100,225300,8,15000,2025,2035,United States,https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm
+31-9091,Dental assistants,48070,388600,7.4,53000,2025,2035,United States,https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm
+15-1232,Computer user support specialists,61860,750600,-3.5,39700,2025,2035,United States,https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm
+29-1123,Physical therapists,102760,283700,11.9,13400,2025,2035,United States,https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm
+29-1122,Occupational therapists,100330,169600,14.8,10000,2025,2035,United States,https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm
