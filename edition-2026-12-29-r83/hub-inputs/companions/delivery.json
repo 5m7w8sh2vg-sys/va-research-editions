@@ -1,0 +1,10 @@
+{
+  "bytes": 7407490,
+  "checksums_url": "https://github.com/5m7w8sh2vg-sys/va-research-editions/releases/download/worksite-pricing-038ef4875779dea8287acbb517ae641af7ace62b15003ad42fd65adc9ff4dbf6/SHA256SUMS",
+  "edition_id": "edition-2026-12-29-r83",
+  "feed_sha256": "038ef4875779dea8287acbb517ae641af7ace62b15003ad42fd65adc9ff4dbf6",
+  "fetch_url": "https://raw.githubusercontent.com/5m7w8sh2vg-sys/va-research-editions/main/companions/worksite-pricing/038ef4875779dea8287acbb517ae641af7ace62b15003ad42fd65adc9ff4dbf6.zip",
+  "url": "https://github.com/5m7w8sh2vg-sys/va-research-editions/releases/download/worksite-pricing-038ef4875779dea8287acbb517ae641af7ace62b15003ad42fd65adc9ff4dbf6/worksite-pricing.zip",
+  "wages_sha256": "6d04363b816f4ee57ce94f8dd7113463070a1bc9eff0735ddb745526902412eb",
+  "zip_sha256": "6d1d1e74e17218ddff35285d489cb3fbd2f22ce67375df80599bd9464dede7ab"
+}
