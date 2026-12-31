@@ -1,0 +1,2 @@
+change,id,field,previous,current
+added,64e86b57cb4db6542770a65e2f7a9709ea6bb65785559e1dd7d9dd4a4bd1ff12,,,"{""field"": ""quantity"", ""id"": ""64e86b57cb4db6542770a65e2f7a9709ea6bb65785559e1dd7d9dd4a4bd1ff12"", ""locator"": {""page"": 103}, ""method"": ""native_text"", ""quote"": ""Furnish 3 mutes for"", ""scope"": ""mutes"", ""value"": ""3"", ""version_id"": ""4a79c7aecd348021d16cefac178d34f1a77e2442811837d16e02e290026748ec""}"
