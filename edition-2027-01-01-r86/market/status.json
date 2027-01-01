@@ -1,0 +1,74 @@
+{
+  "ceilings": {
+    "changed": true,
+    "checked": "2027-01-01T14:54:57+00:00",
+    "digest": "ac7fe3d852c25f4da6b5ec51ca41882cad40f7092525600e357b5dc56c4a32e0",
+    "rows": 200,
+    "status": "Current",
+    "verified": "2027-01-01T14:54:57+00:00"
+  },
+  "county-health": {
+    "changed": false,
+    "checked": "2027-01-01T14:57:30+00:00",
+    "digest": "cd68c93a3c97c69768871a97d2ff3bdd03c54040c11e30a7f97661e1049b0065",
+    "rows": 3850,
+    "status": "Current",
+    "verified": "2027-01-01T14:57:30+00:00"
+  },
+  "ecec": {
+    "changed": false,
+    "checked": "2027-01-01T14:54:46+00:00",
+    "digest": "1f5fcc8bb6260f3dda1bdd462002794758c321f4fa70068cc458e367dccbc14f",
+    "rows": 3,
+    "status": "Current",
+    "verified": "2027-01-01T14:54:46+00:00"
+  },
+  "eci": {
+    "changed": false,
+    "checked": "2027-01-01T14:54:46+00:00",
+    "digest": "4aa8c72975bab7e8304fa57e55997c61c7641be6449f1bb8f7d31bce8fc49c3f",
+    "rows": 22,
+    "status": "Current",
+    "verified": "2027-01-01T14:54:46+00:00"
+  },
+  "government-forecast": {
+    "changed": true,
+    "checked": "2027-01-01T14:54:58+00:00",
+    "digest": "e71ba53e1549a9aeea9ac3c2273b730194be33878bf6405e011abf9a5450bea3",
+    "rows": 872,
+    "status": "Current",
+    "verified": "2027-01-01T14:54:58+00:00"
+  },
+  "historical-vintages": {
+    "changed": true,
+    "checked": "2027-01-01T14:57:38+00:00",
+    "digest": "a0791cb5f3fd89514e068814a9c6423b7b817a9d30593c020cc48f24709f3d6e",
+    "rows": 22,
+    "status": "Current",
+    "verified": "2027-01-01T14:57:38+00:00"
+  },
+  "qcew": {
+    "changed": false,
+    "checked": "2027-01-01T14:54:46+00:00",
+    "digest": "4618d1f63ee33a3efd36bac0be1ccf93c3caafb28ad1a8f0d9202b78aca48c14",
+    "rows": 6,
+    "status": "Current",
+    "verified": "2027-01-01T14:54:46+00:00"
+  },
+  "wage-determination": {
+    "changed": false,
+    "checked": "2027-01-01T14:57:35+00:00",
+    "digest": "b76197b1be9e50eef6903878caca18c43f48038d5949e88e0d05d02ffe3f418e",
+    "rows": 4758,
+    "status": "Current",
+    "verified": "2027-01-01T14:57:35+00:00"
+  },
+  "workforce": {
+    "changed": false,
+    "checked": "2027-01-01T14:54:47+00:00",
+    "digest": "da35b5e982f26fac2b5975c5339a33b20c8e6f8f475ea869a8e5a3ff884da408",
+    "rows": 27,
+    "status": "Current",
+    "verified": "2027-01-01T14:54:47+00:00"
+  }
+}

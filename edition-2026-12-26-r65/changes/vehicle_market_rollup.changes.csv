@@ -1,0 +1,9 @@
+change,vehicle,recipient,recipient_uei,field,previous,current
+changed,BETPSS,"BLUE WATER THINKING,LLC",NKCBT3KN6EF3,reported_order_obligations,71769529.71,71787400.21
+changed,ICSP,PRIME PHYSICIANS TRI PROVIDERS LLC,FT1SJ698WEY5,order_count,1,2
+changed,ICSP,PRIME PHYSICIANS TRI PROVIDERS LLC,FT1SJ698WEY5,orders_with_amount,1,2
+changed,ICSP,"TITAN-AUXO, LLC",NKRTU726LYL7,reported_order_obligations,135244841.24,135590521.64
+changed,ICSP,WELLPATH MEDICAL LLC,FT1SJ698WEY5,order_count,19,18
+changed,ICSP,WELLPATH MEDICAL LLC,FT1SJ698WEY5,orders_with_amount,19,18
+changed,VACS,"BLUE WATER THINKING,LLC",NKCBT3KN6EF3,order_count,1,2
+changed,VACS,"BLUE WATER THINKING,LLC",NKCBT3KN6EF3,orders_with_amount,1,2
